@@ -17,14 +17,14 @@
 
 <!-- ZYPHUEL_FUEL_UPDATE_START -->
 > [!NOTE]
-> **⚡ Live Daily Fuel Intelligence & Market Monitor (November 29, 2026)**
+> **⚡ Live Daily Fuel Intelligence & Market Monitor (November 30, 2026)**
 > - **Operational SLA**: Within 45 Mins (single delivery window) across Lahore.
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Certified hazardous materials handling: Positive-displacement calibrated dispensing and sealed utilities. Strict 5L min to 15L max per dispatch with fixed Rs. 300 fee up to 10L, avoiding hazardous loose decanting.
 >
-- **Market Intelligence**: Petrol price drops to Rs312, diesel remains unchanged - Investify (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Petrol price in Pakistan from 29 November: Rs312 per litre - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Pakistan’s short-term inflation eases to single digits as fuel prices fall - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Pakistan Petroleum appoints KP chief secretary Dr Muhammad Fakhre Alam to its board - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: New Petrol Price: OGRA Hikes to Rs312; Diesel Stays - Bol News (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
