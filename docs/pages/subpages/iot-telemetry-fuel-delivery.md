@@ -24,7 +24,7 @@
 >
 - **Market Intelligence**: Govt increases petrol price by Rs2 per litre, keeps diesel price unchanged - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Petrol price in Pakistan from 3 December: Rs310 per litre - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Ogra raises RLNG prices by up to 10.08% for November 2026 - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol up Rs2/litre, diesel price unchanged - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
