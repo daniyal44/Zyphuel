@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/daniyal44/Zyphuel/blob/main/SECURITY.md
+    about: Please do not open a public issue for security problems. Follow the private reporting process.
+  - name: 💬 Questions and general help
+    url: mailto:m.daniyalkhan490@gmail.com
+    about: For usage questions, partnership enquiries, or anything that is not a bug or feature request.
+  - name: 📖 Documentation
+    url: https://github.com/daniyal44/Zyphuel/tree/main/docs
+    about: Page-level docs, audits, reports, and the project phase log.

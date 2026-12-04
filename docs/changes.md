@@ -1592,3 +1592,11 @@ Acted directly on the owner's two local Search Console exports (`Coverage-2026-1
 - **Wiring**: `prerender.js` prefers `/images/social/<slug>.jpg` for each blog route (existence-checked per article), falling back to a 1200×630 Unsplash crop and then the site card. Dimensions and MIME type are read from the committed file, so the declared `1200×630` / `image/jpeg` is always true.
 - **Verification**: client + SSR build and `node prerender.js` (27 routes), then an audit of all 26 prerendered pages — 0 image-tag contradictions, 17/17 article cards present on disk and referenced by their own route, every `og:image` URL resolves inside `dist`.
 - **Activity Graph**: Refreshed `docs/reports/charts/development-activity.svg` and `.png` via `node scripts/make-activity-graph.mjs`.
+
+## Phase 25 (2026-12-04): Apache-2.0 Relicense & Open-Source Repository Polish
+
+- **Relicense to Apache-2.0**: Replaced the proprietary `LICENSE` with the full Apache License, Version 2.0 text (Copyright 2026 Muhammad Daniyal / Zyphuel Technologies). Updated `package.json` from `"license": "UNLICENSED"` to `"license": "Apache-2.0"`, changed the README license badge to Apache 2.0, and rewrote the README license section with a trademark/brand-asset carve-out. Third-party dependencies remain under their own licenses.
+- **Community files**: Added `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1, enforcement contact `m.daniyalkhan490@gmail.com`), `CONTRIBUTING.md` (local setup, repository layout, coding guidelines, Conventional Commits, DCO sign-off, PR process, contribution licensing), and `SECURITY.md` (private reporting, scope, response expectations, safe harbor, secret-handling guidance).
+- **GitHub templates**: Added `.github/ISSUE_TEMPLATE/bug_report.yml`, `feature_request.yml`, `config.yml` (security and documentation contact links), and `.github/PULL_REQUEST_TEMPLATE.md` with a docs/SEO/secrets/DCO checklist.
+- **README polish**: Added a "Contributing & Community" section linking the new files, added ToC entries for Contributing and License, and corrected the phase-log reference to Phase 25.
+- **History note**: Commits before this phase retain their original license declarations. The repository history is not rewritten; the current tree is Apache-2.0.

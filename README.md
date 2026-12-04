@@ -5,10 +5,13 @@
 [![Release Tag](https://img.shields.io/badge/Release-v2.6.4.0.0.102-8b5cf6?style=for-the-badge&logo=github)](https://github.com/daniyal44/Zyphuel/releases)
 [![OGRA Licensed](https://img.shields.io/badge/OGRA-Compliant%20%E2%80%A2%20Euro--V-0284c7?style=for-the-badge&logo=shield)](https://zyphuel.netlify.app/services/)
 [![Dispatch Speed](https://img.shields.io/badge/Dispatch-Within%2045%20Mins-ea580c?style=for-the-badge&logo=speedtest&logoColor=white)](https://zyphuel.netlify.app/order/)
-[![License](https://img.shields.io/badge/License-Proprietary-dc2626?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache%202.0-3b82f6?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
 [![GitHub Commits](https://img.shields.io/github/commit-activity/m/daniyal44/Zyphuel?style=for-the-badge&color=0284c7&label=Monthly%20Changes)](https://github.com/daniyal44/Zyphuel/commits/main)
 
 > **Zyphuel** is Pakistan’s premier on-demand doorstep fuel delivery and petroleum energy logistics platform. Engineered for Lahore’s residential, commercial, and industrial landscape, Zyphuel eliminates traditional petrol pump queues, pump short-fueling, and power blackout generator downtime by dispatching certified, double-walled mobile micro-bowsers fitted with 0.01L calibrated positive-displacement flow meters directly to your GPS coordinates within 45 minutes.
+
+**Quick start:** Node.js 18+ · `npm install` · `npm run dev` → <http://localhost:5173>.
+Open source under [Apache-2.0](LICENSE) — see [CONTRIBUTING.md](CONTRIBUTING.md) to get involved.
 
 ## Latest Indexing Work — 2026-10-31
 
@@ -62,7 +65,9 @@ The three URLs that Google kept out of the index — `/services/`, `/download/` 
 - [Getting Started & Local Setup](#-getting-started--local-setup)
 - [Production Build & SSR Prerendering](#-production-build--ssr-prerendering)
 - [Documentation, Audits & Reports](#-documentation-audits--reports)
-- [Corporate Identity & Regulatory Credentials](#-corporate-identity--regulatory-credentials)
+- [Contributing & Community](#-contributing--community)
+- [Corporate Identity & Credentials](#-corporate-identity--credentials)
+- [License](#-license)
 
 ---
 
@@ -349,7 +354,7 @@ Every audit, QA pass and change report lives under `docs/`. Start at the hub, wh
 | [Full Manual QA & Health Report](docs/qa/2026-10-26-full-qa-report.md) | Manual and automated QA of all 17 routes, scored **81 / 100** across 9 categories |
 | [Competitor Gap, Responsiveness & Performance Audit](docs/audits/2026-10-21-audit.md) | Lighthouse scores for all 9 pages, responsiveness bugs and measured root causes |
 | [Keyword Map & Routing Plan](docs/plans/2026-10-26-keyword-map.md) | Money keywords, PAA questions, long-tails and AI prompt targets per page |
-| [Project Phase Log](docs/changes.md) | Chronological build history, Phase 1 → 23 |
+| [Project Phase Log](docs/changes.md) | Chronological build history, Phase 1 → 25 |
 | [Documentation Index](docs/README.md) | Full documentation tree: pages, subpages, vibe-coding context and chat logs |
 
 The static audit runs against the production build and prints a per-page PASS/FAIL table:
@@ -358,6 +363,24 @@ The static audit runs against the production build and prints a per-page PASS/FA
 npm run build
 node scripts/qa-static.cjs
 ```
+
+---
+
+## 🤝 Contributing & Community
+
+Zyphuel is open source under the [Apache License 2.0](LICENSE), and contributions
+are welcome.
+
+- **[Contributing guide](CONTRIBUTING.md)** — local setup, repository layout, coding guidelines, commit style, and the pull request process.
+- **[Code of Conduct](CODE_OF_CONDUCT.md)** — the standards we expect in every project space, adapted from Contributor Covenant 2.1.
+- **[Security policy](SECURITY.md)** — report vulnerabilities privately; please do not open a public issue.
+- **[Open an issue](https://github.com/daniyal44/Zyphuel/issues/new/choose)** — bug reports and feature requests use the issue forms.
+- **[Documentation index](docs/README.md)** — page-level documentation, audits, reports, and the phase log.
+
+Before opening a pull request, run `npm run build` and update the matching page
+documentation in `docs/pages/`, as required by `AGENTS.md`. Contributions are
+accepted under the Apache License 2.0, and commits should be signed off
+(`git commit -s`).
 
 ---
 
@@ -372,5 +395,31 @@ node scripts/qa-static.cjs
 
 ---
 
-## 📄 License & Proprietary Rights
-This project is strictly private and proprietary software. All rights reserved by Muhammad Daniyal (Zyphuel Technologies). This software is NOT open source. Unauthorized copying, cloning, modification, reproduction, or distribution is strictly prohibited. See [LICENSE](LICENSE).
+## 📄 License
+
+This project is open source under the **[Apache License, Version 2.0](LICENSE)**.
+
+```
+Copyright 2026 Muhammad Daniyal (Zyphuel Technologies)
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+```
+
+You may use, modify, and distribute the source code, including commercially,
+provided you keep the copyright and license notices and state significant
+changes. The license includes an express patent grant and is provided without
+warranties.
+
+**Trademarks and brand assets are not licensed.** The Zyphuel name, logo,
+wordmark, and brand imagery remain the property of Muhammad Daniyal / Zyphuel
+Technologies. Do not use them to imply endorsement or to operate a competing
+service. Customer-facing content, pricing data, and regulatory credentials in
+this repository describe the live Zyphuel service and are not a grant of rights
+to that content beyond the code license.
+
+Third-party dependencies are licensed under their own terms — see the relevant
+package entries in `package.json` and `package-lock.json`.
