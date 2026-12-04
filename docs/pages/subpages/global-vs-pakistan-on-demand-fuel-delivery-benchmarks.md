@@ -18,14 +18,14 @@
 
 <!-- ZYPHUEL_FUEL_UPDATE_START -->
 > [!NOTE]
-> **⚡ Live Daily Fuel Intelligence & Market Monitor (December 03, 2026)**
+> **⚡ Live Daily Fuel Intelligence & Market Monitor (December 04, 2026)**
 > - **Operational SLA**: Within 45 Mins (single delivery window) across Lahore.
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Comparing global leaders (CAFU, Booster, FuelBuddy) with Zyphuel in Lahore. Calibrated 0.01L flow meters, 50m long-reach hoses, dual optical verification (QR + Code 128), and strictly 5L–15L order limits tailored for Pakistan.
 >
-- **Market Intelligence**: Govt increases petrol price by Rs2 per litre, keeps diesel price unchanged - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price in Pakistan from 3 December: Rs310 per litre - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol up Rs2/litre, diesel price unchanged - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt reduces petrol price by Re1 per litre, raises diesel price by Rs2 per litre - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Pakistan announces new petrol and diesel prices - Minute Mirror (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: OGRA cuts petrol by Rs1/litre and raises diesel by Rs2/litre - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
