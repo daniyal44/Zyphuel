@@ -23,8 +23,8 @@
 > - **Summary**: Emergency load-shedding generator backup: 100% Euro-V Hi-Cetane Diesel delivered directly to your rooftop or basement generator with 50-meter anti-static reels. Zero manual jerrycan risks in residential or commercial plazas.
 >
 - **Market Intelligence**: Govt increases petrol price by Rs2 per litre, reduces diesel price by Re1 - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Pakistan announces new petrol and diesel prices - Minute Mirror (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: OGRA allows four refineries to export 255,000 tonnes of furnace oil in December - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: OGRA permits four refineries to export 255,000 tonnes of furnace oil in December - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

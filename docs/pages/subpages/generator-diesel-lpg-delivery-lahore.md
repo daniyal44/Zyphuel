@@ -23,8 +23,8 @@
 > - **Summary**: Certified hazardous materials handling: Positive-displacement calibrated dispensing and sealed utilities. Strict 5L min to 15L max per dispatch with fixed Rs. 300 fee up to 10L, avoiding hazardous loose decanting.
 >
 - **Market Intelligence**: Govt increases petrol price by Rs2 per litre, reduces diesel price by Re1 - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Pakistan announces new petrol and diesel prices - Minute Mirror (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: OGRA allows four refineries to export 255,000 tonnes of furnace oil in December - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: OGRA permits four refineries to export 255,000 tonnes of furnace oil in December - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

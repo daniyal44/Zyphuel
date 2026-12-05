@@ -23,8 +23,8 @@
 > - **Summary**: Weights & Measures certified positive-displacement flow meters with 1,000 pulses/litre optical encoders. 15°C Automatic Temperature Compensation (ATC) counteracts Lahore summer heat expansion with 0.01L verified precision.
 >
 - **Market Intelligence**: Govt increases petrol price by Rs2 per litre, reduces diesel price by Re1 - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Pakistan announces new petrol and diesel prices - Minute Mirror (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: OGRA allows four refineries to export 255,000 tonnes of furnace oil in December - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: OGRA permits four refineries to export 255,000 tonnes of furnace oil in December - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
