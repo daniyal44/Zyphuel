@@ -23,8 +23,8 @@
 > - **Summary**: Zyphuel Android APK (v2.6.4+) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
 >
 - **Market Intelligence**: Pakistan hikes petrol prices as tanker attacks, supply concerns fuel global oil surge - Arab News PK (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: OGRA holds hearing on SSGC's review petition for FY27 revenue requirement - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price rises to Rs315 per litre, diesel unchanged at Rs341 - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol increased by Rs2 per litre for Dec 8 - The Express Tribune (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

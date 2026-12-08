@@ -23,8 +23,8 @@
 > - **Summary**: OGRA daily rolling Platts benchmark monitor active. Rates adjust daily Monday through Friday, with weekend rates locked. Lock in your doorstep refuel at current rates before depot changes. Fixed Rs. 300.00 delivery fee for 5L–10L; Rs. 320–Rs. 400 for 11L–15L Max.
 >
 - **Market Intelligence**: Pakistan hikes petrol prices as tanker attacks, supply concerns fuel global oil surge - Arab News PK (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: OGRA holds hearing on SSGC's review petition for FY27 revenue requirement - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price rises to Rs315 per litre, diesel unchanged at Rs341 - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol increased by Rs2 per litre for Dec 8 - The Express Tribune (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
