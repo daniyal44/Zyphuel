@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-07T11:10:06+05:00",
+  "lastUpdated": "2026-12-08T03:17:10+05:00",
   "source": "OGRA Pakistan — auto-scraped",
   "currency": "PKR",
   "unit": "per litre",
   "prices": {
-    "petrol": 313.0,
-    "diesel": 331.0,
+    "petrol": 315.0,
+    "diesel": 341.0,
     "highOctane": 345.0,
     "lpg": 450.0
   },
   "meta": {
-    "scrapedAt": "2026-12-07T11:10:06.312225+00:00",
+    "scrapedAt": "2026-12-08T03:17:10.401481+00:00",
     "nextReviewDate": "",
     "notes": "Auto-updated by GitHub Actions daily workflow."
   }
