@@ -25,7 +25,7 @@
 >
 - **Market Intelligence**: Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Pakistan hikes petrol prices as tanker attacks, supply concerns fuel global oil surge - Arab News PK (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price rises to Rs315 per litre, diesel unchanged at Rs341 - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: KPT, OGRA and refineries agree to address tanker berthing delays at Karachi Port - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
