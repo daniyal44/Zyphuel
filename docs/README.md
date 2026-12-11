@@ -48,6 +48,9 @@ All 13 core documentation files are consolidated directly in this directory (`do
 | **Download App** | `/download/` | `src/pages/DownloadPage.jsx` | [`docs/pages/download.md`](./pages/download.md) |
 | **Contact Us** | `/contact/` | `src/pages/ContactPage.jsx` | [`docs/pages/contact.md`](./pages/contact.md) |
 | **Blog Listing** | `/blog/` | `src/pages/BlogListPage.jsx` | [`docs/pages/blog.md`](./pages/blog.md) |
+| **Petrol Delivery Lahore** | `/petrol-delivery-lahore/` | `src/pages/FuelServiceLandingPage.jsx` | [`docs/pages/petrol-delivery-lahore.md`](./pages/petrol-delivery-lahore.md) |
+| **Diesel Delivery Lahore** | `/diesel-delivery-lahore/` | `src/pages/FuelServiceLandingPage.jsx` | [`docs/pages/diesel-delivery-lahore.md`](./pages/diesel-delivery-lahore.md) |
+| **Emergency Fuel Delivery Lahore** | `/emergency-fuel-delivery-lahore/` | `src/pages/FuelServiceLandingPage.jsx` | [`docs/pages/emergency-fuel-delivery-lahore.md`](./pages/emergency-fuel-delivery-lahore.md) |
 | **Privacy Policy** | `/privacy/` | `src/pages/PrivacyPolicyPage.jsx` | [`docs/pages/privacy-policy.md`](./pages/privacy-policy.md) |
 | **Terms of Use** | `/terms/` | `src/pages/TermsOfUsePage.jsx` | [`docs/pages/terms-of-use.md`](./pages/terms-of-use.md) |
 | **HTML Sitemap (Retired)** | `/sitemap/` (Decommissioned) | Archived / Removed | [`docs/pages/sitemap.md`](./pages/sitemap.md) |

@@ -261,6 +261,24 @@
   to = "/blog/"
   status = 301
 
+# Commercial service landing pages (added 2026-12-11). Prerendered as
+# /<slug>/index.html; these rules make the non-slash variant a permanent
+# redirect instead of a second reachable URL.
+[[redirects]]
+  from = "/petrol-delivery-lahore"
+  to = "/petrol-delivery-lahore/"
+  status = 301
+
+[[redirects]]
+  from = "/diesel-delivery-lahore"
+  to = "/diesel-delivery-lahore/"
+  status = 301
+
+[[redirects]]
+  from = "/emergency-fuel-delivery-lahore"
+  to = "/emergency-fuel-delivery-lahore/"
+  status = 301
+
 # Blog sub-pages are prerendered as /blog/slug/index.html
 # No redirect needed — Netlify serves them directly
 

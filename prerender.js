@@ -6,6 +6,7 @@ import { articles } from './src/data/articles.js'
 import { APP_VERSION, APP_SIZE, RELEASE_DATE, MIN_ANDROID } from './src/data/appVersion.js'
 import { ALL_SERVICE_FAQS } from './src/data/servicesFaqs.js'
 import { SERVICES_DEEP_DIVE, DOWNLOAD_DEEP_DIVE, ORDER_DEEP_DIVE } from './src/data/pageDeepDives.js'
+import { FUEL_SERVICE_PAGES } from './src/data/seoServicePages.js'
 
 // Shared helper: a WebPage node that dates each page honestly. Google uses
 // dateModified as a freshness signal, so it is set to the day the page copy
@@ -502,6 +503,83 @@ const ROUTE_SOURCE_FILES = {
   '/blog/': ['src/pages/BlogListPage.jsx', 'src/data/articles.js', 'src/data/articles-2026-10-30.js'],
   '/privacy/': ['src/pages/PrivacyPolicyPage.jsx'],
   '/terms/': ['src/pages/TermsOfUsePage.jsx'],
+  ...Object.fromEntries(
+    FUEL_SERVICE_PAGES.map((page) => [
+      page.path,
+      ['src/pages/FuelServiceLandingPage.jsx', 'src/data/seoServicePages.js'],
+    ])
+  ),
+}
+
+// Builds the prerender/schema route for a commercial service landing page.
+// Title, description and FAQ copy all come from src/data/seoServicePages.js so the
+// rendered page and the structured data can never contradict each other.
+function buildServiceLandingRoute(page) {
+  return {
+    path: page.path,
+    outFile: `dist${page.path}index.html`,
+    title: page.title,
+    description: page.metaDescription,
+    keywords: page.keywords,
+    canonical: `${DOMAIN}${page.path}`,
+    ogImage: `${DOMAIN}${page.image}`,
+    ogType: 'website',
+    schema: {
+      "@graph": [
+        WEBSITE_SCHEMA,
+        ORGANIZATION_SCHEMA,
+        LOCAL_BUSINESS_SCHEMA,
+        {
+          "@type": "BreadcrumbList",
+          "@id": `${DOMAIN}${page.path}#breadcrumb`,
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${DOMAIN}/` },
+            { "@type": "ListItem", "position": 2, "name": "Services", "item": `${DOMAIN}/services/` },
+            { "@type": "ListItem", "position": 3, "name": page.shortName, "item": `${DOMAIN}${page.path}` }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": `${DOMAIN}${page.path}#service`,
+          "name": page.serviceType,
+          "serviceType": page.serviceType,
+          "description": page.metaDescription,
+          "provider": { "@id": `${DOMAIN}/#organization` },
+          "areaServed": {
+            "@type": "City",
+            "name": "Lahore",
+            "sameAs": "https://en.wikipedia.org/wiki/Lahore"
+          },
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": `${DOMAIN}/order/`,
+            "servicePhone": "+923230112464"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": `${DOMAIN}${page.path}#webpage`,
+          "url": `${DOMAIN}${page.path}`,
+          "name": page.title,
+          "description": page.metaDescription,
+          "inLanguage": "en-PK",
+          "isPartOf": { "@id": `${DOMAIN}/#website` },
+          "about": { "@id": `${DOMAIN}/#localbusiness` },
+          "breadcrumb": { "@id": `${DOMAIN}${page.path}#breadcrumb` },
+          "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".fsl-answer p"] }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": `${DOMAIN}${page.path}#faq`,
+          "mainEntity": page.faqs.map((faq) => ({
+            "@type": "Question",
+            "name": faq.q,
+            "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+          }))
+        }
+      ]
+    }
+  }
 }
 
 const gitDateCache = new Map()
@@ -534,8 +612,8 @@ const ROUTES = [
     path: '/',
     outFile: 'dist/index.html',
     title: 'Online Petrol & Diesel Delivery in Lahore | Zyphuel',
-    description: 'Order Euro-V petrol or diesel to your doorstep in Lahore within 45 mins. Cash on delivery, calibrated meters, OGRA rates.',
-    keywords: "can i buy petrol online, can you buy petrol online, how to buy petrol online, can i order petrol online, how to book petrol online, how to order fuel online, how to order petrol, how to order petrol online near me, how can i get petrol online, online petrol delivery in lahore, petrol home delivery lahore, petrol delivery lahore price, petrol delivery lahore contact number, petrol delivery near me lahore, online petrol delivery near me, diesel home delivery near me, petrol delivery app pakistan, emergency petrol delivery lahore, buy petrol online pakistan, fuel delivery Lahore, diesel delivery Lahore, petrol delivery Lahore, petrol pump near me Lahore, fuel station near me, petrol price today Lahore, diesel price today Lahore, diesel supplier Lahore, fuel agency Lahore, mobile refueling Pakistan, doorstep fuel delivery, generator diesel delivery, generator refueling service, fleet refueling service, on-demand fuel delivery app, fuel delivery DHA Lahore, petrol delivery Gulberg, diesel delivery Johar Town, OGRA compliant fuel rates, what is Zyphuel, is Zyphuel safe, Zyphuel mobile app, Zyphuel APK download, emergency fuel delivery Lahore, petrol delivery near me, petrol price in Pakistan today, diesel price in Pakistan today, today petrol rate in Pakistan, which app delivers petrol, can petrol be delivered at home, doorstep diesel delivery, best delivery app in Pakistan, diesel delivery companies",
+    description: 'Order Euro-V petrol or diesel to your doorstep in Lahore in 45 mins — a metered petrol refill at home from 5 L, Rs. 300 fee, COD, OGRA rates.',
+    keywords: "can i buy petrol online, can you buy petrol online, how to buy petrol online, can i order petrol online, how to book petrol online, how to order fuel online, how to order petrol, how to order petrol online near me, how can i get petrol online, online petrol delivery in lahore, petrol home delivery lahore, petrol delivery lahore price, petrol delivery lahore contact number, petrol delivery near me lahore, online petrol delivery near me, diesel home delivery near me, petrol delivery app pakistan, emergency petrol delivery lahore, buy petrol online pakistan, fuel delivery Lahore, diesel delivery Lahore, petrol delivery Lahore, petrol pump near me Lahore, fuel station near me, petrol price today Lahore, diesel price today Lahore, diesel supplier Lahore, fuel agency Lahore, mobile refueling Pakistan, doorstep fuel delivery, generator diesel delivery, generator refueling service, fleet refueling service, on-demand fuel delivery app, fuel delivery DHA Lahore, petrol delivery Gulberg, diesel delivery Johar Town, OGRA compliant fuel rates, what is Zyphuel, is Zyphuel safe, Zyphuel mobile app, Zyphuel APK download, emergency fuel delivery Lahore, petrol delivery near me, petrol price in Pakistan today, diesel price in Pakistan today, today petrol rate in Pakistan, which app delivers petrol, can petrol be delivered at home, doorstep diesel delivery, best delivery app in Pakistan, diesel delivery companies, petrol refill, petrol refill at home, fuel near me, diesel refueling services",
     canonical: `${DOMAIN}/`,
     ogImage: `${DOMAIN}/images/og-social-card.jpg`,
     ogType: 'website',
@@ -1436,8 +1514,11 @@ const ROUTES = [
         "@graph": articleGraph
       }
     }
-  })
+  }),
+  ...FUEL_SERVICE_PAGES.map(buildServiceLandingRoute)
 ]
+
+const SERVICE_LANDING_PATHS = new Set(FUEL_SERVICE_PAGES.map((page) => page.path))
 
 async function prerender() {
   console.log('🚀 Starting Zyphuel Static Site Generation (SSG) Pre-rendering...')
@@ -1735,6 +1816,13 @@ async function prerender() {
             } catch (e) {}
           }
         }
+      } else if (SERVICE_LANDING_PATHS.has(r.path)) {
+        const page = FUEL_SERVICE_PAGES.find((p) => p.path === r.path)
+        priority = '0.85'
+        changefreq = 'weekly'
+        imageLoc = `${DOMAIN}${page.image}`
+        imageTitle = page.title
+        imageCaption = page.metaDescription
       } else if (r.path === '/privacy/' || r.path === '/terms/') {
         priority = '0.7'
         changefreq = 'monthly'

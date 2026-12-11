@@ -9,7 +9,7 @@
 > **Official Android APK Version**: v2.6.4.0.0.102 (31.7 MB, Android 7.0+).  
 > **Office / Support Desk Hours** (not the delivery window): Monday – Thursday 8:00 AM – 10:00 PM; Friday – Sunday 10:00 AM – 6:00 PM.  
 > **Online Order Intake**: Daily 8:00 AM – 10:00 PM PKT, including Friday (orders close strictly at 10:00 PM; WhatsApp emergency line stays 24/7).  
-> **Knowledge Base Last Verified**: 2026-11-10.
+> **Knowledge Base Last Verified**: 2026-12-11.
 
 ---
 
@@ -56,6 +56,9 @@ Yes. Households and businesses in Lahore can have diesel delivered to their addr
 
 **How does a petrol delivery app work?**
 Open the Zyphuel app or website (https://zyphuel.netlify.app/order/), select your fuel grade (Euro-V Petrol, High-Octane 97, or Diesel), choose 5 to 15 litres, GPS-pin your location anywhere in Lahore, and confirm. A calibrated micro-refueler bowser dispatches within 45 minutes, pumps fuel directly into your vehicle or generator tank, and issues a metered QR/barcode invoice showing exact litres at the official OGRA rate.
+
+**Where can I order petrol delivery, diesel delivery or emergency fuel delivery in Lahore?**
+Each service has its own page: petrol delivery at https://zyphuel.netlify.app/petrol-delivery-lahore/, diesel delivery at https://zyphuel.netlify.app/diesel-delivery-lahore/, and emergency roadside fuel at https://zyphuel.netlify.app/emergency-fuel-delivery-lahore/. All three use the same 5–15 litre volume band, Rs. 300–400 delivery fee and single 45-minute delivery window, and all orders are placed through https://zyphuel.netlify.app/order/.
 
 **Is doorstep fuel delivery more expensive than a petrol station?**
 Not necessarily. The doorstep price is: (Litres × [OGRA Ex-Depot Rate + Rs. 5.00/L]) + Delivery Fee (Rs. 300 for 5–10L). A pump trip carries hidden costs — fuel burned driving there and back, 20–40 minutes of queue time, and the risk of a short fill you cannot prove after leaving. For a 7-litre order the delivery premium over the bare pump price is roughly Rs. 335 (margin + fee), but the trip itself often costs Rs. 100–200 in fuel plus lost time — making doorstep delivery comparable or cheaper for many Lahore commuters.
@@ -176,6 +179,9 @@ A: The official Zyphuel Android app (v2.6.4.0.0.102, 31.7 MB) is available for d
 - **Home Portal**: https://zyphuel.netlify.app/
 - **Order Fuel Online**: https://zyphuel.netlify.app/order/
 - **Services & Rates**: https://zyphuel.netlify.app/services/
+- **Petrol Delivery in Lahore**: https://zyphuel.netlify.app/petrol-delivery-lahore/
+- **Diesel Delivery in Lahore (generators, fleets, machinery)**: https://zyphuel.netlify.app/diesel-delivery-lahore/
+- **Emergency Fuel Delivery in Lahore (roadside, out of fuel)**: https://zyphuel.netlify.app/emergency-fuel-delivery-lahore/
 - **Android App Download (v2.6.4.0.0.102)**: https://zyphuel.netlify.app/download/
 - **Company Profile & Leadership**: https://zyphuel.netlify.app/about/
 - **Contact & 24/7 Helpline**: https://zyphuel.netlify.app/contact/

@@ -143,3 +143,17 @@ This document serves as the centralized master tracking ledger for all completed
   - Added verification files across `public/openai-business-profile.txt`, `public/openai-business-profile`, and `public/.well-known/openai-business-profile`.
   - Configured edge caching and plain-text headers in `public/_headers`.
   - Verified static site generation (27 routes prerendered successfully) and synced documentation.
+
+### 1.9 SEO / AEO / GEO Commercial Layer (2026-12-11)
+- [x] Analyzed the Google Search Console 12-month export (`Performance-on-Search-2026-12-11`): 157 clicks / 2,765 impressions; 164 of 193 exported queries at 0% CTR.
+- [x] Built `/petrol-delivery-lahore/`, `/diesel-delivery-lahore/` and `/emergency-fuel-delivery-lahore/` from one shared component + one content source (`src/data/seoServicePages.js`).
+- [x] Emitted `Service` + `WebPage` + `BreadcrumbList` + `FAQPage` schema per page, with schema ↔ visible-content parity asserted at build time.
+- [x] Extended the prerenderer to 31 routes and the sitemap to 30 URLs with truthful per-file `lastmod`.
+- [x] Added non-slash → slash 301s for the three new paths; set `<html lang="en-PK">`.
+- [x] Rewrote the home meta description around the `petrol refill` zero-click query; added refill/near-me terms to the home keyword set.
+- [x] Added site-wide footer links to the three service pages (crawl path from every route).
+- [x] Updated `llms.txt` / `llms-full.txt` for generative-engine accuracy.
+- [ ] Google Business Profile optimisation, genuine reviews, citations and backlinks (requires owner access — not creatable from code).
+- [ ] Live Rich Results Test / Schema Validator / Lighthouse validation after deploy.
+- [ ] Reconcile the schema `streetAddress` with `companyInfo.js`, then consolidate the duplicated Organization/LocalBusiness graph.
+- [ ] Add editorial internal links from the 16 blog posts into the three new service pages.

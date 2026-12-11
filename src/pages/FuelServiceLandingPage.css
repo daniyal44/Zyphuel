@@ -1,0 +1,400 @@
+/* ==========================================================================
+   Service landing pages (/petrol-delivery-lahore/, /diesel-delivery-lahore/,
+   /emergency-fuel-delivery-lahore/).
+
+   Scoped class prefix `fsl-` so nothing here can affect existing pages. All
+   colours come from the tokens declared in src/index.css.
+   ========================================================================== */
+
+.fsl-main {
+  padding: 112px 0 72px;
+  background: var(--bg-primary, #ffffff);
+}
+
+.fsl-container {
+  max-width: 900px;
+}
+
+.fsl-breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--text-secondary, #475569);
+  margin-bottom: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+.fsl-breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fsl-breadcrumbs li + li::before {
+  content: '/';
+  color: #cbd5e1;
+}
+
+.fsl-breadcrumbs a {
+  color: var(--accent-color, #0369a1);
+}
+
+.fsl-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.fsl-breadcrumbs [aria-current='page'] {
+  color: var(--text-primary, #0f172a);
+  font-weight: 600;
+}
+
+.fsl-header h1 {
+  font-size: clamp(1.75rem, 4.4vw, 2.6rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-primary, #0f172a);
+  margin-bottom: 16px;
+}
+
+.fsl-standfirst {
+  font-size: 1.06rem;
+  color: var(--text-secondary, #475569);
+  margin-bottom: 22px;
+}
+
+.fsl-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.fsl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: var(--radius-full, 9999px);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.2;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fsl-btn:hover {
+  transform: translateY(-1px);
+}
+
+.fsl-btn-primary {
+  background: var(--accent-color, #0369a1);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(3, 105, 161, 0.28);
+}
+
+.fsl-btn-primary:hover {
+  background: var(--accent-color-hover, #075985);
+}
+
+.fsl-btn-secondary {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.fsl-btn-ghost {
+  background: transparent;
+  color: var(--accent-color, #0369a1);
+  border-color: rgba(3, 105, 161, 0.35);
+}
+
+.fsl-answer {
+  background: linear-gradient(135deg, rgba(3, 105, 161, 0.08), rgba(14, 165, 233, 0.04));
+  border: 1px solid rgba(3, 105, 161, 0.22);
+  border-left: 4px solid var(--accent-color, #0369a1);
+  border-radius: var(--radius-md, 16px);
+  padding: 20px 22px;
+  margin: 0 0 26px;
+}
+
+.fsl-answer h2 {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent-color, #0369a1);
+  margin-bottom: 8px;
+}
+
+.fsl-answer p {
+  font-size: 1.02rem;
+  color: var(--text-primary, #0f172a);
+  margin: 0;
+}
+
+.fsl-section {
+  margin-top: 38px;
+}
+
+.fsl-section > h2 {
+  font-size: clamp(1.25rem, 2.8vw, 1.6rem);
+  line-height: 1.3;
+  color: var(--text-primary, #0f172a);
+  margin-bottom: 12px;
+}
+
+.fsl-paragraph {
+  color: var(--text-secondary, #475569);
+  margin-bottom: 14px;
+}
+
+.fsl-list {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 4px;
+  display: grid;
+  gap: 9px;
+}
+
+.fsl-list li {
+  position: relative;
+  padding-left: 26px;
+  color: var(--text-secondary, #475569);
+}
+
+.fsl-list li::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 0.62em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-color, #0369a1);
+}
+
+.fsl-steps {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 4px;
+  display: grid;
+  gap: 14px;
+  counter-reset: none;
+}
+
+.fsl-steps li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: var(--surface-card, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-md, 16px);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-sm, 0 2px 8px rgba(15, 23, 42, 0.02));
+}
+
+.fsl-steps p {
+  margin: 2px 0 0;
+  color: var(--text-secondary, #475569);
+  font-size: 0.95rem;
+}
+
+.fsl-step-number {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-color, #0369a1);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.fsl-table-wrap {
+  overflow-x: auto;
+  margin: 16px 0 12px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-md, 16px);
+  background: var(--surface-card, #ffffff);
+}
+
+.fsl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  min-width: 320px;
+}
+
+.fsl-table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-secondary, #475569);
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.fsl-table th,
+.fsl-table td {
+  padding: 10px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.fsl-table thead th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary, #475569);
+  background: #f8fafc;
+}
+
+.fsl-table tbody th {
+  font-weight: 600;
+  color: var(--text-primary, #0f172a);
+}
+
+.fsl-table tbody tr:last-child th,
+.fsl-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.fsl-note {
+  font-size: 0.88rem;
+  color: var(--text-secondary, #475569);
+  background: #f8fafc;
+  border-radius: var(--radius-sm, 8px);
+  padding: 12px 14px;
+}
+
+.fsl-areas {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px;
+}
+
+.fsl-areas li {
+  font-size: 0.92rem;
+  color: var(--text-secondary, #475569);
+  padding: 8px 12px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-sm, 8px);
+  background: var(--surface-card, #ffffff);
+}
+
+.fsl-faq {
+  display: grid;
+  gap: 10px;
+}
+
+.fsl-faq-item {
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-md, 16px);
+  background: var(--surface-card, #ffffff);
+  padding: 4px 16px;
+}
+
+.fsl-faq-item summary {
+  cursor: pointer;
+  padding: 12px 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fsl-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.fsl-faq-item summary::after {
+  content: '+';
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-color, #0369a1);
+  flex: 0 0 auto;
+}
+
+.fsl-faq-item[open] summary::after {
+  content: '–';
+}
+
+.fsl-faq-item h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+  margin: 0;
+}
+
+.fsl-faq-item p {
+  margin: 0 0 14px;
+  color: var(--text-secondary, #475569);
+  font-size: 0.95rem;
+}
+
+.fsl-related {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.fsl-related a {
+  display: block;
+  height: 100%;
+  padding: 16px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-md, 16px);
+  background: var(--surface-card, #ffffff);
+  box-shadow: var(--shadow-sm, 0 2px 8px rgba(15, 23, 42, 0.02));
+  color: var(--text-primary, #0f172a);
+}
+
+.fsl-related a:hover {
+  border-color: rgba(3, 105, 161, 0.4);
+  box-shadow: var(--shadow-md, 0 4px 20px rgba(15, 23, 42, 0.04));
+}
+
+.fsl-related strong {
+  display: block;
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+  color: var(--accent-color, #0369a1);
+}
+
+.fsl-related span {
+  font-size: 0.88rem;
+  color: var(--text-secondary, #475569);
+}
+
+.fsl-final-cta {
+  border-top: 1px solid var(--border-color, #e2e8f0);
+  padding-top: 28px;
+}
+
+.fsl-final-cta a {
+  color: var(--accent-color, #0369a1);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .fsl-main {
+    padding: 96px 0 56px;
+  }
+
+  .fsl-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

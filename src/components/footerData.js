@@ -49,6 +49,11 @@ export const footerData = {
   quickLinks: [
     { label: 'Home', to: '/' },
     { label: 'Services & Rates', to: '/services/' },
+    // Dedicated commercial landing pages. Linked site-wide from the prerendered
+    // footer so each one is reachable in a single click from every page.
+    { label: 'Petrol Delivery in Lahore', to: '/petrol-delivery-lahore/' },
+    { label: 'Diesel Delivery in Lahore', to: '/diesel-delivery-lahore/' },
+    { label: 'Emergency Fuel Delivery', to: '/emergency-fuel-delivery-lahore/' },
     { label: 'About Us & Team', to: '/about/' },
     { label: 'Blog & Articles', to: '/blog/' },
     { label: 'Order Fuel Dispatch', to: '/order/' },
