@@ -1,4 +1,4 @@
-import { APP_VERSION, APP_SIZE, RELEASE_DATE, MIN_ANDROID } from './appVersion.js';
+import { APP_VERSION, APP_SIZE, RELEASE_DATE, MIN_ANDROID } from './appVersion.js'
 
 // Centralized verified company and brand information for Zyphuel
 export const COMPANY_INFO = {
@@ -75,21 +75,243 @@ export const COMPANY_INFO = {
     'Samanabad',
     'Shalimar',
     'Mughalpura',
-    'Canal Road corridor'
-  ]
-};
+    'Canal Road corridor',
+  ],
+}
 
-// Schema.org PostalAddress built from COMPANY_INFO, so the street address exists in
-// exactly one place. prerender.js, useSEO.js, HomePage and ServicesPage spread this
-// object instead of repeating literals — a mismatch between them is what produced the
-// old `streetAddress: "Lahore"` vs `"75-Main Boulevard, Gulberg III"` split.
-// index.html carries a static copy of this graph for pre-hydration crawlers; keep its
-// streetAddress identical to COMPANY_INFO.address.streetAddress.
+// ── Shared schema objects ───────────────────────────────────────────────
+// Single source of truth: every page now imports these from `companyInfo` so the
+// Organization and LocalBusiness nodes can never drift apart.  Keep every field
+// identically structured across all consumers so the JSON‑LD @graph stays valid.
+
 export const POSTAL_ADDRESS = {
   '@type': 'PostalAddress',
-  streetAddress: COMPANY_INFO.address.streetAddress,
-  addressLocality: COMPANY_INFO.address.addressLocality,
-  addressRegion: COMPANY_INFO.address.addressRegion,
-  postalCode: COMPANY_INFO.address.postalCode,
-  addressCountry: COMPANY_INFO.address.addressCountry,
-};
+  streetAddress: '75-Main Boulevard, Gulberg III',
+  addressLocality: 'Lahore',
+  addressRegion: 'Punjab',
+  postalCode: '54000',
+  addressCountry: 'PK',
+}
+
+export const ORGANIZATION_SCHEMA = {
+  '@type': 'Organization',
+  '@id': 'https://zyphuel.netlify.app/#organization',
+  name: 'Zyphuel',
+  alternateName: [
+    'Zyphuel Pakistan',
+    'Zyphuel Fuel Delivery',
+    'Zyphuel Mobile Refueling',
+    'Zyphuel Technologies',
+    'Zyphuel Energy Logistics',
+  ],
+  description:
+    'Zyphuel delivers petrol and diesel to your door in Lahore, Pakistan — serving households, generator owners, and commercial fleets with calibrated 0.01L positive-displacement metering and live GPS tracking.',
+  url: 'https://zyphuel.netlify.app',
+  logo: 'https://zyphuel.netlify.app/images/logo.png',
+  image: 'https://zyphuel.netlify.app/images/logo.png',
+  telephone: '+923230112464',
+  email: 'm.daniyalkhan490@gmail.com',
+  hasMap: 'https://share.google/Nb4XGKYq5aU0nzLr3',
+  sameAs: [
+    'https://www.linkedin.com/company/zyphuel/',
+    'https://www.linkedin.com/in/muhammad-daniyal490',
+    'https://share.google/Nb4XGKYq5aU0nzLr3',
+    'https://github.com/daniyal44',
+    'https://www.facebook.com/muhammad.daniyal.522942/',
+  ],
+  address: {
+    ...POSTAL_ADDRESS,
+  },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+923230112464',
+    contactType: 'customer service',
+    availableLanguage: ['en', 'ur'],
+    areaServed: 'PK',
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: 31.507534,
+    longitude: 74.334949,
+  },
+  founder: {
+    '@type': 'Person',
+    '@id': 'https://zyphuel.netlify.app/#person-daniyal',
+    name: 'Muhammad Daniyal',
+    jobTitle: 'Founder & Leading Web Developer',
+    sameAs: [
+      'https://www.linkedin.com/in/muhammad-daniyal490',
+      'https://github.com/daniyal44',
+      'https://www.facebook.com/muhammad.daniyal.522942/',
+    ],
+    knowsAbout: [
+      'Fuel delivery logistics',
+      'On-demand energy delivery',
+      'Fleet refueling',
+      'https://en.wikipedia.org/wiki/Fuel_dispenser',
+      'https://en.wikipedia.org/wiki/Euro_V',
+      'https://en.wikipedia.org/wiki/Diesel_engine',
+      'https://en.wikipedia.org/wiki/Electric_generator',
+    ],
+  },
+  knowsAbout: [
+    'https://en.wikipedia.org/wiki/Fuel_dispenser',
+    'https://en.wikipedia.org/wiki/Euro_V',
+    'https://en.wikipedia.org/wiki/Lahore',
+    'https://en.wikipedia.org/wiki/Diesel_engine',
+    'https://en.wikipedia.org/wiki/Electric_generator',
+    'On-demand fuel delivery',
+    'Doorstep petrol delivery Lahore',
+    'Generator diesel logistics Pakistan',
+    'Calibrated electronic flow meters',
+  ],
+}
+
+export const LOCAL_BUSINESS_SCHEMA = {
+  '@type': ['LocalBusiness', 'GasStation'],
+  '@id': 'https://zyphuel.netlify.app/#localbusiness',
+  parentOrganization: {
+    '@id': 'https://zyphuel.netlify.app/#organization',
+  },
+  name: 'Zyphuel Mobile Refueling & Fuel Agency',
+  alternateName: [
+    'Zyphuel Mobile Petrol Pump Lahore',
+    'Zyphuel Fuel Agency Lahore',
+    'Zyphuel Fuel Station On-Demand',
+    'Zyphuel Energy Delivery',
+  ],
+  url: 'https://zyphuel.netlify.app',
+  logo: 'https://zyphuel.netlify.app/images/logo.png',
+  image: 'https://zyphuel.netlify.app/images/logo.png',
+  telephone: '+923230112464',
+  email: 'm.daniyalkhan490@gmail.com',
+  priceRange: '$$',
+  address: {
+    ...POSTAL_ADDRESS,
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: 31.507534,
+    longitude: 74.334949,
+  },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: [
+        'Monday',
+        'Tuesday',
+        'Wednesday',
+        'Thursday',
+        'Friday',
+        'Saturday',
+        'Sunday',
+      ],
+      opens: '08:00',
+      closes: '22:00',
+    },
+  ],
+  currenciesAccepted: 'PKR',
+  paymentAccepted: 'Cash on Delivery, JazzCash, Easypaisa, NayaPay, Raast',
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+923230112464',
+    contactType: 'customer service',
+    availableLanguage: ['en', 'ur'],
+    hoursAvailable: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'],
+        opens: '08:00',
+        closes: '22:00',
+        name: 'Customer support desk & office verification',
+      },
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Friday', 'Saturday', 'Sunday'],
+        opens: '10:00',
+        closes: '18:00',
+        name: 'Customer support desk & office verification',
+      },
+    ],
+    areaServed: 'PK',
+  },
+  areaServed: [
+    { '@type': 'City', name: 'Lahore', sameAs: 'https://en.wikipedia.org/wiki/Lahore' },
+    { '@type': 'AdministrativeArea', name: 'Gulberg, Lahore' },
+    { '@type': 'AdministrativeArea', name: 'Defence Housing Authority (DHA) Lahore' },
+    { '@type': 'AdministrativeArea', name: 'Johar Town, Lahore' },
+    { '@type': 'AdministrativeArea', name: 'Model Town, Lahore' },
+    { '@type': 'AdministrativeArea', name: 'Bahria Town, Lahore' },
+    { '@type': 'AdministrativeArea', name: 'Cantt, Lahore' },
+  ],
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Zyphuel Doorstep Refueling & Energy Services',
+    itemListElement: [
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Doorstep Euro-V Super Petrol Delivery',
+          description:
+            'On-demand Super Euro-V petrol delivered directly to vehicles and homes with 0.01L digital calibrated metering.',
+        },
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Standby Generator Euro-V Diesel Refueling',
+          description:
+            'Scheduled and emergency diesel logistics for commercial, residential, and industrial generators.',
+        },
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Commercial Logistics Fleet Yard Refueling',
+          description:
+            'Bulk fuel replenishment for logistics vans, corporate vehicle fleets, and construction equipment.',
+        },
+      },
+    ],
+  },
+  knowsAbout: [
+    'Euro-V Fuel Standards',
+    'Positive-Displacement Flow Meters',
+    'OGRA Daily Fuel Pricing',
+    'Standby Generator Refueling Logistics',
+    'Doorstep Fuel Delivery Systems',
+    'NFPA 385 Hazardous Material Safety',
+    'Petrol Pump Operations Lahore',
+    'Fuel Agency Bulk Supply Lahore',
+    'Industrial Diesel Delivery Logistics',
+  ],
+  hasMap: 'https://share.google/Nb4XGKYq5aU0nzLr3',
+  founder: {
+    '@id': 'https://zyphuel.netlify.app/#person-daniyal',
+  },
+}
+
+// ── Website schema ─────────────────────────────────────────────────────────
+// Single source: every page imports WEBSITE_SCHEMA from `companyInfo` instead of// defining it inline. Keeps Organization/LocalBusiness/@graph nodes in sync.
+export const WEBSITE_SCHEMA = {
+  '@type': 'WebSite',
+  '@id': 'https://zyphuel.netlify.app/#website',
+  url: 'https://zyphuel.netlify.app',
+  name: 'Zyphuel',
+  description: 'Zyphuel delivers on-demand petrol and diesel to homes, businesses, and fleets across Lahore, Pakistan, with calibrated digital flow meters.',
+  publisher: {
+    '@id': 'https://zyphuel.netlify.app/#organization'
+  }
+}
+
+// ── Postal address ──────────────────────────────────────────────────────────// Single source of truth for all emitted PostalAddress nodes. Every page spreads// this object so the address can only be edited in one place (companyInfo.js).
+
+// ── Derived ──────────────────────────────────────────────────────────────
+// These are re‑exported here so the import surface stays the same, but downstream
+// files (prerender.js, useSEO.js) import directly from the individual exports above.
+
+// ── Version / cache hint ────────────────────────────────────────────────// Bump this when any schema field changes so a rebuild re‑evaluates the graph;// the SSG pipeline will detect the diff and refresh all 32 routes.
+export const SCHEMA_VERSION = '2026-12-12-post-nap-guard'

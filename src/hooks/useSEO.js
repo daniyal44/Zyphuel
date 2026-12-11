@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { POSTAL_ADDRESS } from '../data/companyInfo'
+import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA } from '../data/companyInfo'
 
 // Baseline keywords describing what Zyphuel actually offers. Keep this list short and
 // strictly relevant — unrelated or trending terms count as keyword stuffing.
@@ -37,153 +37,6 @@ const DEFAULT_KEYWORDS = [
   'fuel delivery app lahore',
   'petrol delivery near me lahore'
 ]
-
-// Global Knowledge Graph Objects (AEO, GEO, VSO, Local SEO)
-const GLOBAL_ORGANIZATION = {
-  "@type": "Organization",
-  "@id": "https://zyphuel.netlify.app/#organization",
-  "name": "Zyphuel",
-  "url": "https://zyphuel.netlify.app",
-  "logo": "https://zyphuel.netlify.app/images/og-social-card.jpg",
-  "image": "https://zyphuel.netlify.app/images/og-social-card.jpg",
-  "telephone": "+923230112464",
-  "email": "m.daniyalkhan490@gmail.com",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+923230112464",
-    "contactType": "customer service",
-    "availableLanguage": ["en", "ur"],
-    "areaServed": "PK",
-    "hoursAvailable": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
-        "opens": "08:00",
-        "closes": "22:00",
-        "name": "Customer support desk & office verification"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Friday", "Saturday", "Sunday"],
-        "opens": "10:00",
-        "closes": "18:00",
-        "name": "Customer support desk & office verification"
-      }
-    ]
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/zyphuel/",
-    "https://www.linkedin.com/in/muhammad-daniyal490",
-    "https://github.com/daniyal44",
-    "https://www.facebook.com/muhammad.daniyal.522942/"
-  ]
-}
-
-const GLOBAL_LOCAL_BUSINESS = {
-  "@type": ["LocalBusiness", "GasStation"],
-  "@id": "https://zyphuel.netlify.app/#localbusiness",
-  "name": "Zyphuel Mobile Refueling",
-  "parentOrganization": {
-    "@id": "https://zyphuel.netlify.app/#organization"
-  },
-  "url": "https://zyphuel.netlify.app",
-  "logo": "https://zyphuel.netlify.app/images/og-social-card.jpg",
-  "image": "https://zyphuel.netlify.app/images/og-social-card.jpg",
-  "telephone": "+923230112464",
-  "email": "m.daniyalkhan490@gmail.com",
-  "priceRange": "$$",
-  "address": { ...POSTAL_ADDRESS },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 31.507534,
-    "longitude": 74.334949
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "08:00",
-      "closes": "22:00"
-    }
-  ],
-  "currenciesAccepted": "PKR",
-  "paymentAccepted": "Cash on Delivery, JazzCash, Easypaisa, NayaPay, Raast",
-  "areaServed": [
-    { "@type": "City", "name": "Lahore", "sameAs": "https://en.wikipedia.org/wiki/Lahore" },
-    { "@type": "AdministrativeArea", "name": "Gulberg, Lahore" },
-    { "@type": "AdministrativeArea", "name": "Defence Housing Authority (DHA) Lahore" },
-    { "@type": "AdministrativeArea", "name": "Johar Town, Lahore" },
-    { "@type": "AdministrativeArea", "name": "Model Town, Lahore" },
-    { "@type": "AdministrativeArea", "name": "Bahria Town, Lahore" },
-    { "@type": "AdministrativeArea", "name": "Cantt, Lahore" }
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Zyphuel Doorstep Refueling & Energy Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Doorstep Euro-V Super Petrol Delivery",
-          "description": "On-demand Super Euro-V petrol delivered directly to vehicles and homes with 0.01L digital calibrated metering."
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Standby Generator Euro-V Diesel Refueling",
-          "description": "Scheduled and emergency diesel logistics for commercial, residential, and industrial generators."
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Commercial Logistics Fleet Yard Refueling",
-          "description": "Bulk fuel replenishment for logistics vans, corporate vehicle fleets, and construction equipment."
-        }
-      }
-    ]
-  },
-  "knowsAbout": [
-    "Euro-V Fuel Standards",
-    "Positive-Displacement Flow Meters",
-    "OGRA Daily Fuel Pricing",
-    "Standby Generator Refueling Logistics",
-    "Doorstep Fuel Delivery Systems",
-    "NFPA 385 Hazardous Material Safety"
-  ],
-  "hasMap": "https://share.google/Nb4XGKYq5aU0nzLr3",
-  "founder": {
-    "@type": "Person",
-    "@id": "https://zyphuel.netlify.app/#person-daniyal",
-    "name": "Muhammad Daniyal",
-    "jobTitle": "Founder & Leading Web Developer of Zyphuel",
-    "sameAs": [
-      "https://www.linkedin.com/in/muhammad-daniyal490",
-      "https://github.com/daniyal44",
-      "https://www.facebook.com/muhammad.daniyal.522942/"
-    ]
-  }
-}
-
-const GLOBAL_WEBSITE = {
-  "@type": "WebSite",
-  "@id": "https://zyphuel.netlify.app/#website",
-  "url": "https://zyphuel.netlify.app",
-  "name": "Zyphuel",
-  "description": "On-demand petrol and diesel delivery for homes, generators and commercial fleets in Lahore, Pakistan.",
-  "image": "https://zyphuel.netlify.app/images/og-social-card.jpg",
-  "publisher": {
-    "@id": "https://zyphuel.netlify.app/#organization"
-  },
-  "speakable": {
-    "@type": "SpeakableSpecification",
-    "cssSelector": [".hero-title", ".hero-description", "h1", "h2"]
-  }
-}
 
 export function useSEO({ title, description, keywords, schema, image, url, type, canonicalPath, imageAlt, imageWidth, imageHeight }) {
   useEffect(() => {
@@ -337,9 +190,9 @@ export function useSEO({ title, description, keywords, schema, image, url, type,
     }
 
     let finalGraph = [
-      GLOBAL_WEBSITE,
-      GLOBAL_ORGANIZATION,
-      GLOBAL_LOCAL_BUSINESS,
+      WEBSITE_SCHEMA,
+      ORGANIZATION_SCHEMA,
+      LOCAL_BUSINESS_SCHEMA,
       breadcrumbSchema
     ]
 
