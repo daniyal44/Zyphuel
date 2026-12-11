@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { POSTAL_ADDRESS } from '../data/companyInfo'
 
 // Baseline keywords describing what Zyphuel actually offers. Keep this list short and
 // strictly relevant — unrelated or trending terms count as keyword stuffing.
@@ -91,14 +92,7 @@ const GLOBAL_LOCAL_BUSINESS = {
   "telephone": "+923230112464",
   "email": "m.daniyalkhan490@gmail.com",
   "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "75-Main Boulevard, Gulberg III",
-    "addressLocality": "Lahore",
-    "addressRegion": "Punjab",
-    "postalCode": "54000",
-    "addressCountry": "PK"
-  },
+  "address": { ...POSTAL_ADDRESS },
   "geo": {
     "@type": "GeoCoordinates",
     "latitude": 31.507534,

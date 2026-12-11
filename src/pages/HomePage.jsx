@@ -9,6 +9,7 @@ import ScrollAnimationSection from '../components/ScrollAnimationSection'
 import HeroGraphic from '../components/HeroGraphic'
 import { useSEO } from '../hooks/useSEO'
 import { APP_VERSION } from '../data/appVersion'
+import { POSTAL_ADDRESS } from '../data/companyInfo'
 export default function HomePage() {
   const [activeFilter, setActiveFilter] = useState('All')
   const [selectedArticle, setSelectedArticle] = useState(null)
@@ -209,14 +210,7 @@ export default function HomePage() {
         "https://share.google/Nb4XGKYq5aU0nzLr3",
         "https://www.facebook.com/muhammad.daniyal.522942/"
       ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "75-Main Boulevard, Gulberg III",
-        "addressLocality": "Lahore",
-        "addressRegion": "Punjab",
-        "postalCode": "54000",
-        "addressCountry": "PK"
-      },
+      "address": { ...POSTAL_ADDRESS },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": 31.507534,

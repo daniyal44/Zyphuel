@@ -7,6 +7,7 @@ import { APP_VERSION, APP_SIZE, RELEASE_DATE, MIN_ANDROID } from './src/data/app
 import { ALL_SERVICE_FAQS } from './src/data/servicesFaqs.js'
 import { SERVICES_DEEP_DIVE, DOWNLOAD_DEEP_DIVE, ORDER_DEEP_DIVE } from './src/data/pageDeepDives.js'
 import { FUEL_SERVICE_PAGES } from './src/data/seoServicePages.js'
+import { POSTAL_ADDRESS } from './src/data/companyInfo.js'
 
 // Shared helper: a WebPage node that dates each page honestly. Google uses
 // dateModified as a freshness signal, so it is set to the day the page copy
@@ -105,14 +106,7 @@ const ORGANIZATION_SCHEMA = {
     "https://github.com/daniyal44",
     "https://www.facebook.com/muhammad.daniyal.522942/"
   ],
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "75-Main Boulevard, Gulberg III",
-    "addressLocality": "Lahore",
-    "addressRegion": "Punjab",
-    "postalCode": "54000",
-    "addressCountry": "PK"
-  },
+  "address": { ...POSTAL_ADDRESS },
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+923230112464",
@@ -177,14 +171,7 @@ const LOCAL_BUSINESS_SCHEMA = {
   "telephone": "+923230112464",
   "email": "m.daniyalkhan490@gmail.com",
   "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "75-Main Boulevard, Gulberg III",
-    "addressLocality": "Lahore",
-    "addressRegion": "Punjab",
-    "postalCode": "54000",
-    "addressCountry": "PK"
-  },
+  "address": { ...POSTAL_ADDRESS },
   "geo": {
     "@type": "GeoCoordinates",
     "latitude": 31.507534,

@@ -17,7 +17,7 @@ export const COMPANY_INFO = {
   hasMap: 'https://share.google/Nb4XGKYq5aU0nzLr3',
   headquarters: 'Lahore, Pakistan.',
   address: {
-    streetAddress: 'Lahore',
+    streetAddress: '75-Main Boulevard, Gulberg III',
     addressLocality: 'Lahore',
     addressRegion: 'Punjab',
     postalCode: '54000',
@@ -77,4 +77,19 @@ export const COMPANY_INFO = {
     'Mughalpura',
     'Canal Road corridor'
   ]
+};
+
+// Schema.org PostalAddress built from COMPANY_INFO, so the street address exists in
+// exactly one place. prerender.js, useSEO.js, HomePage and ServicesPage spread this
+// object instead of repeating literals — a mismatch between them is what produced the
+// old `streetAddress: "Lahore"` vs `"75-Main Boulevard, Gulberg III"` split.
+// index.html carries a static copy of this graph for pre-hydration crawlers; keep its
+// streetAddress identical to COMPANY_INFO.address.streetAddress.
+export const POSTAL_ADDRESS = {
+  '@type': 'PostalAddress',
+  streetAddress: COMPANY_INFO.address.streetAddress,
+  addressLocality: COMPANY_INFO.address.addressLocality,
+  addressRegion: COMPANY_INFO.address.addressRegion,
+  postalCode: COMPANY_INFO.address.postalCode,
+  addressCountry: COMPANY_INFO.address.addressCountry,
 };

@@ -266,12 +266,19 @@ Validated by parsing every prerendered `index.html` and running the JSON-LD thro
 **Google Rich Results Test / Schema Markup Validator were not run** — both require a
 live public URL fetch. Run them after deploy on the three URLs above.
 
-**Known pre-existing schema risk (not changed):** `LocalBusiness` is typed
+**NAP reconciliation (resolved 2026-12-11, Phase 29):** `LocalBusiness` was typed
 `["LocalBusiness", "GasStation"]` with `streetAddress: "75-Main Boulevard, Gulberg III"`
-in `prerender.js` and `useSEO.js`, while `src/data/companyInfo.js` only records
-`streetAddress: "Lahore"`. Only one of those can be the verified address. It was left
-alone because it may match the real Google Business Profile, and changing NAP blind is
-worse than flagging it. **Confirm the registered address, then make all three agree.**
+in `prerender.js` and `useSEO.js`, while `src/data/companyInfo.js` recorded only
+`streetAddress: "Lahore"`. The repo's own evidence pointed one way: the address appears in
+`README.md`, `docs/pages/contact.md`, `docs/changes.md` and every emitted graph, and no
+document supported `"Lahore"` as a street address — it duplicated `addressLocality`.
+
+The single value now lives in `COMPANY_INFO.address` and is exported as
+`POSTAL_ADDRESS`, which `prerender.js`, `useSEO.js`, `HomePage.jsx` and `ServicesPage.jsx`
+spread instead of repeating literals. `index.html` keeps a static copy for pre-hydration
+crawlers and matches it. Build check: 31 prerendered HTML files, 42 `PostalAddress` nodes,
+**1 distinct variant**. Owner action remaining: confirm the value equals the Google
+Business Profile listing, and change `COMPANY_INFO.address` (one line) if it does not.
 
 ---
 
@@ -423,11 +430,11 @@ Inferable gaps:
 | 3 | Bing IndexNow returns **403 `UserForbiddedToAccessSite`** | Repo owner | Import the site from Google Search Console once in Bing Webmaster Tools; the build already submits correctly for Yandex (HTTP 200) |
 | 4 | Validate the 3 URLs in Rich Results Test + Schema Markup Validator | Repo owner | Needs the live URL |
 | 5 | Re-run Lighthouse on `/`, `/services/`, `/petrol-delivery-lahore/` | Repo owner / next cycle | Record in `docs/audits/` |
-| 6 | **NAP inconsistency** — schema `streetAddress` vs `companyInfo.js` | Repo owner decision | Confirm the registered address, then align `prerender.js`, `useSEO.js`, `companyInfo.js` |
+| 6 | ~~NAP inconsistency — schema `streetAddress` vs `companyInfo.js`~~ **Resolved** | Code + owner confirmation | Single `POSTAL_ADDRESS` source in `companyInfo.js`; 42 address nodes across 31 pages verified as one variant (Phase 29). Owner still confirms it matches the GBP listing. |
 | 7 | Google Business Profile: categories, service list, photos, real reviews | Repo owner (GBP access) | Cannot be done from code; no fake reviews to be created |
 | 8 | Backlinks / citations | Repo owner | Not fabricable from the repo. Genuine options only: Pakistani startup directories, local business listings, LinkedIn company page, OGRA/HDIP-relevant industry mentions. No PBNs, no paid link networks. |
-| 9 | Duplicate `Organization`/`LocalBusiness` schema in `prerender.js` vs `useSEO.js` | Next cycle | Consolidate into one module once #6 is resolved |
-| 10 | Blog posts do not yet link to the new service pages | Next cycle | Highest-value remaining internal-link work |
+| 9 | Duplicate `Organization`/`LocalBusiness` schema in `prerender.js` vs `useSEO.js` | Next cycle | Address is now shared; the rest of the graph is still duplicated and can drift |
+| 10 | ~~Blog posts do not yet link to the new service pages~~ **Done** | Phase 27 | All 18 articles carry a contextual link into their mapped service page |
 
 ---
 

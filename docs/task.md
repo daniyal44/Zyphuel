@@ -156,5 +156,7 @@ This document serves as the centralized master tracking ledger for all completed
 - [x] Built `/automated-fuel-delivery-lahore/` for the `automated fuel delivery` query (13 impressions, position 44.46, previously no matching page): scheduled B2B contract offer, `Service` node with `audience: Business`, 8 FAQs, sitemap 30 → 31 URLs, footer + diesel-page inbound links, `llms.txt` entry.
 - [ ] Google Business Profile optimisation, genuine reviews, citations and backlinks (requires owner access — not creatable from code).
 - [ ] Live Rich Results Test / Schema Validator / Lighthouse validation after deploy.
-- [ ] Reconcile the schema `streetAddress` with `companyInfo.js`, then consolidate the duplicated Organization/LocalBusiness graph.
+- [x] Reconciled the LocalBusiness street address: `COMPANY_INFO.address.streetAddress` is now `75-Main Boulevard, Gulberg III`, exported as `POSTAL_ADDRESS` and spread by `prerender.js`, `useSEO.js`, `HomePage.jsx` and `ServicesPage.jsx` — 31 pages / 42 address nodes verified as a single variant.
+- [ ] Consolidate the rest of the duplicated Organization/LocalBusiness graph (`prerender.js` vs `useSEO.js`) into one shared module — the address no longer drifts, the other fields still can.
+- [ ] Owner: confirm the published street address matches the Google Business Profile listing; if not, change `COMPANY_INFO.address.streetAddress` only.
 - [x] Added editorial internal links from all 18 blog posts into the three new service pages (`src/data/blogServiceLinks.js` + one contextual paragraph per article, mapped 11 petrol / 6 diesel / 1 emergency).

@@ -15,6 +15,7 @@ import {
   serviceArticles
 } from '../data/servicesData'
 import { APP_VERSION } from '../data/appVersion'
+import { POSTAL_ADDRESS } from '../data/companyInfo'
 import { useSEO } from '../hooks/useSEO'
 import { useFuelPrices } from '../context/FuelPriceContext'
 
@@ -131,14 +132,7 @@ export default function ServicesPage() {
             "name": "Zyphuel Mobile Refueling",
             "url": "https://zyphuel.netlify.app",
             "telephone": "+923230112464",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "75-Main Boulevard, Gulberg III",
-              "addressLocality": "Lahore",
-              "addressRegion": "Punjab",
-              "postalCode": "54000",
-              "addressCountry": "PK"
-            }
+            "address": { ...POSTAL_ADDRESS }
           },
           "serviceType": "Energy Logistics and Fuel Delivery",
           "areaServed": "Lahore, Pakistan",
