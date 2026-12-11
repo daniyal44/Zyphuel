@@ -85,6 +85,7 @@ function App() {
             <Route path="/petrol-delivery-lahore/" element={<FuelServiceLandingPage pagePath="/petrol-delivery-lahore/" />} />
             <Route path="/diesel-delivery-lahore/" element={<FuelServiceLandingPage pagePath="/diesel-delivery-lahore/" />} />
             <Route path="/emergency-fuel-delivery-lahore/" element={<FuelServiceLandingPage pagePath="/emergency-fuel-delivery-lahore/" />} />
+            <Route path="/automated-fuel-delivery-lahore/" element={<FuelServiceLandingPage pagePath="/automated-fuel-delivery-lahore/" />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Suspense>

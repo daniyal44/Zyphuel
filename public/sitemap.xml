@@ -349,4 +349,16 @@
       <image:geo_location>Lahore, Punjab, Pakistan</image:geo_location>
     </image:image>
   </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/automated-fuel-delivery-lahore/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://zyphuel.netlify.app/images/tank.png</image:loc>
+      <image:title>Automated Fuel Delivery in Lahore — B2B Contracts | Zyphuel</image:title>
+      <image:caption>Scheduled fuel contracts for generators, fleets and commercial sites in Lahore. Recurring metered dispatch, consolidated invoicing, OGRA + Rs. 5.00/L.</image:caption>
+      <image:geo_location>Lahore, Punjab, Pakistan</image:geo_location>
+    </image:image>
+  </url>
 </urlset>

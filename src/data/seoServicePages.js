@@ -318,6 +318,11 @@ export const FUEL_SERVICE_PAGES = [
         description: 'How industrial and standby generator refueling is planned.',
       },
       {
+        label: 'Scheduled commercial fuel contracts',
+        to: '/automated-fuel-delivery-lahore/',
+        description: 'Recurring generator, fleet and site supply with consolidated invoicing.',
+      },
+      {
         label: 'Order diesel online',
         to: '/order/',
         description: 'Place a metered doorstep diesel order.',
@@ -448,6 +453,190 @@ export const FUEL_SERVICE_PAGES = [
         label: 'Contact the 24/7 helpline',
         to: '/contact/',
         description: 'WhatsApp, call and support desk details.',
+      },
+    ],
+  },
+  {
+    path: '/automated-fuel-delivery-lahore/',
+    slug: 'automated-fuel-delivery-lahore',
+    shortName: 'Automated Fuel Delivery in Lahore',
+    serviceType: 'Scheduled commercial fuel supply',
+    audience: 'Business',
+    image: '/images/tank.png',
+    title: 'Automated Fuel Delivery in Lahore — B2B Contracts | Zyphuel',
+    metaDescription:
+      'Scheduled fuel contracts for generators, fleets and commercial sites in Lahore. Recurring metered dispatch, consolidated invoicing, OGRA + Rs. 5.00/L.',
+    keywords:
+      'automated fuel delivery, automated fuel delivery lahore, b2b fuel delivery lahore, commercial fuel contract lahore, scheduled fuel delivery, generator fuel supply contract, bulk generator diesel lahore, fleet refueling contract lahore, corporate fuel supply lahore, fuel management services lahore',
+    h1: 'Automated Fuel Delivery in Lahore for Generators and Commercial Sites',
+    answer:
+      'Zyphuel runs scheduled fuel supply for businesses in Lahore. A site is registered once with its address, tank capacity and expected monthly consumption, and refuels are then dispatched on an agreed calendar instead of being ordered ad hoc. Fuel is billed at the official OGRA rate plus a fixed Rs. 5.00 per litre, each dispatch is metered and invoiced, and a single doorstep dispatch is capped at 15 litres.',
+    intro: [
+      'Most commercial sites in Lahore still buy fuel the same way a household does: someone notices the generator tank is low and orders it in a hurry. A scheduled contract replaces that with a calendar — the refill happens before the tank is low, on a day you already know about.',
+      'This page explains what the schedule covers, how a site is onboarded, what a dispatch actually delivers under the 15-litre per-order limit, and how billing works for a business account.',
+    ],
+    sections: [
+      {
+        heading: 'What automated fuel delivery means at Zyphuel',
+        paragraphs: [
+          'Automated, in this context, means the dispatch is routine rather than reactive. The site is registered once, the grade and the usual volume are recorded, and the visits are planned against an agreed frequency instead of a phone call every time the tank runs low.',
+          'It is not an unmanned fuel station, a storage-tank installation or a fuel-card network. Zyphuel delivers fuel into the equipment that is already on your site, using the same metered micro-refueler that serves household orders.',
+        ],
+        bullets: [
+          'A standing delivery calendar agreed per site, not a one-off order each time',
+          'Fixed grade per target — Euro-V diesel for gensets and plant, petrol or High-Octane 97 for vehicles',
+          'Metered litres recorded per dispatch, so consumption can be reconciled against run hours',
+          'One business account with consolidated invoicing instead of scattered cash receipts',
+        ],
+      },
+      {
+        heading: 'Which sites a fuel contract covers',
+        paragraphs: [
+          'Coverage follows the four refuel targets Zyphuel supports — nothing else is filled. That constraint is deliberate: every dispatch is a direct connection to a tank or fuel inlet, never a handover into a container.',
+        ],
+        bullets: [
+          'Standby Generator — plaza, clinic, school, bank branch, telecom site and factory gensets',
+          'Commercial fleets — cars, vans and pickups refuelled at the yard rather than at a pump',
+          'Commercial Machinery — forklifts, mini-excavators, compressors and site plant',
+          'Multiple addresses on one account, each dispatch metered separately',
+        ],
+      },
+      {
+        heading: 'How a commercial contract is set up',
+        paragraphs: [
+          'Onboarding is a short conversation, not a procurement project. Nothing is charged until the site has been confirmed as serviceable and the first dispatch is booked.',
+        ],
+        steps: [
+          {
+            title: 'Send the site details',
+            text: 'Share the address or a location pin, what is being refuelled, the tank capacity, the current monthly consumption and the hours when someone is on site. WhatsApp on +92 3230-112464 or the contact page is enough to start.',
+          },
+          {
+            title: 'Confirm serviceability and the dispatch count',
+            text: 'Dispatch confirms the address sits inside the Lahore operating zone and works out how many visits the monthly volume needs, given that a single doorstep dispatch is capped at 15 litres.',
+          },
+          {
+            title: 'Agree the calendar and the account',
+            text: 'A delivery frequency, preferred time band and the invoicing arrangement are recorded once. Corporate accounts can be billed on consolidated terms rather than per-visit cash.',
+          },
+          {
+            title: 'First scheduled dispatch',
+            text: 'The first visit runs inside the standard 45-minute dispatch window from confirmation. The pilot fills the target directly and issues the metered invoice for that visit.',
+          },
+          {
+            title: 'Review after the first month',
+            text: 'Consumption from the metered invoices is compared with the agreed schedule, and the frequency is adjusted up or down if the site is running short or ordering more than it needs.',
+          },
+        ],
+      },
+      {
+        heading: 'The 15-litre limit, stated plainly',
+        paragraphs: [
+          'A single doorstep dispatch carries a maximum of 15 litres — the same ceiling that applies to a household order. That is a safety and vehicle limit, and no contract changes it. What a contract changes is how many dispatches are scheduled and how they are billed.',
+          'In practice, a site burning around 150 litres a month is served by roughly ten scheduled dispatches on a fixed calendar. A site burning several hundred litres a month needs a denser schedule, and for a tank measured in thousands of litres a licensed bulk supplier is the honest answer — Zyphuel will say so rather than quote a schedule that cannot keep up.',
+        ],
+      },
+      {
+        heading: 'What each visit records',
+        paragraphs: [
+          'Every dispatch produces the same evidence, whether it is a single household order or a contracted site visit. The litres dispensed are measured on a positive-displacement flow meter and printed on a QR/barcoded invoice, along with the grade, the date and the target that was filled.',
+          'For a business account those invoices form the record for the month, so generator diesel can be matched against run hours and fleet fuel against mileage or trip sheets. Finance gets a document per dispatch instead of a monthly lump-sum claim.',
+        ],
+      },
+      {
+        heading: 'Contract pricing and invoicing',
+        paragraphs: [
+          'Contract pricing is built from the same two published components as any other order: the fuel at the official OGRA ex-depot rate plus Rs. 5.00 per litre, and a delivery fee per dispatch that depends only on the volume of that dispatch. Inside the Lahore service area there is no distance surcharge, no surge pricing and no express tier.',
+          'Because the fuel rate moves with the government notification, a contract quote fixes the schedule and the delivery terms, not a per-litre figure for the year. Each invoice shows the rate applied on the day of that dispatch, which is what makes the monthly total auditable.',
+        ],
+      },
+      {
+        heading: 'Site requirements and safety',
+        paragraphs: [
+          'The pilot needs vehicular access to within hose reach of the tank, and someone on site who can confirm the target and sign off the invoice. Rooftop and basement generator installations are handled with a long-reach hose and an anti-spill nozzle, so mention the tank position when registering the site.',
+          'Fuel is dispensed into the tank or fuel inlet only. Jerrycans, drums and loose containers are never filled, and no fuel is left on site in a container. Clear the area around the fill point before the visit and keep ignition sources away while dispensing is in progress.',
+        ],
+      },
+      {
+        heading: 'Delivery hours and what happens out of hours',
+        paragraphs: [
+          'Scheduled visits run inside the daily order window, 8:00 AM to 10:00 PM PKT, and each one targets dispatch within 45 minutes of confirmation. Online ordering closes at 10:00 PM and reopens at 8:00 AM; between those hours the order form is disabled and the server rejects new submissions.',
+          'A genset failure at 2:00 AM is not a scheduled-visit problem, so the WhatsApp helpline on +92 3230-112464 stays open around the clock for emergencies. Tell dispatch the site, the tank position and the litres needed, and the request is handled as an emergency dispatch rather than a contract visit.',
+        ],
+      },
+    ],
+    pricing: {
+      heading: 'Commercial fuel contract charges in Lahore',
+      intro:
+        'Each dispatch is charged on the volume it carries, using the standard doorstep fee ladder. There is no contract surcharge, no minimum-callout fee and no express tier.',
+      note:
+        'Fuel is billed at the official OGRA ex-depot rate plus Rs. 5.00 per litre. The rate is shown on every invoice at the value applied on the day of that dispatch, because the government revises it periodically.',
+    },
+    cta: {
+      primaryLabel: 'Request a contract quote',
+      primaryTo: '/contact/',
+      secondaryLabel: 'WhatsApp dispatch',
+      finalHeading: 'Set up a scheduled fuel contract in Lahore',
+      finalParagraph:
+        'Send the site address, tank capacity and expected monthly consumption to the dispatch desk and you will get a schedule and a per-dispatch cost, not a sales deck. Contract enquiries are handled daily between 8:00 AM and 10:00 PM PKT, and the WhatsApp helpline on +92 3230-112464 stays open 24/7 for an outage on a registered site.',
+    },
+    coverage: {
+      heading: 'Where commercial fuel contracts are served in Lahore',
+      paragraphs: [
+        'Contracts cover Lahore city, including the industrial estates inside it. Serviceability is confirmed per site before a schedule is agreed, because a factory yard on the city edge and a plaza basement have very different access.',
+      ],
+      areas: COVERAGE_AREAS,
+    },
+    faqs: [
+      {
+        q: 'What is automated fuel delivery?',
+        a: 'It is a standing fuel supply arrangement: the site is registered once with its address, tank size and expected consumption, and refuels are then dispatched on an agreed calendar instead of being ordered each time the tank runs low. Every dispatch is still metered and invoiced individually.',
+      },
+      {
+        q: 'Is this a bulk tanker service?',
+        a: 'No. A single doorstep dispatch is capped at 15 litres, and that cap applies to contracted sites too. Higher monthly consumption is met with more scheduled dispatches. For a tank measured in thousands of litres, a licensed bulk supplier is the correct service, and Zyphuel will say so rather than quote a schedule that cannot keep up.',
+      },
+      {
+        q: 'Do you supply diesel for standby generators under contract?',
+        a: 'Yes. Standby generators are a core contracted target, filled directly into the generator tank including rooftop and basement installations. Euro-V diesel is billed at the OGRA rate plus Rs. 5.00 per litre, with the standard per-dispatch delivery fee.',
+      },
+      {
+        q: 'Can one contract cover several sites or vehicles?',
+        a: 'Yes. Multiple addresses and multiple vehicles can sit on one business account, with each dispatch metered and invoiced separately so consumption per site or per vehicle stays visible.',
+      },
+      {
+        q: 'How is contracted fuel priced?',
+        a: 'Fuel is charged at the official OGRA ex-depot rate plus a fixed Rs. 5.00 per litre, and the delivery fee follows the standard ladder — Rs. 300 for 5 to 10 litres, rising by Rs. 20 per litre to Rs. 400 at the 15-litre maximum. There is no distance surcharge and no contract premium.',
+      },
+      SHARED_FAQ_3,
+      SHARED_FAQ,
+      SHARED_FAQ_2,
+    ],
+    related: [
+      {
+        label: 'Diesel delivery in Lahore',
+        to: '/diesel-delivery-lahore/',
+        description: 'Single doorstep diesel orders for generators, fleets and machinery.',
+      },
+      {
+        label: 'Petrol delivery in Lahore',
+        to: '/petrol-delivery-lahore/',
+        description: 'Euro-V petrol and High-Octane 97 for cars, bikes and generators.',
+      },
+      {
+        label: 'Generator refueling services guide',
+        to: '/blog/generator-refueling-services-lahore/',
+        description: 'How standby and industrial generator refueling is planned.',
+      },
+      {
+        label: 'All services, grades and fees',
+        to: '/services/',
+        description: 'The full service catalogue with the 5–15 litre fee table.',
+      },
+      {
+        label: 'Contact the dispatch desk',
+        to: '/contact/',
+        description: 'WhatsApp, phone and the support desk schedule.',
       },
     ],
   },

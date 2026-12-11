@@ -279,6 +279,11 @@
   to = "/emergency-fuel-delivery-lahore/"
   status = 301
 
+[[redirects]]
+  from = "/automated-fuel-delivery-lahore"
+  to = "/automated-fuel-delivery-lahore/"
+  status = 301
+
 # Blog sub-pages are prerendered as /blog/slug/index.html
 # No redirect needed — Netlify serves them directly
 

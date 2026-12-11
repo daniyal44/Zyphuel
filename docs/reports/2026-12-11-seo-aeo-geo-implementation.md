@@ -337,7 +337,10 @@ Inferable gaps:
 2. **Informational content outnumbers commercial pages 16 : 4.** Post-fix it is 16 : 7.
    Still blog-heavy relative to the offers that generate revenue.
 3. **No B2B contract page.** "Automated fuel delivery" (13 impressions, position 44.5)
-   is a contract-intent query with no matching page. Recommended for the next cycle.
+   was a contract-intent query with no matching page. **Addressed in Phase 28**:
+   `/automated-fuel-delivery-lahore/` now carries the scheduled-contract offer, with a
+   `Service` node declaring `audience: Business` and an explicit 15-litre-per-dispatch limit
+   so the page cannot be read as a bulk tanker claim.
 4. **Thin review/social proof surface.** Google Business Profile and off-site signals
    are the likely differentiator for the `near me` cluster, which this repository
    cannot fix.

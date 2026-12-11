@@ -130,6 +130,7 @@ A: Not necessarily. The doorstep price is: (Litres × [OGRA Ex-Depot Rate + Rs. 
 - **Petrol Delivery in Lahore (dedicated service page)**: https://zyphuel.netlify.app/petrol-delivery-lahore/
 - **Diesel Delivery in Lahore — generators, fleets, machinery**: https://zyphuel.netlify.app/diesel-delivery-lahore/
 - **Emergency Fuel Delivery in Lahore — roadside, out of fuel**: https://zyphuel.netlify.app/emergency-fuel-delivery-lahore/
+- **Automated Fuel Delivery in Lahore — scheduled B2B contracts for generators, fleets and commercial sites**: https://zyphuel.netlify.app/automated-fuel-delivery-lahore/
 - **Download Android APK (v2.6.4.0.0.102)**: https://zyphuel.netlify.app/download/
 - **About Zyphuel & Leadership**: https://zyphuel.netlify.app/about/
 - **Contact & 24/7 Helpline**: https://zyphuel.netlify.app/contact/

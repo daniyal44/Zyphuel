@@ -54,6 +54,7 @@ export const footerData = {
     { label: 'Petrol Delivery in Lahore', to: '/petrol-delivery-lahore/' },
     { label: 'Diesel Delivery in Lahore', to: '/diesel-delivery-lahore/' },
     { label: 'Emergency Fuel Delivery', to: '/emergency-fuel-delivery-lahore/' },
+    { label: 'Commercial Fuel Contracts', to: '/automated-fuel-delivery-lahore/' },
     { label: 'About Us & Team', to: '/about/' },
     { label: 'Blog & Articles', to: '/blog/' },
     { label: 'Order Fuel Dispatch', to: '/order/' },

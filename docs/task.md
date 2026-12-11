@@ -153,6 +153,7 @@ This document serves as the centralized master tracking ledger for all completed
 - [x] Rewrote the home meta description around the `petrol refill` zero-click query; added refill/near-me terms to the home keyword set.
 - [x] Added site-wide footer links to the three service pages (crawl path from every route).
 - [x] Updated `llms.txt` / `llms-full.txt` for generative-engine accuracy.
+- [x] Built `/automated-fuel-delivery-lahore/` for the `automated fuel delivery` query (13 impressions, position 44.46, previously no matching page): scheduled B2B contract offer, `Service` node with `audience: Business`, 8 FAQs, sitemap 30 → 31 URLs, footer + diesel-page inbound links, `llms.txt` entry.
 - [ ] Google Business Profile optimisation, genuine reviews, citations and backlinks (requires owner access — not creatable from code).
 - [ ] Live Rich Results Test / Schema Validator / Lighthouse validation after deploy.
 - [ ] Reconcile the schema `streetAddress` with `companyInfo.js`, then consolidate the duplicated Organization/LocalBusiness graph.

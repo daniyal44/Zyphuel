@@ -34,6 +34,7 @@ export default function FuelServiceLandingPage({ pagePath }) {
     path: '/',
     slug: '',
     serviceType: 'Fuel delivery',
+    cta: null,
   }
 
   useSEO({
@@ -76,6 +77,7 @@ export default function FuelServiceLandingPage({ pagePath }) {
             serviceUrl: `${DOMAIN}/order/`,
             servicePhone: '+923230112464',
           },
+          ...(page_.audience ? { audience: { '@type': page_.audience } } : {}),
         },
         {
           '@type': 'BreadcrumbList',
@@ -136,8 +138,9 @@ export default function FuelServiceLandingPage({ pagePath }) {
           <h1>{page.h1}</h1>
           <p className="fsl-standfirst">{page.intro[0]}</p>
           <div className="fsl-cta-row">
-            <Link to="/order/" className="fsl-btn fsl-btn-primary">
-              <i className="fa-solid fa-gas-pump" aria-hidden="true"></i> Order fuel now
+            <Link to={page.cta?.primaryTo || '/order/'} className="fsl-btn fsl-btn-primary">
+              <i className="fa-solid fa-gas-pump" aria-hidden="true"></i>{' '}
+              {page.cta?.primaryLabel || 'Order fuel now'}
             </Link>
             <a
               className="fsl-btn fsl-btn-secondary"
@@ -275,22 +278,42 @@ export default function FuelServiceLandingPage({ pagePath }) {
         )}
 
         <section className="fsl-section fsl-final-cta">
-          <h2>Place a doorstep fuel order in Lahore</h2>
-          <p className="fsl-paragraph">
-            Order online between 8:00 AM and 10:00 PM PKT. Outside those hours the order button is
-            disabled and the server rejects new orders — use the 24/7 WhatsApp helpline on{' '}
-            <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-              +92 3230-112464
-            </a>{' '}
-            instead.
-          </p>
+          <h2>{page.cta?.finalHeading || 'Place a doorstep fuel order in Lahore'}</h2>
+          {page.cta?.finalParagraph ? (
+            <p className="fsl-paragraph">
+              {page.cta.finalParagraph}{' '}
+              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
+                WhatsApp dispatch
+              </a>
+            </p>
+          ) : (
+            <p className="fsl-paragraph">
+              Order online between 8:00 AM and 10:00 PM PKT. Outside those hours the order button is
+              disabled and the server rejects new orders — use the 24/7 WhatsApp helpline on{' '}
+              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
+                +92 3230-112464
+              </a>{' '}
+              instead.
+            </p>
+          )}
           <div className="fsl-cta-row">
-            <Link to="/order/" className="fsl-btn fsl-btn-primary">
-              Order fuel
+            <Link to={page.cta?.primaryTo || '/order/'} className="fsl-btn fsl-btn-primary">
+              {page.cta?.primaryLabel || 'Order fuel'}
             </Link>
-            <Link to="/download/" className="fsl-btn fsl-btn-secondary">
-              Download the Android app
-            </Link>
+            {page.cta ? (
+              <a
+                className="fsl-btn fsl-btn-secondary"
+                href={WHATSAPP}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {page.cta.secondaryLabel || 'WhatsApp dispatch'}
+              </a>
+            ) : (
+              <Link to="/download/" className="fsl-btn fsl-btn-secondary">
+                Download the Android app
+              </Link>
+            )}
           </div>
         </section>
       </div>

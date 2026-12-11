@@ -1627,3 +1627,17 @@ Acted directly on the owner's two local Search Console exports (`Coverage-2026-1
 - **Verification**: mapping audit (18/18 slugs covered, 0 orphan keys, 0 invalid paths), full client + SSR build and `node prerender.js` (31 routes), then a per-file check of all 18 `dist/blog/<slug>/index.html` files — anchor text present and service `href` present in every one. `node scripts/qa-static.cjs` reports no broken internal links; its 4 remaining `contains "urgent"` flags are pre-existing sentences that explicitly deny an urgent tier and were not touched.
 - **Docs**: `docs/pages/blog.md` changelog and this phase entry.
 - **Activity Graph**: Refreshed via `node scripts/make-activity-graph.mjs`.
+
+## Phase 28 (2026-12-11): Automated Fuel Delivery — B2B Contract Page
+
+- **Evidence**: `automated fuel delivery` in the GSC export — 13 impressions, 0 clicks, average position 44.46. No page on the site described scheduled commercial supply, so the query had nothing relevant to rank.
+- **New page**: `/automated-fuel-delivery-lahore/`, fourth entry in `FUEL_SERVICE_PAGES`, rendered by the same `FuelServiceLandingPage` component. Title 59 chars, description 150 chars, single H1.
+- **The offer it documents**: a site is registered once (address, target, tank capacity, monthly consumption), dispatch confirms serviceability and the number of visits the volume needs, then refills run on an agreed calendar with consolidated invoicing for corporate accounts.
+- **Honest limit**: 15 litres per doorstep dispatch applies to contracted sites too. The page states the arithmetic (≈150 L/month ≈ ten scheduled visits) and says plainly that a tank measured in thousands of litres needs a licensed bulk supplier rather than a schedule that cannot keep up. No bulk-tanker capacity, contract minimum, SLA number or client name was invented.
+- **CTA override**: pages can now declare a `cta` object (`primaryLabel`, `primaryTo`, `secondaryLabel`, `finalHeading`, `finalParagraph`); the B2B page uses it to route the header and closing CTAs to `/contact/` (contract quote) with WhatsApp as the secondary action. Consumer pages are unchanged.
+- **Schema**: `Service` now supports `audience`; the contract page declares `audience: { "@type": "Business" }` in both the SSR component and `prerender.js`. Graph otherwise identical — `WebSite`, `Organization`, `LocalBusiness`, `BreadcrumbList`, `Service`, `WebPage`, `FAQPage` (8 entries, parity with 8 visible `<details>`).
+- **Technical**: prerender routes 31 → 32, sitemap 30 → 31 URLs, non-slash → slash 301 in `netlify.toml`, footer quick link, related link from `/diesel-delivery-lahore/`, `llms.txt` + `llms-full.txt` entries.
+- **Deliberately not done**: no `/b2b/` or `/enterprise/` hub (a single contract page is the offer), no bulk-supply claim, no diesel-price lock-in promise (OGRA rates move), no invented case studies.
+- **Verification**: full client + SSR build and `node prerender.js` (32 routes); audit of `dist/automated-fuel-delivery-lahore/index.html` — title 59, description 150, one `<h1>`, JSON-LD parses, 8 FAQ entries = 8 `<details>`, canonical correct, sitemap URL present, `audience: Business` emitted, no "urgent" wording; `node scripts/qa-static.cjs` PASS on the new route.
+- **Docs**: new `docs/pages/automated-fuel-delivery-lahore.md`, `docs/README.md` table, `docs/task.md` §1.9, report §15 updated.
+- **Activity Graph**: Refreshed via `node scripts/make-activity-graph.mjs`.

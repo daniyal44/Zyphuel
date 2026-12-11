@@ -554,7 +554,8 @@ function buildServiceLandingRoute(page) {
             "@type": "ServiceChannel",
             "serviceUrl": `${DOMAIN}/order/`,
             "servicePhone": "+923230112464"
-          }
+          },
+          ...(page.audience ? { "audience": { "@type": page.audience } } : {})
         },
         {
           "@type": "WebPage",
