@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-11T06:53:51.910587",
+  "lastUpdated": "2026-12-11T17:48:52.606683",
   "dateFormatted": "December 11, 2026",
   "dateISO": "2026-12-11",
   "headlinesCount": 10,
   "headlines": [
     {
-      "title": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn",
-      "summary": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged &nbsp;&nbsp; Dawn",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43NmJOR2NYdEJPYzc2MEE3RGs0cnJ0bUs4dncwT01HOE9UTjFiTzFUOHk2eldyX0padHdkU2hXSlBPT3hUTmFFOQ?oc=5",
-      "published": "Wed, 09 Dec 2026 16:58:49 GMT",
+      "title": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn",
+      "summary": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre &nbsp;&nbsp; Dawn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHctLTFOYjJidVQ3RmUtVEtIODByY19FVWQ0WjRuSVQ2SVBnbm9VSDhvMnFxWGRlemlhMDRxZVd3N09PN1RYT2JBR2gybnpHbV8ybm1vMEJsSFVHLS1YWDM5SGJzODV6MV9ya3NsZXp0VHVVTGVvS3BLVGRFVmd3Uy1pOFJ4ME9WY3NqcDRfVVhlVE5LMlBMRjNNYnNQWTlCQTZ3MkxfYw?oc=5",
+      "published": "Fri, 11 Dec 2026 17:03:47 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "a13a4884eb081b6589e843a7d2513fa925dba44650c12b2c8a9f103d2d923700"
+      "hash": "e4c214e251b5e94634e0d0dafed43a4197aabaf674990d2a9fdb3ef85888773c"
     },
     {
       "title": "Diesel price cut by Rs3, petrol unchanged - Investify",
@@ -23,15 +23,6 @@
       "hash": "ef75b31caa819df009094ea18b2328d20d0fc97180ac42c28abc913c9844d6c6"
     },
     {
-      "title": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify",
-      "summary": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHNaeVE4NHh0WTZGMkRYcGl1T2UySGQ1LUlCM1dwdk10blRoUVVoRlloS3ZCbkZRTTlQVGFzaTJNVXpXOV95SnhsdmJxenp0NTI5eUVTX0gwQ1MwTUVCUGpkSEozSEtrQU1wdmxia1JOX3NhcklpT2hEM25Mc3NVeVJ4SXlaTXdlRV9RcmtNdGJ4SVd2VDRlMTJNbXFuNE1Kb0laSl9taklva1hXdTJ5cg?oc=5",
-      "published": "Fri, 11 Dec 2026 02:27:09 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "87cf4a5b5d69b11db8ad601e7fd33961f6ad5b2ef8a199be842264da0096fb4a"
-    },
-    {
       "title": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify",
       "summary": "Petrol price in Pakistan from 11 December: Rs315 per litre &nbsp;&nbsp; Investify",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjRUdVkxbkwzbXp6MTYwM1dqbHdoRWlLNW9XWjFLcDFMb01aeTlPSDJGOW8yNDhhbE5jWWdrNE9LVlUyeWhPQ3VtTVA3cGsxNXd2bjhrUWFDNGpZZlNHU1dMNFcwUVVwSy1pQ1JwSmpvSDNKQUZYYjRFZkdfR1Z6NktINmR1RjVCUGZmNlplSEVfZHpzWHFGcVRJcno4RmpOY0E?oc=5",
@@ -39,6 +30,42 @@
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
       "hash": "a19a1642bc0e86493ec46de7ab8733b303b1baf7635099747543c0d0d8afc23e"
+    },
+    {
+      "title": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify",
+      "summary": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHNaeVE4NHh0WTZGMkRYcGl1T2UySGQ1LUlCM1dwdk10blRoUVVoRlloS3ZCbkZRTTlQVGFzaTJNVXpXOV95SnhsdmJxenp0NTI5eUVTX0gwQ1MwTUVCUGpkSEozSEtrQU1wdmxia1JOX3NhcklpT2hEM25Mc3NVeVJ4SXlaTXdlRV9RcmtNdGJ4SVd2VDRlMTJNbXFuNE1Kb0laSl9taklva1hXdTJ5cg?oc=5",
+      "published": "Thu, 10 Dec 2026 18:06:19 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "87cf4a5b5d69b11db8ad601e7fd33961f6ad5b2ef8a199be842264da0096fb4a"
+    },
+    {
+      "title": "Government reduces petrol price by Rs2, diesel by Rs4 per litre - Minute Mirror",
+      "summary": "Government reduces petrol price by Rs2, diesel by Rs4 per litre &nbsp;&nbsp; Minute Mirror",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcTI4SXNjSkRmcVhybFBZUzlEU0VzME12aWhOeTY5eUpsMjJuekN6SDVOU1d1enVyWk42V3hrU21vTVQyZ3UzUl9UdTJSX2xmMExTTTBjRnY2eE9YWjdLVFNRYXgzTWQ4UlBDeEhSVHBMTW9MWVJlRXlvLTZGMWhxempSNXJ0NWxwYkViaVF6M05XZUFTUXpZeTVwYVNXajA?oc=5",
+      "published": "Fri, 11 Dec 2026 17:37:55 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "3b841a5b52c0d7543fff922fa9b614fe7b0d3d02d2671acc703d688e02f1e2c8"
+    },
+    {
+      "title": "Petrol price maintained, HSD’s cut by Rs2 - Business Recorder",
+      "summary": "Petrol price maintained, HSD’s cut by Rs2 &nbsp;&nbsp; Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxfSGpRbWd3djlkc3NfXzBMTjJiY18tcmpkak1WYXdNLWlQZW91RUFNbS1vVEI2MkI1WEhWTXBlX0hQbDdVMkhqQkxXS2wxUFNLVjZzb25URmdSQkNxRjlOSFhQaWFVTFIwU3REcm1SQXhWbXV2bEZBT1Rad1FJbGhWNElRQdIBVkFVX3lxTE03UVF4NU9UZ0dhNDJmSjZpZWV6RVNTLWM2eEZCbFBBSVYxLUFPSmdGaURLeU1nMTZTTFAzMU4wTjVuT2NjclBwZDA2TzlxT05kZm9JWVhR?oc=5",
+      "published": "Thu, 10 Dec 2026 00:01:44 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "62f1cd531bad8ca6a4c57984782c685294bcd97f36eca7884e50e912301be277"
+    },
+    {
+      "title": "Petrol price in Pakistan from 10 December: Rs315 per litre - Investify",
+      "summary": "Petrol price in Pakistan from 10 December: Rs315 per litre &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1B1Y1JxbzB3ZUVXN3Y4ZnZxek1aZWxCNTZucWVPbVBpMThObDB2WUdSQU96R3pfYndfSU5NbkhSY2d5cXQ0eC1nMkFWaXZnRDY1S0wwNGtZSHo4dzdSQk00bEtfOE5CTE5HTEktcUVTbXRpbVV2anRhb2haTVJteHVUZnVTUWctSnV4RklmNnBDWUk3YXhjaGc2RTNlUkky?oc=5",
+      "published": "Wed, 09 Dec 2026 19:00:00 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "5661e198db4eb14f2737c66c8adbfd01f1df0cdb499578541e4bacb331d44331"
     },
     {
       "title": "Pakistan cuts diesel price by Rs2 per litre, keeps petrol unchanged - Investify",
@@ -50,13 +77,13 @@
       "hash": "70e54aef00e68ed9a80f5971f07e5fef0bbc7ad01d7a4ff7c2f66d4bb3e3188f"
     },
     {
-      "title": "Govt decreases diesel price by Rs2 per litre, keeps petrol rate unchanged - Investify",
-      "summary": "Govt decreases diesel price by Rs2 per litre, keeps petrol rate unchanged &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDJ0X3B2QjEtTUNVUlNTbC1VM0RMdU1tUkJhaml5SUVnUk9FdEdWNGIzX1ZYTHJPTDUzN0JfTUw4UU1UN09MS0ZQN1NRbHhjRmRSVVpQUm5UREFqV3lweEJjMllFWmpET3pFX3RhSFdjcU1hcHpvWmtRd2hZY0dzRTlpdGdIZE9FYncyMXZwb2dzZEd4d1pCRzloOEdybnllc2lHWk5VVkpkNUZZdXV1Ym9PTXR5QQ?oc=5",
-      "published": "Wed, 09 Dec 2026 17:09:37 GMT",
+      "title": "Diesel price reduced by Rs3 per litre, petrol unchanged - The News Pakistan",
+      "summary": "Diesel price reduced by Rs3 per litre, petrol unchanged &nbsp;&nbsp; The News Pakistan",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoMVpZUFdtRnVHVEl2eGZzOUpTcVhQR1pQLTUwLTl2SHd3aDdqWUNxSW1WQ0d4cVl0VF9fdG4xZDJncHQ4cWl2eUN3V2NFTDFIRHl1djItZGExUlNKLV9EaGNxMXA4Qk5Va3FoWERjS0tuS2QxenNVVm5R?oc=5",
+      "published": "Fri, 11 Dec 2026 07:07:50 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "1c094867eef858aeb5f4afa355ec3c8c6e7f40ebaa8603b634a779b4ddcf4718"
+      "hash": "97d3b970be36aab8ba5075a9347876a0c9191971f50f4fbcbb0932debd78724b"
     },
     {
       "title": "OGRA Announces New Fuel Prices in Pakistan - Bol News",
@@ -66,33 +93,6 @@
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
       "hash": "031e5e5e5daa009dd8a78c31b19d42e116a658d4b3185d38a698e7855601e787"
-    },
-    {
-      "title": "Diesel price reduced by Rs3 per litre, petrol unchanged - The News Pakistan",
-      "summary": "Diesel price reduced by Rs3 per litre, petrol unchanged &nbsp;&nbsp; The News Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoMVpZUFdtRnVHVEl2eGZzOUpTcVhQR1pQLTUwLTl2SHd3aDdqWUNxSW1WQ0d4cVl0VF9fdG4xZDJncHQ4cWl2eUN3V2NFTDFIRHl1djItZGExUlNKLV9EaGNxMXA4Qk5Va3FoWERjS0tuS2QxenNVVm5R?oc=5",
-      "published": "Thu, 10 Dec 2026 17:13:09 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "97d3b970be36aab8ba5075a9347876a0c9191971f50f4fbcbb0932debd78724b"
-    },
-    {
-      "title": "Govt cuts diesel price by Rs3 per litre, petrol remains unchanged - Geo News",
-      "summary": "Govt cuts diesel price by Rs3 per litre, petrol remains unchanged &nbsp;&nbsp; Geo News",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pbXZtZUpsa1JoNmUyZ012SmFiTWdfOFY0Tm56QzE3dzVza1N0SUItZEtwODl0Sm8yU1ZRcDd0YUZMWnRpcWhzWUdhSlNtNkc4eE5TOGJMdFV0ZUpja1RGVjhycU45SzM1TEVnUk5uUmMwZDdt?oc=5",
-      "published": "Fri, 11 Dec 2026 01:08:58 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "f3e0956a974066a0eb19341df4af84129c9e0fc42b7084ef4e62b71077b3af1d"
-    },
-    {
-      "title": "Diesel price cut by Rs 3 per litre, petrol rate unchanged at Rs 315 - The Nation (Pakistan )",
-      "summary": "Diesel price cut by Rs 3 per litre, petrol rate unchanged at Rs 315 &nbsp;&nbsp; The Nation (Pakistan )",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTzRGbHFBQmFNc2hYYk9qeUhlME1xTlNaQUxfY2hhX1RzX1lkUms2bUV3OVd1MG8yZm5JYmFTLWtQNW50RWxNZldra3l5aHJpV3pyTFd0djNaT3pSSVR1Ym5RbUlpd0huVVF2OFJHaDRLS0NEZzlqTGp6UURfUWZVaEpkNE1YVmJ2VThwdmt4Ym9hMmxqcUdFVVUwblRIQWs?oc=5",
-      "published": "Thu, 10 Dec 2026 17:36:51 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "32f5584269b38bd7976a2e13e9e845c05edd8df234ab5d594bb3c366e17255de"
     }
   ],
   "businessRules": {
@@ -113,7 +113,7 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -121,7 +121,7 @@
         },
         {
           "label": "Market Intelligence",
-          "text": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
@@ -135,7 +135,7 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -143,7 +143,7 @@
         },
         {
           "label": "Market Intelligence",
-          "text": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
@@ -157,7 +157,7 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -165,7 +165,7 @@
         },
         {
           "label": "Market Intelligence",
-          "text": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
@@ -179,7 +179,7 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -187,7 +187,7 @@
         },
         {
           "label": "Market Intelligence",
-          "text": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
@@ -201,7 +201,7 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -209,7 +209,7 @@
         },
         {
           "label": "Market Intelligence",
-          "text": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
@@ -223,7 +223,7 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -231,7 +231,7 @@
         },
         {
           "label": "Market Intelligence",
-          "text": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
@@ -245,7 +245,7 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -253,7 +253,7 @@
         },
         {
           "label": "Market Intelligence",
-          "text": "Government cuts diesel price by Rs3 per litre, keeps petrol unchanged - Investify (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price in Pakistan from 11 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
