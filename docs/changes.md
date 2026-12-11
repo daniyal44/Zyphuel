@@ -1616,3 +1616,14 @@ Acted directly on the owner's two local Search Console exports (`Coverage-2026-1
 - **Honest score**: pre-implementation 68.5/100 → post-implementation 85.25/100. The 99.99 target is not claimed; ~8 of the remaining points depend on GBP work, real reviews, backlinks/citations, live Rich Results/Lighthouse validation and recrawl time.
 - **Full report**: `docs/reports/2026-12-11-seo-aeo-geo-implementation.md`.
 - **Activity Graph**: Refreshed via `node scripts/make-activity-graph.mjs`.
+
+## Phase 27 (2026-12-11): Editorial Internal Links — All 18 Blog Posts → Service Pages
+
+- **Problem**: the three new service pages were reachable from the footer, the nav and each other, but not from the 18 articles that actually hold the site's topical authority. Blog posts were linking out to `/services/`, `/order/` and `/download/` only, so the pages that answer `petrol refill` and `diesel refueling services` got no contextual support from the content that ranks for those intents.
+- **New module**: `src/data/blogServiceLinks.js` maps every article slug to one service page and supplies a written sentence (`lead` + `anchor` + `tail`). The anchor is a natural phrase in a real sentence, not a keyword appended to a block.
+- **Rendering**: `BlogArticlePage.jsx` now prints that sentence as a highlighted paragraph at the end of the article's first section, and adds the mapped page as the first item of the existing "Related Zyphuel Services in Lahore" list. Both links are real `<Link>` elements, so they exist in the prerendered HTML and are crawlable without JavaScript.
+- **Distribution**: 11 articles → `/petrol-delivery-lahore/`, 6 → `/diesel-delivery-lahore/` (generator, fleet, diesel-price and winter-diesel guides), 1 → `/emergency-fuel-delivery-lahore/` (roadside breakdown guide).
+- **Copy discipline**: every sentence is built from the locked commercial facts (5–15 L, Rs. 300 for 5–10 L, Rs. 320–400 for 11–15 L, OGRA + Rs. 5.00/L, one 45-minute window, 8 AM–10 PM intake). No urgent/express tier is implied anywhere, and no new price, area or claim was introduced.
+- **Verification**: mapping audit (18/18 slugs covered, 0 orphan keys, 0 invalid paths), full client + SSR build and `node prerender.js` (31 routes), then a per-file check of all 18 `dist/blog/<slug>/index.html` files — anchor text present and service `href` present in every one. `node scripts/qa-static.cjs` reports no broken internal links; its 4 remaining `contains "urgent"` flags are pre-existing sentences that explicitly deny an urgent tier and were not touched.
+- **Docs**: `docs/pages/blog.md` changelog and this phase entry.
+- **Activity Graph**: Refreshed via `node scripts/make-activity-graph.mjs`.

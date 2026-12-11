@@ -298,11 +298,28 @@ unchanged apart from the three footer links.
 | New pages → each other | "Related fuel services" card grid, each with a descriptive anchor + one-line context |
 | New pages → content | Diesel → `/blog/generator-refueling-services-lahore/`; Emergency → `/blog/emergency-petrol-delivery-near-me-roadside-guide/` |
 | New pages → support | Emergency → `/contact/`; all → `/download/` |
+| Content → new pages | All **18** articles now carry a body-level editorial link into their mapped service page, plus an entry in the article's "Related Zyphuel Services in Lahore" list (`src/data/blogServiceLinks.js`) |
 
 Anchor text is natural-language and varied. No exact-match repetition beyond the H1.
 
-**Not done:** editorial links from the 16 existing blog posts into the new pages.
-That is the highest-value remaining internal-linking work — see §20.
+**Blog → service links (added in the same cycle).** `src/data/blogServiceLinks.js`
+maps each of the 18 slugs to one of the three service pages and supplies a written
+sentence — `lead` + anchor + `tail` — that renders as a paragraph at the end of the
+article's first section. The links are editorial, not a link block: each one continues
+the article's own argument and lands on the page that answers it.
+
+| Target | Articles |
+| :--- | ---: |
+| `/petrol-delivery-lahore/` | 11 |
+| `/diesel-delivery-lahore/` | 6 |
+| `/emergency-fuel-delivery-lahore/` | 1 |
+
+The mapping is asserted at build time (every slug covered, every key resolves to an
+article, every path one of the three real routes), and all 18 prerendered
+`dist/blog/<slug>/index.html` files were checked for the anchor text and the `href`.
+The ternary that picks the target is topical: generator, fleet, diesel-price and
+winter-diesel articles go to diesel; roadside breakdown goes to emergency; everything
+else goes to petrol.
 
 ---
 

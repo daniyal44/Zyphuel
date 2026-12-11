@@ -152,3 +152,21 @@
 - **Wiring**: `prerender.js` points each `/blog/<slug>/` route at its own card when the file exists, falling back to `socialImage()` (1200×630 Unsplash crop) and then the site card. `og:image`, `og:image:url`, `og:image:secure_url`, `twitter:image` and `twitter:image:src` all resolve to that one URL, with truthful `1200`/`630`/`image/jpeg` hints read from the real file.
 - **Regenerating**: `node scripts/make-social-cards.mjs` rebuilds all cards, `--only=<slug>` rebuilds one. Art is fetched at a 1200×630 crop and cached in `.tmpseo/social-cards/`; only the final JPEGs (~42–117 KB each) are committed.
 - **Blog list page** (`/blog/`) keeps the general site card; only individual articles carry their own.
+
+---
+
+## 2026-12-11 — Editorial internal links into the three service pages
+
+- **What changed**: every article now links, inside its own body copy, to the one commercial page that matches its topic. The sentence is written per article in `src/data/blogServiceLinks.js` as `lead` + `anchor` + `tail` and rendered by `BlogArticlePage.jsx` as a highlighted paragraph at the end of the first section. The same page is also added as the first entry in the article's "Related Zyphuel Services in Lahore" list.
+- **Why**: the service pages (`/petrol-delivery-lahore/`, `/diesel-delivery-lahore/`, `/emergency-fuel-delivery-lahore/`) were only reachable via nav/footer/shared blocks from the blog, so the site's strongest topical pages passed no contextual signal to the pages targeting the zero-click queries.
+- **Mapping** — 18 articles, one target each:
+
+  | Target | Count | Articles |
+  | :--- | ---: | :--- |
+  | `/petrol-delivery-lahore/` | 11 | daily-pricing, APK guide, IoT telemetry, global benchmarks, buy-petrol-online, price calculator, petrol-pump-near-me, delivery charges, iOS guide, app-how-it-works, station comparison |
+  | `/diesel-delivery-lahore/` | 6 | generator refueling, generator vs LPG, telemetry fleet, diesel price per litre, generator consumption, winter diesel |
+  | `/emergency-fuel-delivery-lahore/` | 1 | roadside emergency guide |
+
+- **Copy rules**: anchors are natural phrases inside real sentences ("doorstep petrol delivery in Lahore", "diesel delivery in Lahore for standby generators"), and every factual claim in them matches the locked rules — 5–15 L, Rs. 300 on 5–10 L, Rs. 320–400 on 11–15 L, OGRA + Rs. 5.00/L, one 45-minute window, 8 AM–10 PM ordering. No urgent/express tier, no new prices, no new areas.
+- **Files**: `src/data/blogServiceLinks.js` (new), `src/pages/BlogArticlePage.jsx`.
+- **Verification**: 18/18 articles mapped (0 orphan keys, 0 invalid paths), build + `node prerender.js` (31 routes), and all 18 prerendered article HTML files contain the anchor text and the service `href`.

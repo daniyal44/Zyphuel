@@ -156,4 +156,4 @@ This document serves as the centralized master tracking ledger for all completed
 - [ ] Google Business Profile optimisation, genuine reviews, citations and backlinks (requires owner access — not creatable from code).
 - [ ] Live Rich Results Test / Schema Validator / Lighthouse validation after deploy.
 - [ ] Reconcile the schema `streetAddress` with `companyInfo.js`, then consolidate the duplicated Organization/LocalBusiness graph.
-- [ ] Add editorial internal links from the 16 blog posts into the three new service pages.
+- [x] Added editorial internal links from all 18 blog posts into the three new service pages (`src/data/blogServiceLinks.js` + one contextual paragraph per article, mapped 11 petrol / 6 diesel / 1 emergency).
