@@ -9,6 +9,7 @@ const clipText = (text, max) => {
 }
 import { useParams, Link } from 'react-router-dom'
 import { articles } from '../data/articles'
+import { getBlogServiceLink } from '../data/blogServiceLinks'
 import fuelMarketIntel from '../data/fuelMarketIntel.json'
 import { useSEO } from '../hooks/useSEO'
 import { useScrollReveal } from '../hooks/useScrollReveal'
@@ -19,6 +20,7 @@ import { APP_VERSION } from '../data/appVersion'
 export default function BlogArticlePage() {
   const { slug } = useParams()
   const article = articles.find(a => a.slug === slug)
+  const serviceLink = article ? getBlogServiceLink(article.slug) : null
   const articleIntel = fuelMarketIntel?.articles?.[slug] || null
   const pageRef = useScrollReveal()
   const { showToast } = useToast()
@@ -390,6 +392,19 @@ export default function BlogArticlePage() {
                     ))}
                   </ul>
                 )}
+
+                {/* Editorial link into the matching commercial service page, written as a
+                    sentence so it reads as part of the guide instead of a link dump. */}
+                {sIdx === 0 && serviceLink && (
+                  <p className="article-editorial-link" style={{ margin: '1.5rem 0 0 0', padding: '1rem 1.25rem', background: '#f0f9ff', borderLeft: '4px solid var(--brand-petrol, #0369a1)', borderRadius: '0 8px 8px 0', fontSize: '0.98rem', lineHeight: 1.75, color: 'var(--text-primary)' }}>
+                    <i className="fa-solid fa-circle-info" style={{ color: 'var(--brand-petrol, #0369a1)', marginRight: '0.5rem' }}></i>
+                    {serviceLink.lead}
+                    <Link to={serviceLink.path} style={{ color: 'var(--brand-petrol, #0369a1)', fontWeight: 700, textDecoration: 'underline' }}>
+                      {serviceLink.anchor}
+                    </Link>
+                    {serviceLink.tail}
+                  </p>
+                )}
               </section>
             ))}
           </div>
@@ -572,6 +587,16 @@ export default function BlogArticlePage() {
             Related Zyphuel Services in Lahore
           </h3>
           <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '14px' }}>
+            {serviceLink && (
+              <li>
+                <Link to={serviceLink.path} style={{ color: 'var(--brand-petrol, #0369a1)', fontWeight: 700, textDecoration: 'none' }}>
+                  {serviceLink.label}
+                </Link>
+                <p style={{ margin: '4px 0 0 0', fontSize: '0.9rem', lineHeight: 1.6, color: 'var(--text-secondary)' }}>
+                  The dedicated service page for this topic: what you can order, the delivery fee ladder, how the refill is metered, and which Lahore areas are covered.
+                </p>
+              </li>
+            )}
             <li>
               <Link to="/services/" style={{ color: 'var(--brand-petrol, #0369a1)', fontWeight: 700, textDecoration: 'none' }}>
                 Doorstep petrol, diesel and generator refueling services in Lahore
