@@ -1,0 +1,298 @@
+[
+  {
+    "route": "/404",
+    "issues": [],
+    "title": 30,
+    "desc": 119,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 20
+  },
+  {
+    "route": "/about/",
+    "issues": [],
+    "title": 49,
+    "desc": 128,
+    "h1": 1,
+    "imgs": 10,
+    "internalLinks": 20
+  },
+  {
+    "route": "/automated-fuel-delivery-lahore/",
+    "issues": [],
+    "title": 59,
+    "desc": 150,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/can-you-buy-petrol-online-how-to-order-guide/",
+    "issues": [],
+    "title": 54,
+    "desc": 148,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/diesel-delivery-lahore-price-per-litre-fleet-budget/",
+    "issues": [
+      "contains \"urgent\""
+    ],
+    "title": 61,
+    "desc": 151,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/download-zyphuel-apk-guide/",
+    "issues": [],
+    "title": 49,
+    "desc": 149,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/emergency-petrol-delivery-near-me-roadside-guide/",
+    "issues": [],
+    "title": 55,
+    "desc": 150,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/fuel-delivery-charges-lahore-explained/",
+    "issues": [
+      "contains \"urgent\""
+    ],
+    "title": 54,
+    "desc": 152,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/future-of-fuel-delivery-lahore/",
+    "issues": [],
+    "title": 53,
+    "desc": 151,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/generator-diesel-consumption-lahore-load-shedding-plan/",
+    "issues": [],
+    "title": 54,
+    "desc": 144,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/generator-diesel-lpg-delivery-lahore/",
+    "issues": [],
+    "title": 52,
+    "desc": 152,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/generator-refueling-services-lahore/",
+    "issues": [],
+    "title": 49,
+    "desc": 151,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/global-vs-pakistan-on-demand-fuel-delivery-benchmarks/",
+    "issues": [],
+    "title": 49,
+    "desc": 154,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/",
+    "issues": [],
+    "title": 57,
+    "desc": 133,
+    "h1": 1,
+    "imgs": 20,
+    "internalLinks": 31
+  },
+  {
+    "route": "/blog/iot-telemetry-fuel-delivery/",
+    "issues": [],
+    "title": 46,
+    "desc": 152,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/petrol-delivery-app-lahore-how-it-works/",
+    "issues": [],
+    "title": 46,
+    "desc": 152,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/petrol-price-today-pakistan-fuel-delivery-cost-calculator/",
+    "issues": [],
+    "title": 52,
+    "desc": 152,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/petrol-pump-near-me-lahore-doorstep-alternative/",
+    "issues": [
+      "contains \"urgent\""
+    ],
+    "title": 60,
+    "desc": 152,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/winter-fuel-tips-pakistan-generator-diesel-2026/",
+    "issues": [],
+    "title": 48,
+    "desc": 143,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/zyphuel-calibrated-telemetry-fleet/",
+    "issues": [],
+    "title": 58,
+    "desc": 147,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/zyphuel-ios-app-step-by-step-guide/",
+    "issues": [],
+    "title": 49,
+    "desc": 151,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/blog/zyphuel-vs-petrol-station-cost-comparison-lahore/",
+    "issues": [],
+    "title": 52,
+    "desc": 154,
+    "h1": 1,
+    "imgs": 6,
+    "internalLinks": 20
+  },
+  {
+    "route": "/contact/",
+    "issues": [],
+    "title": 49,
+    "desc": 140,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 20
+  },
+  {
+    "route": "/diesel-delivery-lahore/",
+    "issues": [],
+    "title": 61,
+    "desc": 156,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 20
+  },
+  {
+    "route": "/download/",
+    "issues": [],
+    "title": 52,
+    "desc": 134,
+    "h1": 1,
+    "imgs": 7,
+    "internalLinks": 22
+  },
+  {
+    "route": "/emergency-fuel-delivery-lahore/",
+    "issues": [],
+    "title": 60,
+    "desc": 152,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 21
+  },
+  {
+    "route": "/",
+    "issues": [],
+    "title": 55,
+    "desc": 141,
+    "h1": 1,
+    "imgs": 59,
+    "internalLinks": 31
+  },
+  {
+    "route": "/order/",
+    "issues": [],
+    "title": 57,
+    "desc": 148,
+    "h1": 1,
+    "imgs": 22,
+    "internalLinks": 22
+  },
+  {
+    "route": "/petrol-delivery-lahore/",
+    "issues": [],
+    "title": 53,
+    "desc": 160,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 20
+  },
+  {
+    "route": "/privacy/",
+    "issues": [],
+    "title": 38,
+    "desc": 135,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 20
+  },
+  {
+    "route": "/services/",
+    "issues": [
+      "contains \"urgent\""
+    ],
+    "title": 57,
+    "desc": 146,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 22
+  },
+  {
+    "route": "/terms/",
+    "issues": [],
+    "title": 36,
+    "desc": 159,
+    "h1": 1,
+    "imgs": 2,
+    "internalLinks": 20
+  }
+]
