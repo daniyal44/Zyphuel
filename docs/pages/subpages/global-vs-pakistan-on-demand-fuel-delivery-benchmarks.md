@@ -25,7 +25,7 @@
 >
 - **Market Intelligence**: Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Petrol down Rs2 to Rs313, diesel down Rs4 to Rs328 - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price in Pakistan from 12 December: Rs315 per litre - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Diesel price cut by Rs3, petrol unchanged - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
