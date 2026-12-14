@@ -1,46 +1,60 @@
 // Centralized Zyphuel Mobile App Version Configuration
 // Update this file on every application release to dynamically sync versions across the platform.
 //
-// Verified source of truth: parsed directly from public/APK/Zyphuel.apk (AndroidManifest.xml)
-//   versionName = 2.6.4.0.0.41 | versionCode = 69 | compileSdk = 36 | minSdk = 24 (Android 7.0)
-//   package = com.aistudio.zyphuel.appv2 | AGP 9.1.1 | 33,261,961 bytes
+// Verified source of truth: the Zyphuel app repository's shared version file
+// (Claude/version.properties), which drives BOTH platforms:
+//   versionName = 2.6.4.0.0.421 | versionCode = 260400421 | compileSdk = 36 | minSdk = 24 (Android 7.0)
+//   package = com.aistudio.zyphuel.appv2 | AGP 9.1.1
+//   AndroidManifest merged output confirms versionCode="260400421" versionName="2.6.4.0.0.421"
 //
 // NOTE: Every user-visible version, build, size, minimum-Android and SHA-256 string on the
 // website, in the SEO/GEO metadata and in the knowledge files is derived from this file.
 // Never hardcode these values anywhere else.
 
-export const APP_VERSION = '2.6.4.0.0.102';
-export const BUILD_NUMBER = '69';
-export const RELEASE_DATE = 'November 10, 2026';
-export const APP_SIZE = '31.7 MB';
-export const APP_BYTES = '33,261,961';
+export const APP_VERSION = '2.6.4.0.0.421';
+export const BUILD_NUMBER = '260400421';
+export const RELEASE_DATE = 'December 14, 2026';
+export const APP_SIZE = '32.6 MB';
+export const APP_BYTES = '34,131,044';
 export const MIN_ANDROID = '7.0 (Nougat)+';
 export const TARGET_SDK = '36 (Android 15/16 Ready)';
-export const APP_SHA256 = 'bcfc050d3bddc78378c2223090e10ec3a562de158c76f27e224c6c4889c03604';
+export const APP_SHA256 = '5d6105313b669e13ee8cd061828b30619701328dd744ec11ce95efc24d0dc88c';
 export const APP_PACKAGE = 'com.aistudio.zyphuel.appv2';
 
 // iOS distribution — the .ipa ships directly from this website (no App Store listing yet).
-// Verified from public/IOS/Zyphuel.ipa: MARKETING_VERSION 2.6.4.0.0.38, CURRENT_PROJECT_VERSION 66,
-// IPHONEOS_DEPLOYMENT_TARGET 17.0, 84,236 bytes, SHA-256 ad923dc7…b21f.
-export const IOS_VERSION = '2.6.4.0.0.102';
-export const IOS_BUILD_NUMBER = '102';
+// iOS reads the same shared version.properties: MARKETING_VERSION 2.6.4.0.0.421,
+// CURRENT_PROJECT_VERSION 260400421, IPHONEOS_DEPLOYMENT_TARGET 17.0.
+export const IOS_VERSION = '2.6.4.0.0.421';
+export const IOS_BUILD_NUMBER = '260400421';
 export const IOS_MIN_OS = 'iOS 17.0+';
-export const IOS_SIZE = '82.3 KB';
-export const IOS_BYTES = '84,236';
-export const IOS_SHA256 = 'ad923dc7bc08577f0ca656d1004e1e40fb75d7a8e077f19f765c49db5876b21f';
+export const IOS_SIZE = '171.4 KB';
+export const IOS_BYTES = '175,509';
+export const IOS_SHA256 = 'ece53379a2a0c646f3325493795c1ce5c38349c91e242b578e12056082a466c9';
 export const IOS_FILENAME = 'Zyphuel.ipa';
 export const IOS_DOWNLOAD_URL = '/IOS/Zyphuel.ipa';
 
 export const CHANGELOG = [
+  {
+    version: '2.6.4.0.0.421',
+    build: '260400421',
+    date: 'December 14, 2026',
+    title: 'Unified Android + iOS Release 2.6.4.0.0.421 (Build 260400421) — Shared Version Source, Refreshed Binaries',
+    features: [
+      'Android and iOS now ship from one shared version.properties: versionName 2.6.4.0.0.421, versionCode/CURRENT_PROJECT_VERSION 260400421',
+      'Fresh signed APK published at 32.6 MB (34,131,044 bytes) with SHA-256 5d6105313bdd…dc88c for on-device binary verification',
+      'Refreshed iOS package published at 171.4 KB (175,509 bytes) with SHA-256 ece53379a2a0…66c9, deployment target iOS 17.0',
+      'Android build unchanged at compileSdk 36, minSdk 24 (full Android 7.0 Nougat support) and package com.aistudio.zyphuel.appv2',
+      'Doorstep dispatch compliance unchanged: strict 5L–15L Max capacity with synchronized tariff (Rs. 300 flat up to 10L, Rs. 320–Rs. 400 for 11L–15L Max)'
+    ]
+  },
   {
     version: '2.6.4.0.0.41',
     build: '69',
     date: 'November 10, 2026',
     title: 'Optimized Production Build 69 (versionName 2.6.4.0.0.41) — APK Size Reduction, Enhanced Stability & Winter-Ready Dispatch',
     features: [
-      'Compiled production release v2.6.4.0.0.102 (Build 102) with Android Gradle Plugin 9.1.1, compileSdk 36 and minSdk 24 (full Android 7.0 Nougat support retained)',
-      'APK size reduced from 35.3 MB to 31.7 MB (33,261,961 bytes) — 10% smaller binary through optimized resource packaging and ProGuard shrinking',
-      'Published SHA-256 integrity hash bcfc050d3bdd...c036 for on-device binary verification',
+      'Compiled production release v2.6.4.0.0.41 (Build 69) with Android Gradle Plugin 9.1.1, compileSdk 36 and minSdk 24 (full Android 7.0 Nougat support retained)',
+      'APK size reduced from 35.3 MB to 31.7 MB — 10% smaller binary through optimized resource packaging and ProGuard shrinking',
       'Firebase Cloud Messaging push pipeline enhanced for high-priority OGRA daily rate and winter fuel price alert notifications',
       'Calibrated BLE flow-meter telemetry bridge optimized for cold-weather Bluetooth stability on live 0.01L digital dispenser metering',
       'Doorstep dispatch compliance unchanged: strict 5L–15L Max capacity with synchronized tariff (Rs. 300 flat up to 10L, Rs. 320–Rs. 400 for 11L–15L Max)'

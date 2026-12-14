@@ -10,8 +10,13 @@ This single file is the source of truth for all app version numbers displayed ac
 
 | Platform | Version | Build | Size | Last Updated |
 |----------|---------|-------|------|--------------|
-| **Android** | `2.6.4.0.0.41` | `69` | `31.7 MB` | November 10, 2026 |
-| **iOS** | `2.6.4.0.0.38` | `66` | `82.3 KB` | November 10, 2026 |
+| **Android** | `2.6.4.0.0.421` | `260400421` | `32.6 MB` | December 14, 2026 |
+| **iOS** | `2.6.4.0.0.421` | `260400421` | `171.4 KB` | December 14, 2026 |
+
+> Both platforms now read the same `version.properties` in the Zyphuel app repository
+> (`versionCode=260400421`, `versionName=2.6.4.0.0.421`), so Android and iOS always ship
+> identical version numbers. The previous release was Android `2.6.4.0.0.41` (Build 69)
+> and iOS `2.6.4.0.0.38` (Build 66).
 
 ## Dynamic Import Across Pages
 
@@ -19,7 +24,7 @@ All website pages dynamically import version numbers from `src/data/appVersion.j
 
 ### Android Version (`APP_VERSION`)
 - Import: `import { APP_VERSION } from './data/appVersion.js'`
-- Display format: `v${APP_VERSION}` (e.g., `v2.6.4.0.0.102`)
+- Display format: `v${APP_VERSION}` (e.g., `v2.6.4.0.0.421`)
 - Pages displaying Android version:
   - `HomePage.jsx` - "Download App v${APP_VERSION} →"
   - `AboutPage.jsx` - "Mobile Application v${APP_VERSION}"
@@ -30,7 +35,7 @@ All website pages dynamically import version numbers from `src/data/appVersion.j
 
 ### iOS Version (`IOS_VERSION`)
 - Import: `import { IOS_VERSION } from './data/appVersion.js'`
-- Display format: `v${IOS_VERSION}` (e.g., `v2.6.4.0.0.102`)
+- Display format: `v${IOS_VERSION}` (e.g., `v2.6.4.0.0.421`)
 - Pages displaying iOS version:
   - `DownloadPage.jsx` - iOS download card: "Zyphuel for iPhone & iPad • v${IOS_VERSION} • ${IOS_SIZE} • iOS 17.0+ • App Store listing pending"
 
@@ -39,13 +44,13 @@ All website pages dynamically import version numbers from `src/data/appVersion.j
 **To update app versions for a new release:**
 
 1. Edit `src/data/appVersion.js`:
-   - Update `APP_VERSION` for new Android version (e.g., `'2.6.4.0.0.42'`)
-   - Update `IOS_VERSION` for new iOS version (e.g., `'2.6.4.0.0.39'`)
-   - Update `APP_SIZE` if Android binary size changed
-   - Update `IOS_SIZE` if iOS binary size changed
+   - Update `APP_VERSION` for new Android version (e.g., `'2.6.4.0.0.422'`)
+   - Update `IOS_VERSION` for new iOS version (normally identical — both read the same `version.properties`)
+   - Update `APP_SIZE` / `IOS_SIZE` if the binary sizes changed
    - Update `RELEASE_DATE` if applicable
-   - Update build numbers (`BUILD_NUMBER`, `IOS_BUILD_NUMBER`)
-   - Add changelog entry under appropriate version
+   - Update build numbers (`BUILD_NUMBER`, `IOS_BUILD_NUMBER`) — both are the shared `versionCode`
+   - Update `APP_SHA256` and `IOS_SHA256` from the freshly published binaries
+   - Add changelog entry under the new version
 
 2. Rebuild the website:
    - Run `npm run build`
@@ -60,6 +65,7 @@ All website pages dynamically import version numbers from `src/data/appVersion.j
 
 | Version | Date | Notes |
 |---------|------|-------|
+| `2.6.4.0.0.421` | Dec 14, 2026 | Unified Android + iOS release, build 260400421, APK 32.6 MB, iOS 171.4 KB |
 | `2.6.4.0.0.41` | Nov 10, 2026 | Production build 69, APK size 31.7 MB, Android 7.0+ |
 | `2.6.4.0.0.40` | — | (placeholder) |
 | `2.6.4.0.0.39` | — | (placeholder) |
