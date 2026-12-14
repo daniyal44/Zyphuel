@@ -84,7 +84,7 @@ DEFAULT_SEARCH_FEEDS = [
 ZYPHUEL_CONTEXT = {
     "brand_name": "Zyphuel",
     "domain": "https://zyphuel.netlify.app",
-    "app_name": "Zyphuel Mobile APK (v2.6.4+)",
+    "app_name": "Zyphuel Mobile APK (v2.6.4.0.0.421)",
     "apk_download_url": "/APK/Zyphuel.apk",
     "delivery_city": "Lahore, Pakistan",
     "delivery_sla_simple": "20–45 Mins Simple Dispatch",
@@ -293,7 +293,7 @@ class IntelligenceSynthesizer:
             "topic": "apk_mobile_telemetry",
             "title": "Download Zyphuel APK Guide",
             "advice": (
-                "Zyphuel Android APK (v2.6.4+) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, "
+                "Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, "
                 "and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins."
             )
         },

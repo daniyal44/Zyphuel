@@ -20,7 +20,7 @@
 > **⚡ Live Daily Fuel Intelligence & Market Monitor (December 14, 2026)**
 > - **Operational SLA**: Within 45 Mins (single delivery window) across Lahore.
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
-> - **Summary**: Zyphuel Android APK (v2.6.4+) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
+> - **Summary**: Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen cross-checked rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
 >
 - **Market Intelligence**: Petrol price in Pakistan from 13 December: Rs313 per litre - Investify (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Oil industry warns of fuel supply disruptions, Rs45 billion refinery losses amid proposed levy penalties and pricing changes - Investify (Google News (Petrol Price Pakistan))
@@ -30,7 +30,7 @@
 ## Pillar Guide Architecture & Content Structure
 
 ### 1. Key Takeaways (AEO & GEO Optimization)
-- Official Android APK v2.6.4.0.0.34 (Build 61) available via direct cryptographic download (`35.3 MB`).
+- Official Android APK v2.6.4.0.0.421 (Build 260400421) available via direct cryptographic download (`32.6 MB`).
 - Built with Jetpack Compose, Material 3, and Kotlin Coroutines for zero battery drain.
 - Hardware-backed biometric authentication (Class 3 Strong BiometricPrompt) replaces passwords.
 - Real-time GPS auto-pinning accurate within <3 meters across Lahore sectors (DHA, Gulberg, Johar Town, Bahria Town).
@@ -54,7 +54,7 @@
   - Google Play Services Fused Location Provider.
   - Rider Foreground Service for real-time bowser telemetry.
 - **Expert Perspective: Mobile Engineering Lead**:
-  > *"When dealing with volatile petroleum rates and mobile refuelers navigating Lahore traffic, milliseconds matter. We compiled our APK using R8 optimization and AGP 9.1.1 to deliver a lightweight 35.3 MB footprint that launches in under 400 milliseconds."*
+  > *"When dealing with volatile petroleum rates and mobile refuelers navigating Lahore traffic, milliseconds matter. We compiled our APK using R8 optimization and AGP 9.1.1 to deliver a lightweight 32.6 MB footprint that launches in under 400 milliseconds."*
 - **Order Limits & Payment Integration**: 5L–15L Max doorstep volume, COD for 5L–10L and instant Online Payments (JazzCash, Easypaisa, NayaPay, Raast).
 
 ### 3. Structured 5-Question FAQ Section (Schema.org FAQPage)

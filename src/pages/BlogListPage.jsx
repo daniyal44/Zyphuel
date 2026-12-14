@@ -126,7 +126,7 @@ export default function BlogListPage() {
                   Download the Official Zyphuel Mobile App (v{APP_VERSION})
                 </strong>
                 <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', lineHeight: 1.4 }}>
-                  Fast doorstep petrol and diesel delivery in Lahore, live GPS tracking, and automatic 2-hour price alerts.
+                  Fast doorstep petrol and diesel delivery in Lahore, live GPS tracking, and automatic price-change alerts.
                 </span>
               </div>
             </div>

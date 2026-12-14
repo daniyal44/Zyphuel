@@ -28,7 +28,7 @@ export const NEW_ARTICLES_2026_11_10 = [
     image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=720&q=80',
     tags: ['ZyphueliOS', 'iOSFuelDelivery', 'iPhoneFuelApp', 'iPadFuelOrder', 'iOS17Plus'],
     keyTakeaways: [
-      'The Zyphuel iOS web app (v${IOS_VERSION}, ${IOS_SIZE}) works on iPhone and iPad with iOS 17.0+',
+      `The Zyphuel iOS web app (v${IOS_VERSION}, ${IOS_SIZE}) works on iPhone and iPad with iOS 17.0+`,
       'Orders are placed through the iOS web portal at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT daily',
       'GPS auto-pinning detects your Lahore address to sub-sector accuracy — DHA, Gulberg, Johar Town, Bahria Town and all covered zones',
       'You choose a fuel grade (Euro-V Petrol, High-Octane 97 or Euro-V Diesel), pick 5 to 15 litres, and see the full price breakdown before confirming',
@@ -121,7 +121,7 @@ export const NEW_ARTICLES_2026_11_10 = [
         subheading: 'Two entry points, one ordering flow',
         paragraphs: [
           'Zyphuel accepts fuel orders through two channels: the official Android APK and the web-based order form at zyphuel.netlify.app/order/. Both channels feed into the same dispatch system, so the experience after checkout is identical regardless of which one you use.',
-          'The Android app adds background features that the website cannot replicate — automated 2-hour OGRA price alerts pushed directly to your notification shade, biometric fingerprint checkout, and persistent GPS tracking that keeps your saved addresses up to date. If you order regularly, the app saves time on every repeat order.',
+          'The Android app adds background features that the website cannot replicate — cross-checked fuel rate alerts pushed directly to your notification shade the moment a rate moves, biometric fingerprint checkout, and persistent GPS tracking that keeps your saved addresses up to date. If you order regularly, the app saves time on every repeat order.',
           'The order form opens daily at 8:00 AM PKT and closes strictly at 10:00 PM PKT. Outside that window the checkout button is disabled by design, not by a bug. For genuine emergencies after hours, the WhatsApp helpline on +92 3230-112464 is answered around the clock.'
         ]
       },
@@ -169,7 +169,7 @@ export const NEW_ARTICLES_2026_11_10 = [
       {
         question: 'Is there a fuel delivery app for Pakistan?',
         answer:
-          'Yes. The Zyphuel Android app provides doorstep delivery of Euro-V Petrol, High-Octane 97 and Euro-V Diesel across Lahore with GPS tracking, 2-hour OGRA price alerts and metered dispensing. Download it from the official website at zyphuel.netlify.app/download/.'
+          'Yes. The Zyphuel Android app provides doorstep delivery of Euro-V Petrol, High-Octane 97 and Euro-V Diesel across Lahore with GPS tracking, cross-checked rate alerts and metered dispensing. Download it from the official website at zyphuel.netlify.app/download/.'
       },
       {
         question: 'What is the minimum and maximum fuel I can order?',

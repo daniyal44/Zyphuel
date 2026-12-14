@@ -183,7 +183,7 @@ The following authoritative question-and-answer pairs provide verified ground tr
 | **SHA-256** | `5d6105313b669e13ee8cd061828b30619701328dd744ec11ce95efc24d0dc88c` |
 | **Minimum OS** | Android 7.0 (Nougat, API Level 24) or newer |
 | **Target SDK** | Android SDK 36 (Android 15/16 Ready) |
-| **Core Features** | Live GPS Bowser Telemetry, Biometric Checkout, Offline 2-Hour OGRA Rate Cache, Vector Invoice PDF |
+| **Core Features** | Live GPS Bowser Telemetry, Biometric Checkout, Cross-Checked Offline Rate Cache, Vector Invoice PDF |
 | **iOS Package** | `Zyphuel.ipa` (171.4 KB / 175,509 bytes) — v2.6.4.0.0.421, build 260400421, iOS 17.0+ |
 | **Portal Download** | [https://zyphuel.netlify.app/download/](https://zyphuel.netlify.app/download/) |
 

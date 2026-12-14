@@ -37,12 +37,15 @@ export const CHANGELOG = [
   {
     version: '2.6.4.0.0.421',
     build: '260400421',
-    date: 'December 14, 2026',
-    title: 'Unified Android + iOS Release 2.6.4.0.0.421 (Build 260400421) — Shared Version Source, Refreshed Binaries',
+    date: 'December 8, 2026',
+    title: 'Unified Android + iOS Release 2.6.4.0.0.421 (Build 260400421) — Multi-Source Live Fuel Pricing, Offline Cache & Admin Price Provenance',
     features: [
-      'Android and iOS now ship from one shared version.properties: versionName 2.6.4.0.0.421, versionCode/CURRENT_PROJECT_VERSION 260400421',
-      'Fresh signed APK published at 32.6 MB (34,131,044 bytes) with SHA-256 5d6105313bdd…dc88c for on-device binary verification',
-      'Refreshed iOS package published at 171.4 KB (175,509 bytes) with SHA-256 ece53379a2a0…66c9, deployment target iOS 17.0',
+      'Multi-source live fuel pricing: five independent publishers (PSO, Shell Pakistan, Attock Petroleum, PetrolRateToday, HamariWeb) are fetched in parallel and cross-checked — petrol and diesel require at least two publishers within Rs. 1.50, and the cluster median is displayed so a single outlier cannot move the rate',
+      'Price-change-only notifications: the background worker now alerts only when a rate actually moved (e.g. "Petrol ↑ Rs. old → new") instead of broadcasting on every timer tick',
+      'Admin price provenance panel: the Admin Center shows how many publishers agreed, which ones, the effective date and the consensus rule — and labels manual overrides honestly as "Manual admin override"',
+      'Offline fuel price cache with automatic reconnect sync: the last live rate is persisted on-device (Android SharedPreferences, iOS UserDefaults) and refetched immediately when connectivity returns instead of waiting for the next 4-hour cycle',
+      'WebP image migration: all 121 raster assets moved to WebP (quality 85) with EXIF orientation normalised and PNG alpha preserved, cutting image weight across the app',
+      'Android and iOS now ship from one shared version.properties (versionCode 260400421), so both platforms always carry identical version numbers',
       'Android build unchanged at compileSdk 36, minSdk 24 (full Android 7.0 Nougat support) and package com.aistudio.zyphuel.appv2',
       'Doorstep dispatch compliance unchanged: strict 5L–15L Max capacity with synchronized tariff (Rs. 300 flat up to 10L, Rs. 320–Rs. 400 for 11L–15L Max)'
     ]

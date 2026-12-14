@@ -19,7 +19,7 @@ export const articles = [
     keyTakeaways: [
       'The Oil and Gas Regulatory Authority (OGRA) replaced bi-weekly fuel reviews with a rolling 7-day international Platts market average.',
       'Friday midnight rates remain locked through Saturday and Sunday, while weekdays follow daily rate calibrations.',
-      'The Zyphuel Android app sends automated 2-hour price alerts directly to lock screens, helping drivers place orders before depot prices increase.',
+      'The Zyphuel Android app sends automated lock-screen alerts the moment a fuel rate genuinely changes, cross-checked across five publishers so the figure you act on is agreed rather than rumoured.',
       'Doorstep consumer orders range strictly from 5 Litres minimum to 15 Litres maximum per delivery.',
       'Standard delivery is fixed at Rs. 300.00 for orders up to 10 Litres, and scaled strictly between Rs. 320.00 and Rs. 400.00 (+Rs. 20/L step) for 11L to 15L orders, delivered within 45 minutes across Lahore.'
     ],
@@ -39,7 +39,7 @@ export const articles = [
             ['Market Benchmark', '15-Day Lagged Platts Index', 'Rolling 7-Day International Platts Average', 'Company Direct Commercial Margins'],
             ['Station Hoarding Risk', 'High (Pumps often closed before hikes)', 'Very Low (Small daily changes reduce speculation)', 'Zero (Market-driven competition balances supply)'],
             ['Consumer Visibility', 'Sudden steep price jumps', 'Gradual day-to-day rate adjustments', 'Station-specific competitive pricing'],
-            ['Zyphuel App Integration', 'Manual periodic updates', 'Automated 2-hour push notification alerts', 'Live algorithmic route dispatch']
+            ['Zyphuel App Integration', 'Manual periodic updates', 'Automated price-change push alerts', 'Live algorithmic route dispatch']
           ]
         }
       },
@@ -56,11 +56,11 @@ export const articles = [
         }
       },
       {
-        heading: 'Inside Zyphuel’s 2-Hour Price Alert Notification System',
+        heading: 'Inside Zyphuel’s Price-Change Alert System',
         subheading: 'Locking In Fuel Orders Before Depot Revisions',
         paragraphs: [
-          'To protect motorists, transport operators, and standby generator owners from price shocks, the Zyphuel Android app includes a 2-hour price notification feature. Our telemetry server tracks official OGRA gazette releases, terminal updates, and global energy indexes in real time.',
-          'When market data indicates an upcoming pump price adjustment, the Zyphuel app sends a priority notification straight to your Android lock screen. This gives you a clear two-hour window to lock in your order at the current rate before higher prices take effect at commercial fuel pumps across the city.'
+          'To protect motorists, transport operators, and standby generator owners from price shocks, the Zyphuel Android app includes a price-change notification engine. Our telemetry server fetches five independent publishers — PSO, Shell Pakistan, Attock Petroleum, PetrolRateToday and HamariWeb — and only accepts a move that at least two of them agree on within Rs. 1.50, showing the cluster median.',
+          'When an agreed adjustment lands, the Zyphuel app sends a priority notification straight to your Android lock screen with the concrete before-and-after figure, so you are deciding on a verified number rather than reacting to a rumour from a forecourt queue.'
         ],
         bullets: [
           'Lock-screen alerts sent every two hours during active market review windows.',
@@ -164,10 +164,13 @@ export const articles = [
         heading: 'Features That Save Time: Biometrics, GPS Pinning, and Live Tracking',
         subheading: 'Designed for Practical Daily Use in Lahore',
         paragraphs: [
-          'Three core features make the app especially convenient for drivers and generator owners:',
+          'These core features make the app especially convenient for drivers and generator owners:',
           '1. Fingerprint Checkout: You can confirm an order with your fingerprint or face unlock. This avoids typing passwords in a rush while ensuring that children or staff cannot place accidental orders.',
           '2. Sub-5-Meter GPS Pinning: Zyphuel maps more than thirty-five Lahore sectors, including DHA Phases 1 to 9, Gulberg, Model Town, Johar Town, Bahria Town, and Green Town. The app picks up your street location automatically, so you do not have to type long street directions.',
-          '3. Real-Time Bowser Tracking: Once your order is confirmed, the app tracks the assigned micro-refueler on a live map, displaying the estimated arrival time within our 45-minute delivery window.'
+          '3. Real-Time Bowser Tracking: Once your order is confirmed, the app tracks the assigned micro-refueler on a live map, displaying the estimated arrival time within our 45-minute delivery window.',
+          '4. Cross-Checked Live Rates: Petrol, diesel and high-octane prices are fetched from five independent publishers (PSO, Shell Pakistan, Attock Petroleum, PetrolRateToday and HamariWeb) and cross-checked, so a single stale mirror or station outlier cannot move the rate you see. The app shows the median of the agreeing sources.',
+          '5. Price-Change Alerts That Actually Mean Something: instead of firing on a timer, the app notifies you only when a rate genuinely moves — for example “Petrol ↑ Rs. 315 → Rs. 320”.',
+          '6. Offline Price Cache: the last verified rate stays visible without a connection, and the app refetches the moment your network returns rather than waiting for the next scheduled cycle.'
         ]
       },
       {
@@ -193,8 +196,8 @@ export const articles = [
         answer: `The app works on Android 7.0 (Nougat) and all newer versions through Android 16. You only need 2GB of RAM and about 50MB of free storage space for the ${APP_SIZE} installation payload.`
       },
       {
-        question: 'How do the 2-hour fuel price push notifications work?',
-        answer: 'A low-power background service tracks official OGRA rate updates. When prices are set to change, you receive an alert on your lock screen two hours in advance so you can lock in current rates.'
+        question: 'How do the fuel price push notifications work?',
+        answer: 'A low-power background service cross-checks five independent publishers, and alerts you on your lock screen only when a rate genuinely changes — for example “Petrol ↑ Rs. 315 → Rs. 320” — so you never get noise from a timer that fired with no movement.'
       },
       {
         question: 'Can I use the app to refuel standby generators or motorbikes?',
@@ -204,8 +207,8 @@ export const articles = [
     content: [
       `If you need a reliable fuel delivery app in Lahore, the official Zyphuel Android APK (v${APP_VERSION}, ${APP_SIZE}) is available for direct download. It works on any phone running Android 7.0 or newer and takes less than a minute to install.`,
       'To install it directly, download the APK file from https://zyphuel.netlify.app/download/, tap "Download Anyway" when prompted by your browser, and allow installation from your browser settings. Once installed, grant location permission so the app can locate your address automatically.',
-      `Version ${APP_VERSION} includes fast fingerprint checkout, precise GPS address pinning across all major Lahore neighborhoods, and a live map showing your approaching delivery bowser.`,
-      'With automatic 2-hour price alerts, 45-minute delivery, a fixed Rs. 300 fee for orders up to 10 Litres, and flexible payments (Cash on Delivery up to 10L, plus JazzCash, Easypaisa, NayaPay, and Raast QR), the app gives you certified fuel without station queues.'
+      `Version ${APP_VERSION} includes fast fingerprint checkout, cross-checked live fuel rates from five publishers, precise GPS address pinning across all major Lahore neighborhoods, and a live map showing your approaching delivery bowser.`,
+      'With automatic price-change alerts, 45-minute delivery, a fixed Rs. 300 fee for orders up to 10 Litres, and flexible payments (Cash on Delivery up to 10L, plus JazzCash, Easypaisa, NayaPay, and Raast QR), the app gives you certified fuel without station queues.'
     ]
   },
   {
@@ -1036,7 +1039,7 @@ export const articles = [
       'Zyphuel maintains a transparent and controlled retail pump margin markup of +Rs. 5.00/L over ex-depot rates, matching compliant forecourt pricing.',
       'Doorstep delivery charges are fixed at Rs. 300.00 for orders between 5 and 10 Litres, and scaled strictly between Rs. 320.00 and Rs. 400.00 (+Rs. 20/L step) for 11 to 15 Litres Max.',
       'The transparent pricing formula is: Total Cost = (Fuel Volume in Litres × [Official Ex-Depot Rate + Rs. 5.00]) + Delivery Fee.',
-      'Real-time 2-hour price alerts through the Zyphuel Android APK allow motorists and generator owners to lock in fuel orders before depot rate increases take effect.'
+      'Real-time price-change alerts through the Zyphuel Android APK let motorists and generator owners see an agreed rate move the moment it lands, cross-checked across five publishers.'
     ],
     sections: [
       {
@@ -1092,8 +1095,8 @@ export const articles = [
         heading: 'How to Track Daily Rates & Save Money with Zyphuel Price Alerts',
         subheading: 'Locking In Deliveries Before Midnight Depot Price Increases',
         paragraphs: [
-          'Because Pakistan’s fuel rates update on daily Platts calculations, proactive consumers can save substantial money across monthly refueling budgets. The official Zyphuel Android APK includes an automated 2-hour price notification alert engine.',
-          'When OGRA notifies an upcoming upward price adjustment, Zyphuel users receive an instant push notification on their phone lock screen 2 hours before the new depot rates take effect. This allows motorists, transport managers, and standby generator operators to place their orders at the current lower rate.',
+          'Because Pakistan’s fuel rates update on daily Platts calculations, proactive consumers can save substantial money across monthly refueling budgets. The official Zyphuel Android APK cross-checks petrol, diesel and high-octane rates from five independent publishers and pushes a lock-screen alert the moment a rate actually changes.',
+          'When a revision lands — an upward or downward move agreed by at least two publishers — Zyphuel users see it on their lock screen as a concrete before-and-after figure, for example “Petrol ↑ Rs. 315 → Rs. 320”. That lets motorists, transport managers and standby generator operators decide on the new number rather than guessing at a rumour.',
           'Online order intake operates daily from 8:00 AM to 10:00 PM PKT. Placing your order before the 10:00 PM evening cutoff ensures your delivery is locked at today’s verified price with guaranteed 45-minute dispatch.'
         ]
       }
@@ -1142,7 +1145,7 @@ export const articles = [
     ],
     content: [
       'Understanding Pakistan’s fuel market dynamics gives everyday drivers, homeowners, and commercial business operators total control over their energy expenses. By removing price uncertainty, long queues at congested filling stations, and mechanical pump short-fueling, Zyphuel provides an honest, metered, and transparent doorstep refueling experience.',
-      'Our mathematical pricing formula — combining official OGRA rates with a fixed Rs. 300 delivery fee (5–10L) and scaled Rs. 320–Rs. 400 fee (11–15L Max) — ensures you know the exact final price before confirming an order. With certified positive-displacement metering, 45-minute dispatch, and instant 2-hour price alerts on our Android APK, managing fuel costs in Lahore has never been simpler.',
+      'Our mathematical pricing formula — combining official OGRA rates with a fixed Rs. 300 delivery fee (5–10L) and scaled Rs. 320–Rs. 400 fee (11–15L Max) — ensures you know the exact final price before confirming an order. With certified positive-displacement metering, 45-minute dispatch, and cross-checked live rate alerts on our Android APK, managing fuel costs in Lahore has never been simpler.',
       'Check today’s live fuel rates on zyphuel.netlify.app/order/ and schedule your doorstep refueling with complete financial transparency.'
     ]
   },

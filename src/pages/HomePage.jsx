@@ -34,7 +34,7 @@ export default function HomePage() {
     },
     {
       q: 'Does Zyphuel have a mobile application?',
-      a: "Yes. Zyphuel's Android app is available as a direct APK download with live delivery tracking and 2-hour fuel price alerts. The iOS version is in development; iPhone users can order on the website, and official Google Play and App Store listings are launching soon."
+      a: "Yes. Zyphuel's Android app is available as a direct APK download with live delivery tracking and cross-checked fuel price alerts. The iOS version is in development; iPhone users can order on the website, and official Google Play and App Store listings are launching soon."
     },
     {
       q: 'Which areas of Lahore does Zyphuel deliver to?',
@@ -554,7 +554,7 @@ export default function HomePage() {
               </div>
               <h3>Official Android App with Live GPS</h3>
               <p>
-                Track your fuel bowser in real time on the interactive map, receive 2-hour advance notifications before OGRA price revisions, and re-order with biometric speed.
+                Track your fuel bowser in real time on the interactive map, receive locked-screen notifications the moment a rate genuinely changes, and re-order with biometric speed.
               </p>
               <Link
                 to="/download/"

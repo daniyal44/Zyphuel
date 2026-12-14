@@ -37,7 +37,7 @@ Zyphuel dispatches a calibrated micro-refueler to the customer's location in Lah
 Yes. Zyphuel delivers only OGRA-notified Euro-V fuel from sealed, metered bowsers operated by trained dispatch staff. Every order is backed by a verifiable QR/barcode invoice, and a 24/7 WhatsApp helpline operates on +92 3230-112464. Online order intake runs daily 8:00 AM – 10:00 PM PKT.
 
 **Does Zyphuel have a mobile application?**
-Yes. Zyphuel's Android app is available as a direct APK download (currently v2.6.4, Android 7.0+) with live delivery tracking and 2-hour fuel price alerts. The iOS version is in development; iPhone users can order on the responsive website. Official Google Play and App Store listings are launching soon.
+Yes. Zyphuel's Android app is available as a direct APK download (currently v2.6.4.0.0.421, Android 7.0+) with live delivery tracking and cross-checked fuel price alerts. The iOS version is in development; iPhone users can order on the responsive website. Official Google Play and App Store listings are launching soon.
 
 **How much does Zyphuel charge for delivery?**
 A fixed Rs. 300.00 delivery fee applies to 5–10 litre orders. For 11–15 litre orders the fee scales from Rs. 320.00 to Rs. 400.00 (+Rs. 20/L step). There is a single delivery window: every order is dispatched within 45 minutes, with no express tier and no priority surcharge.

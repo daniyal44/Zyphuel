@@ -85,7 +85,7 @@ const ARTICLES_SCHEMA = [
     "@type": "Article",
     "@id": `${DOMAIN}/#article-1`,
     "headline": "Pakistan’s Shift to Daily Fuel Pricing: How OGRA’s 2026 Reform Works & Why App Alerts Protect Consumers",
-    "description": "Analyzing Pakistan’s historic transition to daily fuel pricing based on rolling 7-day international Platts benchmarks, the roadmap to full 2027 deregulation, and how Zyphuel’s 2-hour push notification engine protects motorists and fleet budgets.",
+    "description": "Analyzing Pakistan’s historic transition to daily fuel pricing based on rolling 7-day international Platts benchmarks, the roadmap to full 2027 deregulation, and how Zyphuel’s cross-checked price-change notification engine protects motorists and fleet budgets.",
     "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=720&q=80",
     "datePublished": "2026-09-05T08:00:00+05:00",
     "dateModified": "2026-09-06T00:00:00+05:00",
@@ -444,7 +444,7 @@ const ROUTES = [
               "name": "Does Zyphuel have a mobile application?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Zyphuel's Android app is available as a direct APK download with live delivery tracking and 2-hour fuel price alerts. The iOS version is in development; iPhone users can order on the website, and official Google Play and App Store listings are launching soon."
+                "text": "Yes. Zyphuel's Android app is available as a direct APK download with live delivery tracking and cross-checked fuel price alerts. The iOS version is in development; iPhone users can order on the website, and official Google Play and App Store listings are launching soon."
               }
             },
             {
@@ -796,8 +796,8 @@ const ROUTES = [
         {
           "@type": "Article",
           "@id": `${DOMAIN}/download/#app-article-2`,
-          "headline": "2-Hour Automated Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel",
-          "description": "How Zyphuel's built-in 2-hour push notification engine delivers official OGRA price updates and live market rate tracking directly to Android lock screens.",
+          "headline": "Price-Change Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel",
+          "description": "How Zyphuel's cross-checked notification engine alerts Android lock screens only when a fuel rate genuinely moves.",
           "image": `${DOMAIN}/images/3.jpeg`,
           "datePublished": "2026-09-02T00:00:00+05:00",
           "dateModified": "2026-11-10T00:00:00+05:00",
@@ -835,10 +835,10 @@ const ROUTES = [
             },
             {
               "@type": "Question",
-              "name": "How do the 2-hour market fuel price notifications work?",
+              "name": "How do the fuel price notifications work?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Following OGRA's implementation of the daily fuel pricing mechanism based on international Platts benchmarks, the app monitors official price updates and sends automated lock-screen notifications every 2 hours, so drivers and fleet managers can lock current rates before depot price adjustments take effect."
+                "text": "Following OGRA's implementation of the daily fuel pricing mechanism based on international Platts benchmarks, the app cross-checks five independent publishers and sends a lock-screen notification with the concrete before-and-after figure only when a rate actually moves, so drivers and fleet managers act on a verified number rather than timer noise."
               }
             },
             {

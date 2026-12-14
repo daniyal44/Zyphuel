@@ -618,7 +618,7 @@ export default function BlogArticlePage() {
                 Download the Zyphuel Android app (direct APK)
               </Link>
               <p style={{ margin: '4px 0 0 0', fontSize: '0.9rem', lineHeight: 1.6, color: 'var(--text-secondary)' }}>
-                Live order tracking and 2-hour fuel price alerts. The iOS app is still in development, and official Google Play and App Store listings launch soon.
+                Live order tracking and cross-checked fuel price alerts. The iOS app is still in development, and official Google Play and App Store listings launch soon.
               </p>
             </li>
           </ul>

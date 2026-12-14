@@ -9,19 +9,19 @@
 ---
 
 ## Technical Specifications & Constants
-- **Current Version**: `v2.6.4.0.0.34 (Build 61)` (dynamically imported from `src/data/appVersion.js`)
-- **File Size**: `35.3 MB` (35,321,064 bytes)
+- **Current Version**: `v2.6.4.0.0.421 (Build 260400421)` (dynamically imported from `src/data/appVersion.js`)
+- **File Size**: `32.6 MB` (34,131,044 bytes)
 - **Minimum OS Requirement**: Android 7.0 (Nougat) and above (API level 24+)
 - **Target OS Requirement**: Android 15/16 Ready (API level 36)
 - **Architecture**: Native Android with Jetpack Compose & Material 3 UI
 - **Direct APK Endpoint**: `/APK/Zyphuel.apk`
-- **Security Check**: SHA-256 signed (`f8236bf06c8923ee22f992a964c95ed6fd43d4fe65afe8c9b4e623d75436aadb`), zero malware/adware, direct release build.
+- **Security Check**: SHA-256 signed (`5d6105313b669e13ee8cd061828b30619701328dd744ec11ce95efc24d0dc88c`), zero malware/adware, direct release build.
 
 ---
 
 ## SEO & Structured Data
 - **Page Title**: `Download Zyphuel App: On-Demand Fuel Delivery APK for Android | Official v2.6.4`
-- **Meta Description**: `Download the official Zyphuel Android APK (v2.6.4.0.0.34, 35.3 MB) for on-demand doorstep petrol and diesel delivery in Lahore. Real-time GPS tracking, 45-minute dispatch, and 2-hour OGRA price-lock alerts.`
+- **Meta Description**: `Download the official Zyphuel Android APK (v2.6.4.0.0.421, 32.6 MB) for on-demand doorstep petrol and diesel delivery in Lahore. Real-time GPS tracking, 45-minute dispatch, and cross-checked price-change alerts.`
 - **Schema Type**: `SoftwareApplication` / `MobileApplication`
   - Operating System: `Android 7.0+`
   - Application Category: `UtilitiesApplication, ShoppingApplication`

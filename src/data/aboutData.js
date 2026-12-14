@@ -15,7 +15,7 @@ export const aboutArticles = [
     summary: 'An executive breakdown of Zyphuel’s positive-displacement flow meters, double-walled micro-tankers, and automated routing dispatch system engineered to eliminate fuel short-fueling and station queue idling.',
     highlights: [
       'Digital pulse encoder flow-meters with 0.01L precision',
-      'Real-time GPS telemetry and automated 2-hour OGRA price sync',
+      'Real-time GPS telemetry and automated cross-checked fuel price sync',
       'Zero-leakage closed loop refueling for enterprise fleets'
     ]
   },
@@ -30,7 +30,7 @@ export const aboutArticles = [
     readTime: '5 min read',
     url: '/download/',
     external: false,
-    summary: `Inside the software architecture of the Zyphuel Android APK (v${APP_VERSION}, ${APP_SIZE}), featuring geolocation auto-pinning, live bowser tracking, and automated 2-hour market rate alerts.`,
+    summary: `Inside the software architecture of the Zyphuel Android APK (v${APP_VERSION}, ${APP_SIZE}), featuring geolocation auto-pinning, live bowser tracking, and automated price-change alerts cross-checked across five publishers.`,
     highlights: [
       `Native Android APK v${APP_VERSION} with real-time GPS location lock`,
       'Instant volumetric digital billing receipt generation',

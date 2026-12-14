@@ -31,15 +31,15 @@ const appArticles = [
     id: 'app-article-2',
     badge: 'Real-Time Price Telemetry',
     badgeIcon: 'fa-solid fa-bell',
-    title: '2-Hour Automated Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel',
+    title: 'Price-Change Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel',
     readTime: '4 min read',
     date: RELEASE_DATE,
     author: 'Zyphuel Telemetry Engineering',
     authorIcon: 'fa-solid fa-satellite-dish',
     tags: ['FuelPriceAlerts', 'OGRAPakistan', 'FleetRefueling', 'SmartAlerts'],
-    summary: 'How Zyphuel\'s built-in 2-hour push notification engine delivers official OGRA price updates and live market rate tracking directly to Android lock screens.',
+    summary: 'How Zyphuel\'s cross-checked notification engine alerts Android lock screens only when a fuel rate genuinely moves.',
     paragraphs: [
-      `Fuel price fluctuations in Pakistan demand instant awareness for both enterprise fleet managers and daily commuters. The Zyphuel Android APK v${APP_VERSION} features a dedicated background notification daemon that broadcasts verified OGRA fuel rate updates every 2 hours directly to users' notification shades.`,
+      `Fuel price fluctuations in Pakistan demand instant awareness for both enterprise fleet managers and daily commuters. The Zyphuel Android APK v${APP_VERSION} cross-checks five independent publishers and pushes a lock-screen alert only when a rate actually changes, instead of broadcasting on every timer tick.`,
       'Users track real-time prices for Euro-V Petrol, Euro-V Diesel, HOBC 97 Octane, and sealed LPG Gas Cylinders. When market rate revisions occur, Zyphuel users receive priority price lock options, allowing them to order fuel at current rates before depot adjustments take effect.',
       'Combined with real-time dispatch alerts and live micro-refueler tracking, the app eliminates guesswork and streamlines fuel budgeting for businesses across Punjab.'
     ]
@@ -81,8 +81,8 @@ export default function DownloadPage() {
     },
     {
       img: '/images/3.jpeg',
-      title: '2-Hour Fuel Rate Push Notifications',
-      subtitle: 'Automated 2-hour market fuel price alert notifications and real-time delivery milestone updates.'
+      title: 'Fuel Rate Change Push Notifications',
+      subtitle: 'Automatic price-change alert notifications and real-time delivery milestone updates.'
     },
     {
       img: '/images/4.jpeg',
@@ -104,8 +104,8 @@ export default function DownloadPage() {
       answer: `Yes, absolutely. The Zyphuel Android Application package (v${APP_VERSION}, ${APP_SIZE}) is safe, verified, and free from any malware. It is compiled and digitally signed by our engineering team. We recommend downloading the APK directly from our official portal to ensure you get the genuine, unaltered app.`
     },
     {
-      question: 'How do the 2-hour market fuel price notifications work?',
-      answer: 'Following OGRA’s implementation of the daily fuel pricing mechanism based on international Platts benchmarks, the app monitors official price updates and sends automated lock-screen notifications every 2 hours. This enables drivers and fleet managers to lock current rates before depot price adjustments take effect.'
+      question: 'How do the fuel price notifications work?',
+      answer: 'Following OGRA’s implementation of the daily fuel pricing mechanism based on international Platts benchmarks, the app cross-checks five independent publishers and sends a lock-screen notification with the concrete before-and-after figure only when a rate actually moves. This gives drivers and fleet managers a verified number instead of timer noise.'
     },
     {
       question: 'How does Zyphuel ensure 100% volumetric accuracy and prevent short-fueling?',
@@ -131,7 +131,7 @@ export default function DownloadPage() {
 
   useSEO({
     title: 'Download Zyphuel APK | Doorstep Fuel App for Android',
-    description: `Download the official Zyphuel Android APK (v${APP_VERSION}, ${APP_SIZE}): live GPS tracking, 45-minute dispatch and 2-hour price alerts.`,
+    description: `Download the official Zyphuel Android APK (v${APP_VERSION}, ${APP_SIZE}): live GPS tracking, 45-minute dispatch and price-change alerts.`,
     keywords: [
       'download Zyphuel APK', 'Zyphuel Android app', `Zyphuel App v${APP_VERSION}`,
       'petrol delivery app pakistan', 'fuel delivery app Lahore', 'online petrol delivery in lahore',
@@ -181,7 +181,7 @@ export default function DownloadPage() {
             {
               "@type": "ImageObject",
               "url": "https://zyphuel.netlify.app/images/3.jpeg",
-              "caption": "Zyphuel 2-Hour Fuel Rate Notification System"
+              "caption": "Zyphuel Fuel Rate Change Notification System"
             }
           ],
           "author": {
@@ -190,7 +190,7 @@ export default function DownloadPage() {
             "url": "https://zyphuel.netlify.app",
             "logo": "https://zyphuel.netlify.app/images/logo.png"
           },
-          "description": `The official Zyphuel Android app v${APP_VERSION} for on-demand petrol and diesel delivery in Lahore, featuring GPS address detection, live multi-fuel rates, and 2-hourly market price notifications.`
+          "description": `The official Zyphuel Android app v${APP_VERSION} for on-demand petrol and diesel delivery in Lahore, featuring GPS address detection, live multi-fuel rates, and change-only market price notifications.`
         },
         {
           "@type": "BreadcrumbList",
@@ -219,8 +219,8 @@ export default function DownloadPage() {
         {
           "@type": "Article",
           "@id": "https://zyphuel.netlify.app/download/#app-article-2",
-          "headline": "2-Hour Automated Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel",
-          "description": "How Zyphuel's built-in 2-hour push notification engine delivers official OGRA price updates and live market rate tracking directly to Android lock screens.",
+          "headline": "Price-Change Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel",
+          "description": "How Zyphuel's cross-checked notification engine alerts Android lock screens only when a fuel rate genuinely moves.",
           "image": "https://zyphuel.netlify.app/images/3.jpeg",
           "datePublished": "2026-09-05T00:00:00+05:00",
           "dateModified": "2026-09-06T00:00:00+05:00",
@@ -303,7 +303,7 @@ export default function DownloadPage() {
                 </h2>
                 
                 <p className="hero-description">
-                  Order Euro-V Super Petrol, Euro-V Diesel &amp; High-Octane 97 delivered directly to your vehicle, generator, or home across Lahore in minutes. Skip long fuel station queues, eliminate short-fueling fraud with 0.01L digital flow meters, and receive automated 2-hour OGRA price-lock alerts.
+                  Order Euro-V Super Petrol, Euro-V Diesel &amp; High-Octane 97 delivered directly to your vehicle, generator, or home across Lahore in minutes. Skip long fuel station queues, eliminate short-fueling fraud with 0.01L digital flow meters, and receive automatic price-change alerts cross-checked across five publishers.
                 </p>
 
                 {/* Primary Download CTAs */}
@@ -511,7 +511,7 @@ export default function DownloadPage() {
               </div>
               <div className="benefit-metric-card">
                 <div className="metric-icon"><i className="fa-solid fa-bell"></i></div>
-                <div className="metric-value">2-Hour</div>
+                <div className="metric-value">Live</div>
                 <div className="metric-label">OGRA Market Price Push Alerts</div>
               </div>
               <div className="benefit-metric-card">
@@ -625,11 +625,11 @@ export default function DownloadPage() {
 
               <div className="why-card fade-in-up" style={{ transitionDelay: '0.2s' }}>
                 <div className="why-card-icon"><i className="fa-solid fa-bell"></i></div>
-                <h3>2-Hour Market Price Lock Alerts</h3>
-                <p>Stay ahead of Pakistan's new OGRA daily fuel pricing system. Our background notification daemon tracks international Platts benchmark shifts every 2 hours.</p>
+                <h3>Market Price Change Alerts</h3>
+                <p>Stay ahead of Pakistan's daily OGRA fuel pricing. Our background service cross-checks five independent publishers and alerts you only when a rate genuinely moves.</p>
                 <ul className="why-card-feature-list">
-                  <li><i className="fa-solid fa-check"></i> Automated lock-screen rate push notifications</li>
-                  <li><i className="fa-solid fa-check"></i> Priority rate-lock before pump price hikes</li>
+                  <li><i className="fa-solid fa-check"></i> Alerts only when a rate actually moves</li>
+                  <li><i className="fa-solid fa-check"></i> Consensus median across five publishers</li>
                   <li><i className="fa-solid fa-check"></i> Official ex-depot transparency</li>
                 </ul>
               </div>
@@ -871,7 +871,7 @@ export default function DownloadPage() {
                 <div className="spec-item-content">
                   <h3>Telemetry &amp; Notifications</h3>
                   <div className="spec-value">FCM + Foreground GPS Daemon</div>
-                  <div className="spec-subtext">2-Hour rolling OGRA price sync</div>
+                  <div className="spec-subtext">Cross-checked live rate sync</div>
                 </div>
               </div>
 
@@ -990,7 +990,7 @@ export default function DownloadPage() {
                   </thead>
                   <tbody>
                     <tr style={{ borderBottom: '1px solid #e2e8f0', background: '#ffffff' }}>
-                      <td style={{ padding: '12px 18px', fontWeight: 600, color: '#0f172a' }}>2-Hour Lock Screen Price Push Alerts</td>
+                      <td style={{ padding: '12px 18px', fontWeight: 600, color: '#0f172a' }}>Lock Screen Price Change Push Alerts</td>
                       <td style={{ padding: '12px 18px', color: '#10b981', fontWeight: 700 }}><i className="fa-solid fa-check"></i> Automated Native Daemon</td>
                       <td style={{ padding: '12px 18px', color: '#94a3b8' }}><i className="fa-solid fa-xmark"></i> Not Available</td>
                     </tr>
@@ -1036,7 +1036,7 @@ export default function DownloadPage() {
               </div>
               <h2 className="section-title">In-Depth Guides: Mastering the Zyphuel Mobile App</h2>
               <p className="section-subtitle">
-                Guides on on-demand fueling telemetry, 2-hour market price alerts, and enterprise fleet management.
+                Guides on on-demand fueling telemetry, cross-checked market price alerts, and enterprise fleet management.
               </p>
             </div>
 

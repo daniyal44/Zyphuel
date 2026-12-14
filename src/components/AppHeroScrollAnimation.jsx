@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, useCallback, useMemo } from 'react'
 import './AppHeroScrollAnimation.css'
 import { startProgressivePreload } from '../utils/framePreloader'
+import { APP_VERSION } from '../data/appVersion'
 
 // Only every third source frame is used: see the note in ScrollAnimationSection.jsx.
 const SOURCE_STRIDE = 3
@@ -409,7 +410,7 @@ export default function AppHeroScrollAnimation() {
         <div className="app-hero-scroll-badge">
           <span className="live-dot" />
           <i className="fa-solid fa-mobile-screen" />
-          <span>Zyphuel Mobile App v2.6.4</span>
+          <span>Zyphuel Mobile App v{APP_VERSION}</span>
         </div>
 
         {/* Top-Right Narrative Phase */}
