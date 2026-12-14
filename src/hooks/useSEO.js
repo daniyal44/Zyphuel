@@ -1,44 +1,12 @@
 import { useEffect } from 'react'
 import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA } from '../data/companyInfo'
 
-// Baseline keywords describing what Zyphuel actually offers. Keep this list short and
-// strictly relevant — unrelated or trending terms count as keyword stuffing.
-const DEFAULT_KEYWORDS = [
-  'Zyphuel',
-  'online petrol delivery in lahore',
-  'doorstep diesel delivery lahore',
-  'emergency petrol delivery service lahore',
-  'fuel delivery Lahore',
-  'diesel delivery Lahore',
-  'petrol delivery Lahore',
-  'generator petrol delivery near me lahore',
-  'petrol delivery app pakistan',
-  'buy petrol online pakistan',
-  'mobile refueling Pakistan',
-  'doorstep fuel delivery',
-  'doorstep petrol delivery',
-  'generator diesel delivery',
-  'generator refueling service',
-  'bulk diesel supplier Lahore',
-  'fleet refueling service',
-  'on-demand fuel delivery app',
-  'euro 5 super petrol delivery lahore',
-  'high octane 97 delivery lahore',
-  'fuel delivery DHA Lahore',
-  'petrol delivery Gulberg',
-  'diesel delivery Johar Town',
-  'OGRA compliant fuel rates',
-  'calibrated flow meter fuel delivery',
-  'doorstep fuel delivery rates lahore',
-  // High-intent modifier clusters (price / number / app / near me)
-  'petrol delivery lahore price',
-  'diesel delivery lahore price',
-  'petrol delivery lahore contact number',
-  'fuel delivery app lahore',
-  'petrol delivery near me lahore'
-]
+// NOTE: there is deliberately no DEFAULT_KEYWORDS list any more. It existed only to
+// populate <meta name="keywords">, which Google has ignored since 2009 and which Bing
+// can treat as a spam signal when it is long. Keyword targeting now lives entirely in
+// the visible copy, headings and structured data of each page.
 
-export function useSEO({ title, description, keywords, schema, image, url, type, canonicalPath, imageAlt, imageWidth, imageHeight }) {
+export function useSEO({ title, description, schema, image, url, type, canonicalPath, imageAlt, imageWidth, imageHeight }) {
   useEffect(() => {
     const domain = 'https://zyphuel.netlify.app'
     
@@ -107,16 +75,14 @@ export function useSEO({ title, description, keywords, schema, image, url, type,
     }
 
     // Combine keywords
-    let combinedKeywords = DEFAULT_KEYWORDS
-    if (keywords) {
-      const extraKws = Array.isArray(keywords) ? keywords : keywords.split(',').map(s => s.trim())
-      const set = new Set([...extraKws, ...DEFAULT_KEYWORDS])
-      combinedKeywords = Array.from(set)
-    }
+    // (removed — see the note at the top of this file)
 
     // 2. Core On-Page & Technical Meta Tags
     setMetaTag('description', null, description)
-    setMetaTag('keywords', null, combinedKeywords.join(', '))
+    // Meta keywords is not a ranking signal: Google has ignored it since 2009 and
+    // Bing treats a long list as a spam signal. `null` removes any tag left over
+    // from the static template instead of writing a new one.
+    setMetaTag('keywords', null, null)
     setMetaTag('robots', null, 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')
     setMetaTag('image', null, defaultImage)
     setMetaTag('author', null, 'Muhammad Daniyal — Founder, Zyphuel')
@@ -223,5 +189,5 @@ export function useSEO({ title, description, keywords, schema, image, url, type,
     }
     scriptSchema.textContent = JSON.stringify(fullSchemaPayload)
 
-  }, [title, description, keywords, schema, image, url, type, canonicalPath, imageAlt, imageWidth, imageHeight])
+  }, [title, description, schema, image, url, type, canonicalPath, imageAlt, imageWidth, imageHeight])
 }

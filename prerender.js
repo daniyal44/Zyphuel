@@ -1343,10 +1343,13 @@ async function prerender() {
       `<meta name="description" content="${route.description.replace(/"/g, '&quot;')}" />`
     )
 
-    // Replace Keywords
+    // Drop the legacy keywords meta tag entirely. Google has ignored it since
+    // 2009, Bing treats it as a spam signal when it is long, and the template
+    // shipped 60+ terms on every page. The per-route terms stay in
+    // `route.keywords` for internal reference but are no longer published.
     html = html.replace(
-      /<meta\s+name=["']keywords["']\s+content=["'][\s\S]*?["']\s*\/?>/i,
-      `<meta name="keywords" content="${route.keywords.replace(/"/g, '&quot;')}" />`
+      /<meta\s+name=["']keywords["']\s+content=["'][\s\S]*?["']\s*\/?>\s*/i,
+      ''
     )
 
     // Replace Canonical & Inject Static Hreflang Tags (Canonical + x-default + en + en-PK)
