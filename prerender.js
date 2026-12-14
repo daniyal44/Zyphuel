@@ -8,6 +8,7 @@ import { ALL_SERVICE_FAQS } from './src/data/servicesFaqs.js'
 import { SERVICES_DEEP_DIVE, DOWNLOAD_DEEP_DIVE, ORDER_DEEP_DIVE } from './src/data/pageDeepDives.js'
 import { FUEL_SERVICE_PAGES } from './src/data/seoServicePages.js'
 import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA, POSTAL_ADDRESS } from './src/data/companyInfo.js'
+import { clipTitle, clipDescription } from './src/utils/seoText.js'
 
 // Shared helper: a WebPage node that dates each page honestly. Google uses
 // dateModified as a freshness signal, so it is set to the day the page copy
@@ -29,15 +30,8 @@ const toAbsolute = (p) => path.resolve(__dirname, p)
 
 const DOMAIN = 'https://zyphuel.netlify.app'
 
-// Keeps SERP titles/descriptions inside Google's visible limits without
-// cutting a word in half.
-const clipText = (text, max) => {
-  const value = String(text || '').trim()
-  if (value.length <= max) return value
-  const cut = value.slice(0, max)
-  const space = cut.lastIndexOf(' ')
-  return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:.\u2013\u2014-]+$/, '')
-}
+// SERP title/description clipping lives in src/utils/seoText.js so the
+// prerendered head and the post-hydration head always agree.
 
 
 // Reads the real pixel dimensions of a locally hosted image so the declared
@@ -672,8 +666,11 @@ const ROUTES = [
   {
     path: '/services/',
     outFile: 'dist/services/index.html',
-    title: 'Doorstep Petrol & Diesel Delivery in Lahore | Zyphuel',
-    description: 'Euro-V petrol, High-Octane 97 and diesel delivered to your car, bike or generator in Lahore: 5–15 L, Rs. 300–400 fee, 45 minutes, metered invoice.',
+    // Deliberately different from the homepage title. Both pages previously
+    // led with "Petrol & Diesel Delivery in Lahore", which made them compete
+    // for the same query; /services/ now owns the service-and-rates intent.
+    title: 'Fuel Delivery Services & Rates in Lahore | Zyphuel',
+    description: 'Every Zyphuel fuel service in Lahore with its fee: petrol, High-Octane 97 and diesel to your car, bike or generator. 5–15 L, Rs. 300–400, metered.',
     keywords: "fuel delivery services Lahore, diesel delivery Lahore, petrol delivery Lahore, generator diesel refueling Lahore, commercial diesel supply Lahore, fleet refueling Pakistan, doorstep petrol delivery, high octane 97 delivery Lahore, Zyphuel services, fuel delivery DHA Lahore, petrol delivery Gulberg, diesel delivery Johar Town, generator diesel Model Town, emergency fuel Bahria Town Lahore, bulk diesel Sundar Industrial Estate, petrol pump near me Lahore, online fuel order Lahore, diesel delivery companies, load shedding generator fuel Lahore, standby generator diesel delivery, fuel supplier Lahore",
     canonical: `${DOMAIN}/services/`,
     ogImage: `${DOMAIN}/images/og-social-card.jpg`,
@@ -1276,8 +1273,8 @@ const ROUTES = [
     return {
       path: `/blog/${article.slug}/`,
       outFile: `dist/blog/${article.slug}/index.html`,
-      title: `${article.metaTitle || clipText(article.title, 46)} | Zyphuel`,
-      description: clipText(article.summary, 155),
+      title: `${article.metaTitle || clipTitle(article.title)} | Zyphuel`,
+      description: article.metaDescription || clipDescription(article.summary),
       keywords: `${article.tags.join(', ')}, fuel delivery Lahore, diesel delivery Lahore, Zyphuel`,
       canonical: `${DOMAIN}/blog/${article.slug}/`,
       // Each article ships its own branded card (scripts/make-social-cards.mjs).

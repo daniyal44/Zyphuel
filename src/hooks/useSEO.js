@@ -119,7 +119,7 @@ export function useSEO({ title, description, keywords, schema, image, url, type,
     setMetaTag('keywords', null, combinedKeywords.join(', '))
     setMetaTag('robots', null, 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')
     setMetaTag('image', null, defaultImage)
-    setMetaTag('author', null, 'Muhammad Daniyal – Founder & Leading Web Developer of Zyphuel')
+    setMetaTag('author', null, 'Muhammad Daniyal — Founder, Zyphuel')
     setMetaTag('publisher', null, 'Zyphuel Pakistan')
 
     // 2b. Local SEO Geo Location Tags (Lahore, Pakistan)

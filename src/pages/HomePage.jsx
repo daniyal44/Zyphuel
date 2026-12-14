@@ -794,6 +794,30 @@ export default function HomePage() {
             </Link>{' '}
             to follow your refueller live from your phone.
           </p>
+
+          {/* Contextual links to the four commercial service pages. They were only
+              reachable from the sitewide footer and from blog cross-links, so the
+              homepage — the strongest page on the site — passed them no in-content
+              link equity or anchor context at all. */}
+          <p className="fade-in-up" style={{ marginTop: '14px', fontSize: '0.98rem', lineHeight: 1.8, color: 'var(--text-secondary)', maxWidth: '980px' }}>
+            Looking for one specific service? Read the detail page for{' '}
+            <Link to="/petrol-delivery-lahore/" style={{ color: 'var(--brand-petrol, #0369a1)', fontWeight: 600 }}>
+              petrol delivery in Lahore
+            </Link>
+            ,{' '}
+            <Link to="/diesel-delivery-lahore/" style={{ color: 'var(--brand-petrol, #0369a1)', fontWeight: 600 }}>
+              diesel delivery for standby generators and fleets
+            </Link>
+            ,{' '}
+            <Link to="/emergency-fuel-delivery-lahore/" style={{ color: 'var(--brand-petrol, #0369a1)', fontWeight: 600 }}>
+              emergency fuel delivery when you run out on the road
+            </Link>
+            , or{' '}
+            <Link to="/automated-fuel-delivery-lahore/" style={{ color: 'var(--brand-petrol, #0369a1)', fontWeight: 600 }}>
+              scheduled fuel contracts for commercial sites
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

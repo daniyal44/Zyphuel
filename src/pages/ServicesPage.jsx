@@ -103,8 +103,8 @@ export default function ServicesPage() {
   }, [location.hash])
 
   useSEO({
-    title: 'Doorstep Petrol & Diesel Delivery in Lahore | Zyphuel',
-    description: 'Euro-V petrol, High-Octane 97 and diesel delivered to your car, bike or generator in Lahore: 5–15 L, Rs. 300–400 fee, 45 minutes, metered invoice.',
+    title: 'Fuel Delivery Services & Rates in Lahore | Zyphuel',
+    description: 'Every Zyphuel fuel service in Lahore with its fee: petrol, High-Octane 97 and diesel to your car, bike or generator. 5–15 L, Rs. 300–400, metered.',
     keywords: [
       'emergency petrol delivery near me', 'emergency roadside refueling', 'fuel delivery charges calculator',
 'can i buy petrol online', 'can you buy petrol online', 'how to buy petrol online',

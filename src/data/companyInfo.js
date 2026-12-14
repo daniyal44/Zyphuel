@@ -27,7 +27,7 @@ export const COMPANY_INFO = {
     companyName: 'Zyphuel',
     headquarters: 'Lahore, Pakistan.',
     founder: 'Muhammad Daniyal',
-    role: 'Founder & Leading Web Developer',
+    role: 'Founder',
     officialWebsite: 'https://zyphuel.netlify.app',
     contactNumber: '+92 3230-112464',
     complaintEmail: 'm.daniyalkhan490@gmail.com',
@@ -41,7 +41,7 @@ export const COMPANY_INFO = {
   nightCutoffWindow: '10:00 PM – 8:00 AM (PKT)',
   founder: {
     name: 'Muhammad Daniyal',
-    role: 'Founder & Leading Web Developer',
+    role: 'Founder',
     linkedin: 'https://www.linkedin.com/in/muhammad-daniyal490',
     github: 'https://github.com/daniyal44',
     facebook: 'https://www.facebook.com/muhammad.daniyal.522942/',
@@ -138,7 +138,7 @@ export const ORGANIZATION_SCHEMA = {
     '@type': 'Person',
     '@id': 'https://zyphuel.netlify.app/#person-daniyal',
     name: 'Muhammad Daniyal',
-    jobTitle: 'Founder & Leading Web Developer',
+    jobTitle: 'Founder',
     sameAs: [
       'https://www.linkedin.com/in/muhammad-daniyal490',
       'https://github.com/daniyal44',
