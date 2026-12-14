@@ -39,6 +39,7 @@
     "dev": "vite",
         "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node prerender.js && node scripts/nap-check.mjs && node scripts/indexnow.js",
         "build:check-nap": "node scripts/nap-check.mjs",
+    "ver:dump": "node scratch/dump-ver.mjs",
     "gsc:index": "node scripts/gsc_indexing.js",
     "preview": "vite preview"
   },
