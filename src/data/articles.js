@@ -63,8 +63,8 @@ export const articles = [
           'When an agreed adjustment lands, the Zyphuel app sends a priority notification straight to your Android lock screen with the concrete before-and-after figure, so you are deciding on a verified number rather than reacting to a rumour from a forecourt queue.'
         ],
         bullets: [
-          'Lock-screen alerts sent every two hours during active market review windows.',
-          'Instant one-tap ordering so customers secure fuel at current rates before depot hikes.',
+          'Lock-screen alert with the exact old and new rate, sent only when the figure actually changes.',
+          'Instant one-tap ordering once the agreed rate is confirmed by the publishers.',
           'Itemized digital receipts with exact litres, pump rates, and zero hidden charges.',
           'Direct delivery from licensed Euro-V fuel terminals for pure, uncontaminated petrol and diesel.'
         ]
