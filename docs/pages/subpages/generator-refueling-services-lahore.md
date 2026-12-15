@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Emergency load-shedding generator backup: 100% Euro-V Hi-Cetane Diesel delivered directly to your rooftop or basement generator with 50-meter anti-static reels. Zero manual jerrycan risks in residential or commercial plazas.
 >
-- **Market Intelligence**: Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt cuts diesel rate by Rs4 per litre, petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Diesel gets Rs4 reduction while petrol price remains unchanged - Minute Mirror (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Govt cuts petrol price by Rs2, diesel by Rs5 per litre - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price in Pakistan from 15 December: Rs311.00 per litre - Investify (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
