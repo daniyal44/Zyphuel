@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Certified hazardous materials handling: Positive-displacement calibrated dispensing and sealed utilities. Strict 5L min to 15L max per dispatch with fixed Rs. 300 fee up to 10L, avoiding hazardous loose decanting.
 >
+- **Market Intelligence**: Govt reduces diesel price by Rs4 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Govt cuts diesel rate by Rs4 per litre, petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Diesel gets cheaper by Rs4 per litre, petrol price held steady - Investify (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: HSD price cut by Rs4, petrol’s maintained - Business Recorder (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
