@@ -23,9 +23,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Comparing global leaders (CAFU, Booster, FuelBuddy) with Zyphuel in Lahore. Calibrated 0.01L flow meters, 50m long-reach hoses, dual optical verification (QR + Code 128), and strictly 5L–15L order limits tailored for Pakistan.
 >
-- **Market Intelligence**: Govt reduces diesel price by Rs4 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Govt cuts diesel rate by Rs4 per litre, petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt slashes petrol by Rs5 per litre, diesel by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Diesel gets cheaper by Rs4 per litre, petrol price held steady - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Diesel gets Rs4 reduction while petrol price remains unchanged - Minute Mirror (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
