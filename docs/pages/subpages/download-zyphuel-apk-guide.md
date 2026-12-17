@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
 >
+- **Market Intelligence**: Petrol price reduced by Rs 5, diesel by Rs 1 per litre in Pakistan - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Govt reduces petrol price by Rs5 per litre, diesel by Rs4 - Geo News (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Govt slashes petrol by Rs5 per litre, diesel by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price cut by Rs 5, diesel by Rs 4 per litre in latest revision - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Ogra notifies 8pc cut in RLNG rate due to easing oil prices - Dawn (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

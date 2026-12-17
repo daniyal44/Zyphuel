@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: OGRA daily rolling Platts benchmark monitor active. Rates adjust daily Monday through Friday, with weekend rates locked. Lock in your doorstep refuel at current rates before depot changes. Fixed Rs. 300.00 delivery fee for 5L–10L; Rs. 320–Rs. 400 for 11L–15L Max.
 >
+- **Market Intelligence**: Petrol price reduced by Rs 5, diesel by Rs 1 per litre in Pakistan - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Govt reduces petrol price by Rs5 per litre, diesel by Rs4 - Geo News (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Govt slashes petrol by Rs5 per litre, diesel by Rs4 per litre - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price cut by Rs 5, diesel by Rs 4 per litre in latest revision - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Ogra notifies 8pc cut in RLNG rate due to easing oil prices - Dawn (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
