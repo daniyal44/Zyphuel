@@ -2,10 +2,15 @@
 setlocal enabledelayedexpansion
 title Zyphuel Web Direct Push to GitHub
 
+set "OUTPUT_FILE=github_push_log.txt"
+
 echo ==============================================================
 echo          ZYPHUEL WEB 1-CLICK GIT DIRECT PUSH TO GITHUB
 echo ==============================================================
 echo.
+
+:: Log output to file as well as console
+echo [%TIME%] Script started >> "%OUTPUT_FILE%"
 
 :: 1. Non-interactive Git environment (Never hang waiting for vim/editor)
 :: Disable auto-editor to prevent hanging
@@ -22,6 +27,7 @@ if !ERRORLEVEL! neq 0 (
     endlocal
     exit /b 1
 )
+echo [%TIME%] Git verified >> "%OUTPUT_FILE%"
 
 :: 3. Verify git repository
 git rev-parse --is-inside-work-tree >nul 2>nul
@@ -124,6 +130,7 @@ if !ERRORLEVEL! equ 0 (
 ) else (
     echo.
     echo [!] Push failed - checking if remote has newer commits...
+    echo [%TIME%] Push failed, checking remote >> "%OUTPUT_FILE%"
     :: Fetch and check if we need to pull first
     git fetch origin %CURRENT_BRANCH% >nul 2>&1
     git rev-list --count HEAD..origin/%CURRENT_BRANCH% >nul 2>&1
@@ -132,9 +139,11 @@ if !ERRORLEVEL! equ 0 (
         for /f "delims=" %%i in ('git rev-list --count HEAD..origin/%CURRENT_BRANCH% 2^>nul') do set "REMOTE_AHEAD=%%i"
         if "%REMOTE_AHEAD%" gtr "0" (
             echo [!] Remote has %REMOTE_AHEAD% newer commit(s). Pulling first...
+            echo [%TIME%] Pulling remote changes >> "%OUTPUT_FILE%"
             git pull --no-rebase origin %CURRENT_BRANCH% >nul 2>&1
             if !ERRORLEVEL! equ 0 (
                 echo [i] Pulled remote changes. Pushing again...
+                echo [%TIME%] Pushing after pull >> "%OUTPUT_FILE%"
                 git push origin %CURRENT_BRANCH% >nul 2>&1
                 if !ERRORLEVEL! equ 0 goto :push_success_synced
             )
@@ -144,6 +153,7 @@ if !ERRORLEVEL! equ 0 (
     echo ==============================================================
     echo  [ERROR] Push failed. Please check your internet or GitHub access.
     echo ==============================================================
+    echo [%TIME%] Push failed completely >> "%OUTPUT_FILE%"
     goto :push_end
 )
 
@@ -154,6 +164,7 @@ echo  [SUCCESS] Code successfully pushed to GitHub!
 echo ==============================================================
 echo Commit SHA :
 git rev-parse --short HEAD
+echo [%TIME%] Push success (no sync needed) >> "%OUTPUT_FILE%"
 goto :push_end
 
 :push_success_synced
@@ -163,6 +174,7 @@ echo  [SUCCESS] Code successfully synced and pushed to GitHub!
 echo ==============================================================
 echo Commit SHA :
 git rev-parse --short HEAD
+echo [%TIME%] Push success after sync >> "%OUTPUT_FILE%"
 goto :push_end
 
 :push_end
@@ -170,6 +182,7 @@ echo.
 echo ==============================================================
 echo  Script complete. Press any key to close...
 echo ==============================================================
+echo [%TIME%] Script finished >> "%OUTPUT_FILE%"
 pause >nul
 echo.
 endlocal
