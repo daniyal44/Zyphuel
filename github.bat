@@ -95,6 +95,7 @@ if !ERRORLEVEL! neq 0 (
     set "CUSTOM_MSG=%~1"
     if not "!CUSTOM_MSG!"=="" (
         set "COMMIT_MSG=!CUSTOM_MSG!"
+    :: Test run - verifying github.bat pushes correctly
     ) else (
         set "COMMIT_MSG=feat(update): automated 1-click push on %DATE% at %TIME%"
     )
