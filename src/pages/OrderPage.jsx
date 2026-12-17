@@ -216,7 +216,7 @@ export default function OrderPage() {
               "name": "How long does Zyphuel take to deliver fuel in Lahore?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Every doorstep dispatch arrives within 45 minutes anywhere in covered Lahore areas. There is a single delivery speed — no priority tier and no express surcharge. A live countdown runs from order confirmation, with online order intake daily from 8:00 AM to 10:00 PM PKT."
+                                 "text": "Every doorstep dispatch arrives within 45 minutes anywhere in covered Lahore areas. There is a single delivery speed — no priority tier and no express surcharge. A live countdown runs from order confirmation, with online order intake daily from 8:00 AM to 10:00 PM PKT. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM."
               }
             },
             {
@@ -1968,7 +1968,7 @@ export default function OrderPage() {
                       5. How long does Zyphuel take to deliver fuel in Lahore?
                     </h4>
                     <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-                      Every doorstep dispatch arrives <strong>within 45 minutes</strong> anywhere in covered Lahore areas. There is one delivery speed only — no priority tier and no express surcharge. A live countdown runs from the moment your order is confirmed, and online order intake operates daily from <strong>8:00 AM to 10:00 PM PKT</strong>.
+                                             Every doorstep dispatch arrives <strong>within 45 minutes</strong> anywhere in covered Lahore areas. There is one delivery speed only — no priority tier and no express surcharge. A live countdown runs from the moment your order is confirmed, and online order intake operates daily from <strong>8:00 AM to 10:00 PM PKT</strong>. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.
                     </p>
                   </div>
 
@@ -2030,7 +2030,7 @@ export default function OrderPage() {
               short: 'Order placed',
               icon: 'fa-cart-shopping',
               title: 'Order placed online',
-              desc: 'Choose Petrol, Diesel or High-Octane, set the volume between 5 and 15 litres, and confirm your Lahore delivery address. Online intake runs daily from 8:00 AM to 10:00 PM PKT.',
+                             desc: 'Choose Petrol, Diesel or High-Octane, set the volume between 5 and 15 litres, and confirm your Lahore delivery address. Online intake runs daily from 8:00 AM to 10:00 PM PKT. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
               meta: '5 L minimum · 15 L maximum per doorstep order'
             },
             {

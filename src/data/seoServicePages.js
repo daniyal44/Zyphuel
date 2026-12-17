@@ -21,7 +21,7 @@
  *   Rs. 300 delivery fee for 5–10 L; 11L=320, 12L=340, 13L=360, 14L=380, 15L=400.
  *   Fuel billed at OGRA ex-depot rate + Rs. 5.00/L.
  *   One delivery window only: within 45 minutes. No urgent/express tier.
- *   Online order intake 8:00 AM – 10:00 PM PKT daily; WhatsApp helpline 24/7.
+ *   Online order intake 8:00 AM – 10:00 PM PKT daily; Desk support: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM; WhatsApp helpline 24/7.
  *   Exactly four refueling targets; no jerrycans or loose containers.
  */
 
@@ -72,8 +72,8 @@ const COVERAGE_AREAS = [
 ]
 
 const SHARED_FAQ = {
-  q: 'What if I order outside 8:00 AM – 10:00 PM?',
-  a: 'Online order intake closes at 10:00 PM PKT and reopens at 8:00 AM. Between 10:00 PM and 8:00 AM the order button is disabled and the server rejects new orders. The WhatsApp helpline on +92 3230-112464 stays available around the clock for emergencies.',
+     q: 'What are Zyphuel desk support hours?',
+     a: 'Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Online order intake closes at 10:00 PM PKT and reopens at 8:00 AM. Between 10:00 PM and 8:00 AM the order button is disabled and the server rejects new orders. The WhatsApp helpline on +92 3230-112464 stays available around the clock for emergencies.',
 }
 
 const SHARED_FAQ_2 = {
@@ -283,7 +283,7 @@ export const FUEL_SERVICE_PAGES = [
       },
       {
         q: 'Do you deliver diesel for generators during load-shedding?',
-        a: 'Yes. Generator refueling is a core service and runs throughout the daily order window of 8:00 AM to 10:00 PM PKT. Scheduled refills are recommended so a tank never runs dry during an outage; the 24/7 WhatsApp helpline handles out-of-hours emergencies.',
+                 a: 'Yes. Generator refueling is a core service and runs throughout the daily order window of 8:00 AM to 10:00 PM PKT. Scheduled refills are recommended so a tank never runs dry during an outage; the 24/7 WhatsApp helpline handles out-of-hours emergencies. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
       },
       {
         q: 'How much does diesel delivery cost?',
@@ -365,7 +365,7 @@ export const FUEL_SERVICE_PAGES = [
       {
         heading: 'How to request emergency fuel in Lahore',
         paragraphs: [
-          'Two channels are always open. The WhatsApp helpline is staffed 24/7 and accepts a live location pin plus a photo of the fuel gauge. The website order page takes a full metered order and is available daily from 8:00 AM to 10:00 PM PKT.',
+                                           'Two channels are always open. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM and 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. The WhatsApp helpline is staffed 24/7 and accepts a live location pin plus a photo of the fuel gauge. The website order page takes a full metered order and is available daily from 8:00 AM to 10:00 PM PKT.',
           'Whichever channel you use, have four things ready: the live pin, the fuel grade, the litres needed (5 to 15), and the vehicle make or plate so the pilot finds you.',
         ],
         steps: ORDER_STEPS,
