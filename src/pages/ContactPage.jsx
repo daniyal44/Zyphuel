@@ -69,7 +69,7 @@ export default function ContactPage() {
               "name": "What are Zyphuel's customer support and delivery operating hours?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Corporate support desk operates: Monday–Thursday 8:00 AM–10:00 PM, Friday–Sunday 10:00 AM–6:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
+                "text": "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00–20:00, Friday 10:00–13:00 & 14:00–16:00, Saturday–Sunday 10:00–14:00. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
               }
             },
             {
@@ -82,10 +82,10 @@ export default function ContactPage() {
             },
             {
               "@type": "Question",
-              "name": "Can corporate clients setup bulk commercial credit accounts?",
+              "name": "How much fuel can I order per delivery?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! Commercial clients, fleet operators, and industrial generator owners can apply for corporate accounts featuring monthly consolidated billing, computerized consumption telemetry, and pre-scheduled emergency deliveries."
+                "text": "Zyphuel delivers strictly 5 Litres minimum up to 15 Litres maximum per doorstep delivery order. We do not deliver bulk quantities — orders are for vehicles, motorbikes, standby generators, and commercial machinery only."
               }
             }
           ]
@@ -102,16 +102,16 @@ export default function ContactPage() {
       a: "For fuel dispatch inquiries, message or call our support team at +92 3230-112464 with your live WhatsApp location pin. You can also order directly via our online order portal or Android app during operating Working Hours."
     },
     {
-      q: "What are Zyphuel’s customer support and delivery operating hours?",
-      a: "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Corporate support desk operates: Monday–Thursday 8:00 AM–10:00 PM, and Friday–Sunday 10:00 AM–6:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
+      q: "What are Zyphuel's customer support and delivery operating hours?",
+      a: "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00–20:00, Friday 10:00–13:00 & 14:00–16:00, Saturday–Sunday 10:00–14:00. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
     },
     {
       q: "Where is Zyphuel’s corporate office located in Lahore?",
       a: "Zyphuel’s registered headquarters is located at Lahore, Pakistan. Corporate client visits and supplier consultations are held by appointment."
     },
     {
-      q: "Can corporate clients setup bulk commercial credit accounts?",
-      a: "Yes! Commercial clients, fleet operators, and industrial generator owners can apply for corporate accounts featuring monthly consolidated billing, computerized consumption telemetry, and pre-scheduled emergency deliveries."
+      q: "How much fuel can I order per delivery?",
+      a: "Zyphuel delivers strictly 5 Litres minimum up to 15 Litres maximum per doorstep delivery order. We do not deliver bulk quantities — orders are for vehicles, motorbikes, standby generators, and commercial machinery only."
     }
   ]
 
@@ -119,7 +119,7 @@ export default function ContactPage() {
     name: '',
     email: '',
     phone: '',
-    subject: 'Bulk / Enterprise Client Query',
+    subject: 'Doorstep Fuel Delivery Inquiry',
     contactMethod: 'WhatsApp',
     message: ''
   })
@@ -251,7 +251,7 @@ ${form.message.trim()}`
           <div className="container">
             <div className="section-header fade-in-up">
               <h1 className="section-title">Contact Zyphuel</h1>
-              <p className="section-subtitle">Reach out for bulk inquiries, fleet accounts, tech support, or media relations. Our team responds within hours.</p>
+              <p className="section-subtitle">Reach out for doorstep fuel delivery (5L–15L per order, not bulk), generator diesel, fleet accounts, tech support, or media relations. Our team responds within hours.</p>
             </div>
 
             <div className="contact-grid">
@@ -277,11 +277,16 @@ ${form.message.trim()}`
                   <div className="contact-icon"><i className="fa-solid fa-clock"></i></div>                    <div className="contact-text" style={{ width: '100%' }}>
                       <h2>Working Hours</h2>
                     <p style={{ margin: '0 0 8px' }}><strong>Online doorstep orders: 8:00 AM – 10:00 PM daily</strong></p>
-                    <p style={{ margin: '0 0 12px', fontSize: '0.85rem', opacity: 0.85 }}>WhatsApp dispatch helpline: 24/7 &middot; Customer support desk &amp; office verification below</p>
+                    <p style={{ margin: '0 0 12px', fontSize: '0.85rem', opacity: 0.85 }}>WhatsApp dispatch helpline: 24/7 &middot; Doorstep orders: 8:00 AM – 10:00 PM daily &middot; Customer support desk &amp; office verification below</p>
                     <table className="hours-table">
                       <tbody>
-                        <tr><td>Monday – Thursday</td><td>8:00 AM – 10:00 PM</td></tr>
-                        <tr><td>Friday – Sunday</td><td>10:00 AM – 6:00 PM</td></tr>
+                        <tr><td>Monday</td><td>10:00 – 20:00</td></tr>
+                        <tr><td>Tuesday</td><td>10:00 – 20:00</td></tr>
+                        <tr><td>Wednesday</td><td>10:00 – 20:00</td></tr>
+                        <tr><td>Thursday</td><td>10:00 – 20:00</td></tr>
+                        <tr><td>Friday</td><td>10:00 – 13:00 &middot; 14:00 – 16:00</td></tr>
+                        <tr><td>Saturday</td><td>10:00 – 14:00</td></tr>
+                        <tr><td>Sunday</td><td>10:00 – 14:00</td></tr>
                       </tbody>
                     </table>
                   </div>
@@ -398,9 +403,9 @@ ${form.message.trim()}`
                           value={form.subject}
                           onChange={handleChange('subject')}
                         >
-                          <option value="Bulk / Enterprise Client Query">Bulk / Enterprise Client Query</option>
+                          <option value="Doorstep Fuel Delivery Inquiry">Doorstep Fuel Delivery Inquiry</option>
                           <option value="Order Modification / Cancellation">Order Modification / Cancellation</option>
-                          <option value="Fleet Accounts Setup">Fleet Accounts Setup</option>
+                          <option value="Generator Diesel Refueling">Generator Diesel Refueling</option>
                           <option value="Technical Support / Issue">Technical Support / Issue</option>
                           <option value="Media & Press Relations">Media & Press Relations</option>
                           <option value="General Inquiry">General Inquiry</option>
@@ -467,13 +472,13 @@ ${form.message.trim()}`
               icon: 'fa-inbox',
               title: 'Your message reaches the operations desk',
               desc: 'Every form submission is logged with your name, phone number, sector and fuel requirement. Requests sent outside desk hours stay queued and are picked up when the desk opens — nothing is discarded overnight.',
-              meta: 'Mon–Thu 8 AM–10 PM · Fri–Sun 10 AM–6 PM'
+              meta: 'Mon–Thu 10:00–20:00 · Fri 10:00–13:00 & 14:00–16:00 · Sat–Sun 10:00–14:00'
             },
             {
               short: 'Verification',
               icon: 'fa-clipboard-check',
               title: 'We verify the requirement first',
-              desc: 'Before any dispatch, the desk confirms the delivery sector, volume (5 L – 15 L per doorstep order), payment method and whether the target is a vehicle, standby generator or commercial machinery — so the correct calibrated bowser is sent.',
+              desc: 'Before any dispatch, the desk confirms the delivery sector, volume (strictly 5L minimum to 15L maximum per doorstep order — not bulk), payment method and whether the target is a vehicle, standby generator or commercial machinery — so the correct calibrated bowser is sent.',
               meta: 'Volume, sector and payment confirmed'
             },
             {
@@ -569,7 +574,7 @@ ${form.message.trim()}`
               </div>
               <h2 className="section-title" style={{ fontSize: '1.8rem', margin: '0 0 10px 0' }}>Frequently Asked Questions</h2>
               <p className="section-subtitle" style={{ margin: 0, color: 'var(--text-secondary)' }}>
-                Quick answers regarding doorstep fuel delivery, emergency dispatch, and corporate accounts in Lahore.
+                Quick answers regarding doorstep fuel delivery (5L–15L), emergency dispatch, and support in Lahore.
               </p>
             </div>
 
@@ -640,7 +645,7 @@ ${form.message.trim()}`
           <div className="container">
             <h2 className="section-title" data-reveal="up">Need Immediate Fuel Dispatch?</h2>
             <p className="section-subtitle" data-reveal="up" data-reveal-delay="0.08" style={{ maxWidth: '640px', margin: '0 auto 28px auto' }}>
-              Skip the contact form if you need fuel right now. Place an order directly for doorstep delivery (Delivered: Within 45 Mins, Rs. 300 up to 10L, Rs. 320–400 for 11L–15L) across Lahore.
+              Skip the contact form if you need fuel right now. Place an order directly for doorstep delivery (Delivered: Within 45 Mins, Rs. 300 up to 10L, Rs. 320–400 for 11L–15L) across Lahore. We deliver 5L–15L per order — not bulk quantities.
             </p>
             <div data-reveal="up" data-reveal-delay="0.16" style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link to="/order/" className="btn btn-primary btn-lg">

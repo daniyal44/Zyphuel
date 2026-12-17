@@ -355,7 +355,7 @@ export default function HomePage() {
               </h1>
               <p className="hero-description">
                 From Euro-V diesel to super petrol – order online and get certified fuel delivered directly
-                to your vehicle, standby generator, fleet yard, or construction site. 100% OGRA compliant rates with 0.01L digital calibrated metering.
+                to your vehicle, standby generator, fleet yard, or construction site. Order 5L–15L per delivery (not bulk). 100% OGRA compliant rates with 0.01L digital calibrated metering.
               </p>
               <div className="hero-ctas">
                 <Link to="/order/" className="btn btn-primary">
@@ -908,15 +908,35 @@ export default function HomePage() {
                   Customer Support Desk &amp; Office Verification
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Monday – Thursday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>8:00 AM – 10:00 PM</strong>
+                  <span style={{ color: '#cbd5e1' }}>Monday</span>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                </div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
+                  <span style={{ color: '#cbd5e1' }}>Tuesday</span>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                </div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
+                  <span style={{ color: '#cbd5e1' }}>Wednesday</span>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                </div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
+                  <span style={{ color: '#cbd5e1' }}>Thursday</span>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                </div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
+                  <span style={{ color: '#cbd5e1' }}>Friday</span>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 13:00 &middot; 14:00 – 16:00</strong>
+                </div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
+                  <span style={{ color: '#cbd5e1' }}>Saturday</span>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 14:00</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Friday – Sunday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 6:00 PM</strong>
+                  <span style={{ color: '#cbd5e1' }}>Sunday</span>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 14:00</strong>
                 </div>
                 <p style={{ color: '#94a3b8', fontSize: '0.78rem', lineHeight: '1.55', margin: '10px 0 0', borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '10px' }}>
-                  Support desk and doorstep ordering both run 8:00 AM – 10:00 PM Monday to Thursday. Friday to Sunday the desk runs 10:00 AM – 6:00 PM, while online doorstep ordering stays open 8:00 AM – 10:00 PM every day.
+                  Support desk hours: Mon–Thu 10:00–20:00, Fri 10:00–13:00 & 14:00–16:00, Sat–Sun 10:00–14:00. Online doorstep ordering stays open 8:00 AM – 10:00 PM every day.
                 </p>
               </div>
             </div>

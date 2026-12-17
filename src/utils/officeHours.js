@@ -2,8 +2,9 @@
  * Official Zyphuel Working Hours & Order Placement Validation
  * 
  * Customer support desk & office verification hours:
- * - Monday – Thursday: 8:00 AM – 10:00 PM (08:00 – 22:00 PKT)
- * - Friday – Sunday:   10:00 AM – 6:00 PM (10:00 – 18:00 PKT)
+ * - Monday – Thursday: 10:00 AM – 8:00 PM (10:00 – 20:00 PKT)
+ * - Friday: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (10:00 – 13:00 & 14:00 – 16:00 PKT)
+ * - Saturday – Sunday: 10:00 AM – 2:00 PM (10:00 – 14:00 PKT)
  *
  * Online doorstep order intake is a separate window: every day 8:00 AM – 10:00 PM PKT.
  */
@@ -11,15 +12,21 @@
 export const OFFICE_HOURS_SCHEDULE = [
   {
     days: 'Monday – Thursday',
-    hours: '8:00 AM – 10:00 PM',
+    hours: '10:00 AM – 8:00 PM',
     urduDays: 'پیر تا جمعرات',
-    urduHours: 'صبح 8:00 تا رات 10:00'
+    urduHours: 'صبح 10:00 تا شام 8:00'
   },
   {
-    days: 'Friday – Sunday',
-    hours: '10:00 AM – 6:00 PM',
-    urduDays: 'جمعہ تا اتوار',
-    urduHours: 'صبح 10:00 تا شام 6:00'
+    days: 'Friday',
+    hours: '10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM',
+    urduDays: 'جمعہ',
+    urduHours: 'صبح 10:00 تا 1:00 & 2:00 بعد等待 شام 4:00'
+  },
+  {
+    days: 'Saturday – Sunday',
+    hours: '10:00 AM – 2:00 PM',
+    urduDays: 'ہفتہ تا اتوار',
+    urduHours: 'صبح 10:00 تا دوپہر 2:00'
   }
 ]
 
@@ -29,21 +36,25 @@ export function getNextOpening(day, hour, minute) {
   const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday']
 
   // Before opening today
-  if (WEEKDAYS.includes(day) && timeInMinutes < 8 * 60) {
-    return `Today (${day}) at 8:00 AM`
+  if (WEEKDAYS.includes(day) && timeInMinutes < 10 * 60) {
+    return `Today (${day}) at 10:00 AM`
   }
   if (['Friday', 'Saturday', 'Sunday'].includes(day) && timeInMinutes < 10 * 60) {
     return `Today (${day}) at 10:00 AM`
   }
 
-  // After closing today
-  if (day === 'Monday') return 'Tomorrow (Tuesday) at 8:00 AM'
-  if (day === 'Tuesday') return 'Tomorrow (Wednesday) at 8:00 AM'
-  if (day === 'Wednesday') return 'Tomorrow (Thursday) at 8:00 AM'
+      // After closing today
+  if (day === 'Monday') return 'Tomorrow (Tuesday) at 10:00 AM'
+  if (day === 'Tuesday') return 'Tomorrow (Wednesday) at 10:00 AM'
+  if (day === 'Wednesday') return 'Tomorrow (Thursday) at 10:00 AM'
   if (day === 'Thursday') return 'Tomorrow (Friday) at 10:00 AM'
-  if (day === 'Friday') return 'Tomorrow (Saturday) at 10:00 AM'
+  if (day === 'Friday') {
+    // Check if we are after the afternoon session
+    if (hour >= 16) return 'Tomorrow (Saturday) at 10:00 AM'
+    return 'Today (Friday) at 2:00 PM'
+  }
   if (day === 'Saturday') return 'Tomorrow (Sunday) at 10:00 AM'
-  if (day === 'Sunday') return 'Tomorrow (Monday) at 8:00 AM'
+  if (day === 'Sunday') return 'Tomorrow (Monday) at 10:00 AM'
 
   return 'Tomorrow at 8:00 AM'
 }
@@ -172,14 +183,23 @@ export function checkOfficeHours(date = new Date(), options = {}) {
     let closeTimeMinutes = 0
 
     if (['Monday', 'Tuesday', 'Wednesday', 'Thursday'].includes(day)) {
-      todaySchedule = '8:00 AM – 10:00 PM'
-      openTimeMinutes = 8 * 60 // 480
-      closeTimeMinutes = 22 * 60 // 1320
-      isOfficeOpen = timeInMinutes >= openTimeMinutes && timeInMinutes < closeTimeMinutes
-    } else if (['Friday', 'Saturday', 'Sunday'].includes(day)) {
-      todaySchedule = '10:00 AM – 6:00 PM'
+      todaySchedule = '10:00 AM – 8:00 PM'
       openTimeMinutes = 10 * 60 // 600
-      closeTimeMinutes = 18 * 60 // 1080
+      closeTimeMinutes = 20 * 60 // 1200
+      isOfficeOpen = timeInMinutes >= openTimeMinutes && timeInMinutes < closeTimeMinutes
+    } else if (day === 'Friday') {
+      todaySchedule = '10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM'
+      // Friday: 10:00-13:00 or 14:00-16:00
+      const morningOpen = 10 * 60   // 600
+      const morningClose = 13 * 60  // 780
+      const afternoonOpen = 14 * 60 // 840
+      const afternoonClose = 16 * 60 // 960
+      isOfficeOpen = (timeInMinutes >= morningOpen && timeInMinutes < morningClose) ||
+                     (timeInMinutes >= afternoonOpen && timeInMinutes < afternoonClose)
+    } else if (['Saturday', 'Sunday'].includes(day)) {
+      todaySchedule = '10:00 AM – 2:00 PM'
+      openTimeMinutes = 10 * 60 // 600
+      closeTimeMinutes = 14 * 60 // 840
       isOfficeOpen = timeInMinutes >= openTimeMinutes && timeInMinutes < closeTimeMinutes
     }
 
