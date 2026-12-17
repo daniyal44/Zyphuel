@@ -69,7 +69,7 @@ export default function ContactPage() {
               "name": "What are Zyphuel's customer support and delivery operating hours?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00–20:00, Friday 10:00–13:00 & 14:00–16:00, Saturday–Sunday 10:00–14:00. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
+                "text": "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break from 1:00 PM to 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
               }
             },
             {
@@ -103,7 +103,7 @@ export default function ContactPage() {
     },
     {
       q: "What are Zyphuel's customer support and delivery operating hours?",
-      a: "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00–20:00, Friday 10:00–13:00 & 14:00–16:00, Saturday–Sunday 10:00–14:00. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
+      a: "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break from 1:00 PM to 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
     },
     {
       q: "Where is Zyphuel’s corporate office located in Lahore?",
@@ -251,7 +251,7 @@ ${form.message.trim()}`
           <div className="container">
             <div className="section-header fade-in-up">
               <h1 className="section-title">Contact Zyphuel</h1>
-              <p className="section-subtitle">Reach out for doorstep fuel delivery (5L–15L per order, not bulk), generator diesel, fleet accounts, tech support, or media relations. Our team responds within hours.</p>
+              <p className="section-subtitle">Reach out for doorstep fuel delivery (5L–15L per order — Zyphuel does not supply bulk tanker quantities), generator diesel, fleet accounts, tech support, or media relations. Our team responds within hours.</p>
             </div>
 
             <div className="contact-grid">
@@ -276,17 +276,17 @@ ${form.message.trim()}`
                 <div className="contact-item" style={{ borderTop: '1px solid var(--border-color)', paddingTop: '20px' }}>
                   <div className="contact-icon"><i className="fa-solid fa-clock"></i></div>                    <div className="contact-text" style={{ width: '100%' }}>
                       <h2>Working Hours</h2>
-                    <p style={{ margin: '0 0 8px' }}><strong>Online doorstep orders: 8:00 AM – 10:00 PM daily</strong></p>
+                    <p style={{ margin: '0 0 8px' }}><strong>Online doorstep orders: 8:00 AM – 10:00 PM PKT daily</strong></p>
                     <p style={{ margin: '0 0 12px', fontSize: '0.85rem', opacity: 0.85 }}>WhatsApp dispatch helpline: 24/7 &middot; Doorstep orders: 8:00 AM – 10:00 PM daily &middot; Customer support desk &amp; office verification below</p>
                     <table className="hours-table">
                       <tbody>
-                        <tr><td>Monday</td><td>10:00 – 20:00</td></tr>
-                        <tr><td>Tuesday</td><td>10:00 – 20:00</td></tr>
-                        <tr><td>Wednesday</td><td>10:00 – 20:00</td></tr>
-                        <tr><td>Thursday</td><td>10:00 – 20:00</td></tr>
-                        <tr><td>Friday</td><td>10:00 – 13:00 &middot; 14:00 – 16:00</td></tr>
-                        <tr><td>Saturday</td><td>10:00 – 14:00</td></tr>
-                        <tr><td>Sunday</td><td>10:00 – 14:00</td></tr>
+                        <tr><td>Monday</td><td>10:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Tuesday</td><td>10:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Wednesday</td><td>10:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Thursday</td><td>10:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Friday</td><td>10:00 AM – 1:00 PM &middot; 2:00 PM – 4:00 PM</td></tr>
+                        <tr><td>Saturday</td><td>10:00 AM – 2:00 PM</td></tr>
+                        <tr><td>Sunday</td><td>10:00 AM – 2:00 PM</td></tr>
                       </tbody>
                     </table>
                   </div>
@@ -465,14 +465,14 @@ ${form.message.trim()}`
           id="contact-dispatch-flow"
           eyebrow="After You Send a Message"
           title="What our dispatch desk does with your request"
-          description="Corporate quotes, bulk diesel, fleet accounts and complaints all follow the same desk rhythm. No request sits unseen — it is logged, verified and either scheduled or answered on WhatsApp."
+          description="Corporate quotes, fleet accounts, generator diesel, and complaints all follow the same desk rhythm. No request sits unseen — it is logged, verified and either scheduled or answered on WhatsApp."
           steps={[
             {
               short: 'Message logged',
               icon: 'fa-inbox',
               title: 'Your message reaches the operations desk',
               desc: 'Every form submission is logged with your name, phone number, sector and fuel requirement. Requests sent outside desk hours stay queued and are picked up when the desk opens — nothing is discarded overnight.',
-              meta: 'Mon–Thu 10:00–20:00 · Fri 10:00–13:00 & 14:00–16:00 · Sat–Sun 10:00–14:00'
+              meta: 'Mon–Thu 10:00 AM – 8:00 PM · Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM · Sat–Sun 10:00 AM – 2:00 PM'
             },
             {
               short: 'Verification',

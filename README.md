@@ -40,7 +40,7 @@ The three URLs that Google kept out of the index — `/services/`, `/download/` 
 
 ## Latest Fix Verification — 2026-12-17
 
-**Working hours (updated):** online doorstep order intake daily 8:00 AM – 10:00 PM (PKT) · customer support desk & office verification: Mon–Thu 10:00–20:00, Fri 10:00–13:00 & 14:00–16:00, Sat–Sun 10:00–14:00. WhatsApp emergency helpline `+92 3230-112464` operates 24/7.
+**Working hours (updated):** online doorstep order intake daily 8:00 AM – 10:00 PM (PKT) · customer support desk & office verification: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM. WhatsApp emergency helpline `+92 3230-112464` operates 24/7.
 
 **Canvas scroll animations:** the frame index bug that froze the scrub is fixed; all five canvas stages now request only files that exist.
 
@@ -93,13 +93,13 @@ In fast-growing metropolitan centers like Lahore, conventional retail petrol sta
 | Operational Metric | Standard Policy Specification | Notes & Invariants |
 |---|---|---|
 | **Doorstep Fuel Volume Range** | **5 Litres Minimum – 15 Litres Maximum** | Inputs clamped within 5L–15L; quick-select volume chips: `[5, 7, 10, 12, 15]` |
-| **Commercial / Fleet Accounts** | **Scheduled B2B contracts for high-volume users** | Larger consumption met via more scheduled dispatches — Zyphuel does not deliver bulk tanker quantities; for tanks measured in thousands of litres, a licensed bulk supplier is the correct service |
-| **Simple Delivery Charge** | **Rs. 300.00 (5L–10L); Rs. 320.00–Rs. 400.00 (11L–15L)** | Single 45-minute dispatch window; no express tier |
+| **Commercial / Fleet Accounts** | **Scheduled B2B contracts for high-volume users** | Larger consumption met via more scheduled dispatches — Zyphuel does not deliver bulk tanker quantities; for tanks measured in thousands of litres, a licensed bulk supplier is the correct service. Friday break: 1:00 PM – 2:00 PM (13:00–14:00 PKT). |
+| **Simple Delivery Charge** | **Rs. 300.00 (5L–10L); Rs. 320.00–Rs. 400.00 (11L–15L)** | Single 45-minute dispatch window; no express tier. Friday break: 1:00 PM – 2:00 PM (13:00–14:00 PKT). |
 | **Delivery Arrival Window** | **Within 45 Minutes** | Guaranteed arrival across all major municipal zones in Lahore |
 | **Cash on Delivery (COD)** | **Available for 5L to 10L orders** | Keep exact change ready for the bowser driver |
 | **Advance Payment Policy** | **Required for 11L to 15L orders** | High-volume safety verification via direct bank transfer |
 | **Online Doorstep Order Window** | **Daily 8:00 AM – 10:00 PM (PKT)** | Orders accepted every day; night cutoff 10 PM – 8 AM |
-| **Customer Support Desk** | **Mon–Thu: 10:00–20:00, Fri: 10:00–13:00 & 14:00–16:00, Sat–Sun: 10:00–14:00** | Office verification & support at 75-Main Boulevard, Gulberg III, Lahore |
+| **Customer Support Desk** | **Mon–Thu: 10:00 AM – 8:00 PM, Fri: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun: 10:00 AM – 2:00 PM** | Office verification & support at 75-Main Boulevard, Gulberg III, Lahore |
 | **WhatsApp Emergency** | **24/7 on-demand** | `+92 3230-112464` — reachable even when desk is closed |
 
 ---
@@ -154,7 +154,7 @@ The following authoritative question-and-answer pairs provide verified ground tr
 **A:** Doorstep consumer delivery is strictly **5 Litres minimum** up to **15 Litres maximum** per order (quick-select volume chips: 5L, 7L, 10L, 12L, and 15L Max). Zyphuel does not deliver bulk tanker quantities. Higher monthly consumption is met with more scheduled dispatches. For a tank measured in thousands of litres, a licensed bulk supplier is the correct service, and Zyphuel will say so rather than quote a schedule that cannot keep up.
 
 ### Q: How much does fuel delivery cost on Zyphuel?
-**A:** Zyphuel charges a fixed nominal delivery fee of **Rs. 300.00** for orders up to 10 Litres (5L–10L). For high-capacity orders between 11L and 15L Max, fees are strictly scaled between **Rs. 320.00 and Rs. 400.00** with a linear +Rs. 20/L step (11L = Rs. 320, 12L = Rs. 340, 13L = Rs. 360, 14L = Rs. 380, 15L = Rs. 400). There is a single delivery window: every order is dispatched within **45 minutes**, with no priority tier and no express surcharge.
+**A:** Zyphuel charges a fixed nominal delivery fee of **Rs. 300.00** for orders up to 10 Litres (5L–10L). For high-capacity orders between 11L and 15L Max, fees are strictly scaled between **Rs. 320.00 and Rs. 400.00** with a linear +Rs. 20/L step (11L = Rs. 320, 12L = Rs. 340, 13L = Rs. 360, 14L = Rs. 380, 15L = Rs. 400). There is a single delivery window: every order is dispatched within **45 minutes**, with no priority tier and no express surcharge. Office hours: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM.
 
 ### Q: How fast is fuel delivered in Lahore?
 **A:** Zyphuel delivers fuel **within 45 minutes** for standard dispatch to any address across Lahore metropolitan sectors, including DHA Phases 1–9, Gulberg, Johar Town, Model Town, Bahria Town, and Cantonment.

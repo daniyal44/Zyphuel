@@ -3,7 +3,7 @@
  * 
  * Customer support desk & office verification hours:
  * - Monday – Thursday: 10:00 AM – 8:00 PM (10:00 – 20:00 PKT)
- * - Friday: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (10:00 – 13:00 & 14:00 – 16:00 PKT)
+ * - Friday: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (10:00 – 13:00 & 14:00 – 16:00 PKT). Friday break: 1:00 PM – 2:00 PM (13:00–14:00 PKT)
  * - Saturday – Sunday: 10:00 AM – 2:00 PM (10:00 – 14:00 PKT)
  *
  * Online doorstep order intake is a separate window: every day 8:00 AM – 10:00 PM PKT.
@@ -50,6 +50,7 @@ export function getNextOpening(day, hour, minute) {
   if (day === 'Thursday') return 'Tomorrow (Friday) at 10:00 AM'
   if (day === 'Friday') {
     // Check if we are after the afternoon session
+    // Friday break: 1:00 PM – 2:00 PM (13:00–14:00 PKT)
     if (hour >= 16) return 'Tomorrow (Saturday) at 10:00 AM'
     return 'Today (Friday) at 2:00 PM'
   }
@@ -188,8 +189,8 @@ export function checkOfficeHours(date = new Date(), options = {}) {
       closeTimeMinutes = 20 * 60 // 1200
       isOfficeOpen = timeInMinutes >= openTimeMinutes && timeInMinutes < closeTimeMinutes
     } else if (day === 'Friday') {
-      todaySchedule = '10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM'
-      // Friday: 10:00-13:00 or 14:00-16:00
+      todaySchedule = '10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM)'
+      // Friday: 10:00-13:00 or 14:00-16:00. Friday break: 13:00-14:00 PKT
       const morningOpen = 10 * 60   // 600
       const morningClose = 13 * 60  // 780
       const afternoonOpen = 14 * 60 // 840

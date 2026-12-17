@@ -58,7 +58,7 @@ export default function HomePage() {
     },
     {
       q: 'Does Zyphuel serve commercial fleets and generators?',
-      a: 'Yes. Zyphuel supplies scheduled and on-demand Euro-V diesel for standby generators, construction equipment, and commercial vehicle fleets with long-reach 50m hoses.'
+      a: 'Yes. Zyphuel supplies scheduled and on-demand Euro-V diesel for standby generators, construction equipment, and commercial vehicle fleets — doorstep delivery strictly 5L minimum to 15L maximum per order. We do not deliver bulk tanker quantities.'
     },
     {
       q: 'Why choose Zyphuel instead of traditional petrol pumps in Lahore?',
@@ -66,7 +66,7 @@ export default function HomePage() {
     },
     {
       q: 'Is Zyphuel an authorized commercial fuel agency in Lahore?',
-      a: 'Yes. Zyphuel operates as a compliant mobile refueling and fuel agency supplying bulk Euro-V diesel directly to corporate generator tanks, manufacturing plants, telecommunication towers, and construction yards across Lahore at official OGRA rates with verified batch quality certificates.'
+      a: 'Yes. Zyphuel operates as a compliant mobile refueling and fuel agency supplying Euro-V diesel directly to corporate generator tanks, manufacturing plants, telecommunication towers, and construction yards across Lahore at official OGRA rates with verified batch quality certificates. Orders are 5L to 15L per doorstep delivery — Zyphuel does not provide bulk tanker supplies.'
     },
     {
       q: 'What should I do if I run out of petrol or diesel on the road in Lahore?',
@@ -909,34 +909,34 @@ export default function HomePage() {
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
                   <span style={{ color: '#cbd5e1' }}>Monday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
                   <span style={{ color: '#cbd5e1' }}>Tuesday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
                   <span style={{ color: '#cbd5e1' }}>Wednesday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
                   <span style={{ color: '#cbd5e1' }}>Thursday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 20:00</strong>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
                   <span style={{ color: '#cbd5e1' }}>Friday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 13:00 &middot; 14:00 – 16:00</strong>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 1:00 PM &middot; 2:00 PM – 4:00 PM</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
                   <span style={{ color: '#cbd5e1' }}>Saturday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 14:00</strong>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 2:00 PM</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px' }}>
                   <span style={{ color: '#cbd5e1' }}>Sunday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 – 14:00</strong>
+                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 2:00 PM</strong>
                 </div>
                 <p style={{ color: '#94a3b8', fontSize: '0.78rem', lineHeight: '1.55', margin: '10px 0 0', borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '10px' }}>
-                  Support desk hours: Mon–Thu 10:00–20:00, Fri 10:00–13:00 & 14:00–16:00, Sat–Sun 10:00–14:00. Online doorstep ordering stays open 8:00 AM – 10:00 PM every day.
+                  Support desk hours: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM. Online doorstep ordering stays open 8:00 AM – 10:00 PM PKT every day.
                 </p>
               </div>
             </div>
