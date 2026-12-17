@@ -19,6 +19,7 @@ if !ERRORLEVEL! neq 0 (
     echo [ERROR] Git is not installed or not in system PATH.
     echo.
     pause
+    endlocal
     exit /b 1
 )
 
@@ -166,4 +167,10 @@ goto :push_end
 
 :push_end
 echo.
-pause
+echo ==============================================================
+echo  Script complete. Press any key to close...
+echo ==============================================================
+pause >nul
+echo.
+endlocal
+exit /b 0
