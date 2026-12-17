@@ -69,7 +69,7 @@ export default function ContactPage() {
               "name": "What are Zyphuel's customer support and delivery operating hours?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break from 1:00 PM to 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
+                "text": "Customer support desk & office verification operates: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break from 1:00 PM to 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
               }
             },
             {
@@ -103,7 +103,7 @@ export default function ContactPage() {
     },
     {
       q: "What are Zyphuel's customer support and delivery operating hours?",
-      a: "Online doorstep fuel orders are accepted from 8:00 AM to 10:00 PM (PKT) daily (night cutoff 10:00 PM – 8:00 AM). Customer support desk & office verification operates: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break from 1:00 PM to 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
+      a: "Customer support desk & office verification operates: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break from 1:00 PM to 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Our WhatsApp emergency helpline (+92 3230-112464) operates 24/7."
     },
     {
       q: "Where is Zyphuel’s corporate office located in Lahore?",
@@ -276,7 +276,7 @@ ${form.message.trim()}`
                 <div className="contact-item" style={{ borderTop: '1px solid var(--border-color)', paddingTop: '20px' }}>
                   <div className="contact-icon"><i className="fa-solid fa-clock"></i></div>                    <div className="contact-text" style={{ width: '100%' }}>
                       <h2>Working Hours</h2>
-                    <p style={{ margin: '0 0 8px' }}><strong>Online doorstep orders: 8:00 AM – 10:00 PM PKT daily</strong></p>
+                    
                     <p style={{ margin: '0 0 12px', fontSize: '0.85rem', opacity: 0.85 }}>WhatsApp dispatch helpline: 24/7 &middot; Doorstep orders: 8:00 AM – 10:00 PM daily &middot; Customer support desk &amp; office verification below</p>
                     <table className="hours-table">
                       <tbody>

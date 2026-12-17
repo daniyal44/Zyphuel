@@ -936,7 +936,7 @@ export default function HomePage() {
                   <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 2:00 PM</strong>
                 </div>
                 <p style={{ color: '#94a3b8', fontSize: '0.78rem', lineHeight: '1.55', margin: '10px 0 0', borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '10px' }}>
-                  Support desk hours: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM. Online doorstep ordering stays open 8:00 AM – 10:00 PM PKT every day.
+                  Support desk hours: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM.
                 </p>
               </div>
             </div>

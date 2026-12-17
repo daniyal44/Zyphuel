@@ -6,7 +6,6 @@
  * - Friday: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (10:00 – 13:00 & 14:00 – 16:00 PKT). Friday break: 1:00 PM – 2:00 PM (13:00–14:00 PKT)
  * - Saturday – Sunday: 10:00 AM – 2:00 PM (10:00 – 14:00 PKT)
  *
- * Online doorstep order intake is a separate window: every day 8:00 AM – 10:00 PM PKT.
  */
 
 export const OFFICE_HOURS_SCHEDULE = [
