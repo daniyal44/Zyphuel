@@ -1,0 +1,2 @@
+[21:48:54.89] Script started 
+[21:48:55.01] Git verified 
