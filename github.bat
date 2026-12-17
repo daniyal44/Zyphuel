@@ -7,6 +7,7 @@ echo          ZYPHUEL WEB 1-CLICK GIT DIRECT PUSH TO GITHUB
 echo ==============================================================
 echo.
 
+:: Test marker - remove after testing
 :: 1. Non-interactive Git environment (Never hang waiting for vim/editor)
 :: Disable auto-editor to prevent hanging
 set "GIT_EDITOR="
