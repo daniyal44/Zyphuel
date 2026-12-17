@@ -41,18 +41,18 @@ if exist "%CD%\.git\config.lock" del /f /q "%CD%\.git\config.lock" >nul 2>nul
 
 :: 5. Auto-recover from any stuck rebase or merge from earlier interruptions
 :: Handle incomplete rebase
-if exist "%CD%\.git\rebase-merge" (
-    echo [!] Incomplete rebase detected from previous session. Attempting recovery...
-    git rebase --continue 2>nul || git rebase --abort 2>nul
+if exist ".gitebase-merge" (
+    echo [!] Incomplete rebase detected. Aborting...
+    git rebase --abort 2>nul
 )
 :: Handle incomplete rebase-apply
-if exist "%CD%\.git\rebase-apply" (
-    echo [!] Incomplete rebase-apply detected from previous session. Attempting recovery...
-    git rebase --continue 2>nul || git rebase --abort 2>nul
+if exist ".gitebase-apply" (
+    echo [!] Incomplete rebase-apply detected. Aborting...
+    git rebase --abort 2>nul
 )
 :: Handle incomplete merge
-if exist "%CD%\.git\MERGE_HEAD" (
-    echo [!] Incomplete merge detected from previous session. Aborting safely...
+if exist ".git\MERGE_HEAD" (
+    echo [!] Incomplete merge detected. Aborting...
     git merge --abort 2>nul
 )
 
@@ -69,10 +69,9 @@ if "%CURRENT_BRANCH%"=="" set "CURRENT_BRANCH=main"
 :: If detached HEAD, switch back to the target branch
 git rev-parse --abbrev-ref HEAD 2>nul | findstr /i "^HEAD$" >nul
 if errorlevel 1 (
-    echo [i] HEAD was not detached. Switching to %CURRENT_BRANCH%...
-    git checkout %CURRENT_BRANCH% >nul 2>&1
+    echo [i] On branch %CURRENT_BRANCH%.
 ) else (
-    echo [i] HEAD was detached. Switching back to %CURRENT_BRANCH%...
+    echo [i] HEAD was detached. Switching to %CURRENT_BRANCH%...
     git checkout %CURRENT_BRANCH% >nul 2>&1
 )
 
@@ -107,10 +106,9 @@ echo.
 
 :: 10. Push to GitHub
 echo [4/4] Pushing to GitHub (origin/%CURRENT_BRANCH%)..
-:: First push uses -u, subsequent pushes should not
 :: Check if branch is tracking remote
 set "HAS_TRACKING=0"
-git branch -vv 2>nul | findstr /i "%CURRENT_BRANCH%.*\[ahead" >nul
+git branch -vv 2>nul | findstr /i "%CURRENT_BRANCH%.*\[origin/%CURRENT_BRANCH%" >nul
 if !ERRORLEVEL! equ 0 set "HAS_TRACKING=1"
 
 if %HAS_TRACKING% equ 0 (
@@ -120,31 +118,33 @@ if %HAS_TRACKING% equ 0 (
     git push origin %CURRENT_BRANCH% >nul 2>&1
 )
 
-if !ERRORLEVEL! equ 0 goto :push_success
-
-echo.
-echo [!] Remote branch has newer commits (e.g. GitHub Actions bot).
-echo [!] Syncing safely with origin/%CURRENT_BRANCH%...
-:: Attempt rebase sync
-git pull --rebase --autostash origin %CURRENT_BRANCH% >nul 2>&1
-if !ERRORLEVEL! neq 0 (
-    echo [!] Rebase encountered an issue. Falling back to clean merge...
-    git rebase --abort >nul 2>&1
-    git pull --no-rebase --no-edit origin %CURRENT_BRANCH% >nul 2>&1
-)
-:: Retry push
-if %HAS_TRACKING% equ 0 (
-    git push -u origin %CURRENT_BRANCH% >nul 2>&1
+if !ERRORLEVEL! equ 0 (
+    goto :push_success
 ) else (
-    git push origin %CURRENT_BRANCH% >nul 2>&1
+    echo.
+    echo [!] Push failed - checking if remote has newer commits...
+    :: Fetch and check if we need to pull first
+    git fetch origin %CURRENT_BRANCH% >nul 2>&1
+    git rev-list --count HEAD..origin/%CURRENT_BRANCH% >nul 2>&1
+    if !ERRORLEVEL! equ 0 (
+        set "REMOTE_AHEAD=0"
+        for /f "delims=" %%i in ('git rev-list --count HEAD..origin/%CURRENT_BRANCH% 2^>nul') do set "REMOTE_AHEAD=%%i"
+        if "%REMOTE_AHEAD%" gtr "0" (
+            echo [!] Remote has %REMOTE_AHEAD% newer commit(s). Pulling first...
+            git pull --no-rebase origin %CURRENT_BRANCH% >nul 2>&1
+            if !ERRORLEVEL! equ 0 (
+                echo [i] Pulled remote changes. Pushing again...
+                git push origin %CURRENT_BRANCH% >nul 2>&1
+                if !ERRORLEVEL! equ 0 goto :push_success_synced
+            )
+        )
+    )
+    echo.
+    echo ==============================================================
+    echo  [ERROR] Push failed. Please check your internet or GitHub access.
+    echo ==============================================================
+    goto :push_end
 )
-if !ERRORLEVEL! equ 0 goto :push_success_synced
-
-echo.
-echo ==============================================================
-echo  [ERROR] Push failed. Please check your internet or GitHub access.
-echo ==============================================================
-goto :push_end
 
 :push_success
 echo.
