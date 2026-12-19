@@ -24,7 +24,7 @@
 >
 - **Market Intelligence**: Govt keeps petrol. diesel prices unchanged - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Pakistan Petrol and Diesel Prices Unchanged, OGRA Issues Notification - Aaj News - Aaj TV (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Govt keeps petrol, diesel prices unchanged - Geo News (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol price reduced by Rs 5, diesel by Rs 1 per litre in Pakistan - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
