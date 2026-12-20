@@ -23,9 +23,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Comparing global leaders (CAFU, Booster, FuelBuddy) with Zyphuel in Lahore. Calibrated 0.01L flow meters, 50m long-reach hoses, dual optical verification (QR + Code 128), and strictly 5L–15L order limits tailored for Pakistan.
 >
-- **Market Intelligence**: Govt keeps petrol. diesel prices unchanged - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Pakistan Petrol and Diesel Prices Unchanged, OGRA Issues Notification - Aaj News - Aaj TV (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol, diesel prices remain unchanged - Business Recorder (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Ogra recommends maintaining prescribed gas prices - Business Recorder (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: PM’s fuel subsidy scheme to wrap up on Dec 20, Rs80b disbursed in relief: IT ministry - The Express Tribune (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

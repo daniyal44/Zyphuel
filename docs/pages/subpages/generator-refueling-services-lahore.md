@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Emergency load-shedding generator backup: 100% Euro-V Hi-Cetane Diesel delivered directly to your rooftop or basement generator with 50-meter anti-static reels. Zero manual jerrycan risks in residential or commercial plazas.
 >
-- **Market Intelligence**: Govt keeps petrol. diesel prices unchanged - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Pakistan Petrol and Diesel Prices Unchanged, OGRA Issues Notification - Aaj News - Aaj TV (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol, diesel prices remain unchanged - Business Recorder (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Ogra recommends maintaining prescribed gas prices - Business Recorder (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: PM’s fuel subsidy scheme to wrap up on Dec 20, Rs80b disbursed in relief: IT ministry - The Express Tribune (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
