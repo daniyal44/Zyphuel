@@ -253,7 +253,7 @@ export default function Carousel3D() {
                       loading="lazy"
                       decoding="async"
                       className="carousel-img"
-                      src={isVisible && isCardVisible ? item.url : undefined}
+                      src={item.url}
                       alt={item.alt}
                       width={cardWidth}
                       height={cardWidth}
