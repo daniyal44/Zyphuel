@@ -28,14 +28,13 @@ This project has access to **425 specialized subagents** across 28 functional do
   - Simple Dispatch: Strictly **Within 45 Mins**
   - Urgent / express dispatch: permanently removed — do not re-add
 - **Online Order Intake & Strict 10:00 PM Cutoff**:
-  - Online doorstep fuel order intake operates daily from **8:00 AM to 10:00 PM (PKT)**.
-  - **Strict Night Cutoff (10:00 PM – 8:00 AM PKT)**: The "Complete Order" button (`.truck-button`, `#truck-submit-btn`) is strictly hidden and never shown under any circumstances. A dedicated Night Cutoff alert card is rendered with countdown/notice to 8:00 AM and direct 24/7 WhatsApp emergency helpline. Server-side guard (`plugins/zyphuel-order-guard/zyphuel-order-guard.php`) rejects order submissions with 403 Forbidden.
-  - Customer support desk & office verification schedule (separate from the order window above):
-    - Monday – Thursday: 8:00 AM – 10:00 PM
-    - Friday: 10:00 AM – 6:00 PM
-    - Saturday: 10:00 AM – 6:00 PM
-    - Sunday: 10:00 AM – 6:00 PM
-    - There is NO Friday half-day. Do not reintroduce an 8:00 AM – 1:00 PM or 8:00 AM – 8:00 PM desk row.
+  - **RETIRED (PERMANENT)**: The "Every day 8:00 AM – 10:00 PM" online doorstep order intake window statement and its meaning are permanently removed. Do NOT reintroduce an online ordering schedule, daily intake window, or "8:00 AM – 10:00 PM" ordering hours. There is no advertised online order intake schedule.
+  - **Strict Night Cutoff (10:00 PM – 8:00 AM PKT)** (functional control, not an advertised schedule): The "Complete Order" button (`.truck-button`, `#truck-submit-btn`) is strictly hidden and never shown under any circumstances. A dedicated Night Cutoff alert card is rendered with a live PKT clock and direct 24/7 WhatsApp emergency helpline. Server-side guard (`plugins/zyphuel-order-guard/zyphuel-order-guard.php`) rejects order submissions with 403 Forbidden.
+  - Customer support desk & office verification schedule (the only advertised hours):
+    - Monday – Thursday: 10:00 AM – 8:00 PM
+    - Friday: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM)
+    - Saturday – Sunday: 10:00 AM – 2:00 PM
+    - WhatsApp emergency helpline operates 24/7 on-demand at `+92 3230-112464`.
   - WhatsApp emergency helpline operates **24/7 on-demand** at `+92 3230-112464`.
 - **Startup Identity**: Single persistent transparency statement on Home hero; never duplicated on child pages.
 - **Automated Dispatch & WhatsApp**: Direct WhatsApp pre-filled dispatch link to `+92 3230-112464`.

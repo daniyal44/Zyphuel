@@ -277,7 +277,7 @@ ${form.message.trim()}`
                   <div className="contact-icon"><i className="fa-solid fa-clock"></i></div>                    <div className="contact-text" style={{ width: '100%' }}>
                       <h2>Working Hours</h2>
                     
-                    <p style={{ margin: '0 0 12px', fontSize: '0.85rem', opacity: 0.85 }}>WhatsApp dispatch helpline: 24/7 &middot; Doorstep orders: 8:00 AM – 10:00 PM daily &middot; Customer support desk &amp; office verification below</p>
+                                          <p style={{ margin: '0 0 12px', fontSize: '0.85rem', opacity: 0.85 }}>WhatsApp dispatch helpline: 24/7 &middot; Customer support desk &amp; office verification below</p>
                     <table className="hours-table">
                       <tbody>
                         <tr><td>Monday</td><td>10:00 AM – 8:00 PM</td></tr>

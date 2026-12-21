@@ -25,8 +25,14 @@ export const ANALYTICS_EVENTS = Object.freeze({
   SELECT_FUEL_TYPE: 'select_fuel_type',
   REFUEL_TARGET_SELECTED: 'refuel_target_selected',
   FUEL_VOLUME_SELECTED: 'fuel_volume_selected',
+  ADDRESS_SUBMIT: 'address_submit',
+  CONTACT_SUBMIT: 'contact_submit',
+  ORDER_REVIEW: 'order_review',
   ORDER_REQUEST_SUBMITTED: 'order_request_submitted',
+  ORDER_SUBMIT_ERROR: 'order_submit_error',
   ORDER_SUCCESS: 'order_success',
+  WHATSAPP_CLICK: 'whatsapp_click',
+  PHONE_CLICK: 'phone_click',
 })
 
 /** Ingestion hosts we accept from configuration. A self-hosted domain must be added here. */
@@ -42,6 +48,8 @@ const ENTRY_SOURCES = ['direct', 'fuel_deeplink']
 const PAYMENT_OPTIONS = ['cash_on_delivery', 'advance_digital']
 const CTA_LOCATIONS = ['header', 'hero', 'services', 'footer', 'blog', 'about', 'contact', 'download', 'not_found', 'landing', 'deep_dive', 'other']
 const SELECT_FUEL_SOURCES = ['card', 'deeplink', 'state']
+const WHATSAPP_PHONE_LOCATIONS = ['header', 'hero', 'footer', 'order_page', 'contact_page', 'other']
+const SUBMIT_ERROR_CODES = ['validation', 'network', 'night_cutoff', 'unknown']
 
 /** Automatic PostHog properties that must never be sent. */
 const SCRUBBED_AUTOMATIC_KEYS = Object.freeze([
@@ -152,6 +160,40 @@ const ALLOWED_PROPERTIES = Object.freeze({
     delivery_fee_pkr: moneyBetween(0, 10000),
     total_pkr: moneyBetween(0, 1000000),
     payment_option: oneOf(PAYMENT_OPTIONS),
+  },
+  [ANALYTICS_EVENTS.ADDRESS_SUBMIT]: {
+    fuel_grade: oneOf(FUEL_GRADES),
+    refuel_target: oneOf(REFUEL_TARGETS),
+    volume_litres: integerBetween(5, 15),
+  },
+  [ANALYTICS_EVENTS.CONTACT_SUBMIT]: {
+    fuel_grade: oneOf(FUEL_GRADES),
+    refuel_target: oneOf(REFUEL_TARGETS),
+    volume_litres: integerBetween(5, 15),
+  },
+  [ANALYTICS_EVENTS.ORDER_REVIEW]: {
+    fuel_grade: oneOf(FUEL_GRADES),
+    refuel_target: oneOf(REFUEL_TARGETS),
+    volume_litres: integerBetween(5, 15),
+    delivery_fee_pkr: moneyBetween(0, 10000),
+    total_pkr: moneyBetween(0, 1000000),
+    payment_option: oneOf(PAYMENT_OPTIONS),
+  },
+  [ANALYTICS_EVENTS.ORDER_SUBMIT_ERROR]: {
+    fuel_grade: oneOf(FUEL_GRADES),
+    refuel_target: oneOf(REFUEL_TARGETS),
+    volume_litres: integerBetween(5, 15),
+    error_code: oneOf(SUBMIT_ERROR_CODES),
+  },
+  [ANALYTICS_EVENTS.WHATSAPP_CLICK]: {
+    source_page: pathString,
+    cta_location: oneOf(WHATSAPP_PHONE_LOCATIONS),
+    destination_url: pathString,
+  },
+  [ANALYTICS_EVENTS.PHONE_CLICK]: {
+    source_page: pathString,
+    cta_location: oneOf(WHATSAPP_PHONE_LOCATIONS),
+    destination_url: pathString,
   },
 })
 
@@ -440,6 +482,30 @@ export function captureSelectFuelType(properties) {
 
 export function captureOrderSuccess(properties) {
   return emit(ANALYTICS_EVENTS.ORDER_SUCCESS, properties)
+}
+
+export function captureAddressSubmit(properties) {
+  return emit(ANALYTICS_EVENTS.ADDRESS_SUBMIT, properties)
+}
+
+export function captureContactSubmit(properties) {
+  return emit(ANALYTICS_EVENTS.CONTACT_SUBMIT, properties)
+}
+
+export function captureOrderReview(properties) {
+  return emit(ANALYTICS_EVENTS.ORDER_REVIEW, properties)
+}
+
+export function captureOrderSubmitError(properties) {
+  return emit(ANALYTICS_EVENTS.ORDER_SUBMIT_ERROR, properties)
+}
+
+export function captureWhatsappClick(properties) {
+  return emit(ANALYTICS_EVENTS.WHATSAPP_CLICK, properties)
+}
+
+export function capturePhoneClick(properties) {
+  return emit(ANALYTICS_EVENTS.PHONE_CLICK, properties)
 }
 
 export function analyticsConsentDecision() {

@@ -9,8 +9,7 @@
  * Only publish claims that are true for the running service. The numbers below
  * are the same ones the order form, invoice and AGENTS.md business rules use:
  * 5–15 L doorstep volume, Rs. 300 fee up to 10 L, Rs. 320–400 for 11–15 L,
- * Rs. 5.00/L retail margin over the official OGRA rate, one 45-minute window,
- * online intake 8:00 AM – 10:00 PM PKT.
+ * Rs. 5.00/L retail margin over the official OGRA rate, one 45-minute window.
  */
 
 import { APP_VERSION, BUILD_NUMBER, APP_SIZE, APP_BYTES, MIN_ANDROID, TARGET_SDK, APP_PACKAGE, RELEASE_DATE } from './appVersion.js';
@@ -107,7 +106,7 @@ export const SERVICES_DEEP_DIVE = {
     },
     {
       q: 'Can I get petrol delivered to my home in Lahore?',
-      a: 'Yes. Euro-V Super Petrol and High-Octane 97 can be delivered to a home address, office or roadside location in Lahore in 5 to 15 litre quantities, within 45 minutes of an accepted order during the 8:00 AM – 10:00 PM intake window.'
+      a: 'Yes. Euro-V Super Petrol and High-Octane 97 can be delivered to a home address, office or roadside location in Lahore in 5 to 15 litre quantities, within 45 minutes of an accepted order.'
     },
     {
       q: 'What is the minimum fuel order Zyphuel accepts?',
@@ -115,7 +114,7 @@ export const SERVICES_DEEP_DIVE = {
     },
     {
       q: 'Do you deliver fuel at night in Lahore?',
-      a: 'Online order intake closes at 10:00 PM PKT and reopens at 8:00 AM. Outside that window the checkout button is disabled by design. For an emergency outside the window, message the 24/7 WhatsApp helpline on +92 3230-112464 and the duty dispatcher will confirm what can be arranged.'
+      a: 'For an emergency at any hour, message the 24/7 WhatsApp helpline on +92 3230-112464 and the duty dispatcher will confirm what can be arranged.'
     }
   ],
   related: [

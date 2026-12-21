@@ -227,7 +227,6 @@ export function checkOfficeHours(date = new Date(), options = {}) {
       rawNightCutoff,
       isBypassed,
       nextOrderReopen,
-      orderIntakeWindow: '8:00 AM – 10:00 PM PKT',
       isOfficeOpen: isBypassed ? true : isOfficeOpen,
       day,
       hour,
@@ -248,14 +247,13 @@ export function checkOfficeHours(date = new Date(), options = {}) {
       rawNightCutoff: false,
       isBypassed: true,
       nextOrderReopen: '8:00 AM PKT',
-      orderIntakeWindow: '8:00 AM – 10:00 PM PKT',
       day: '',
       hour: 12,
       minute: 0,
       timeInMinutes: 720,
       currentTime: '',
       currentDateTimeStr: '',
-      todaySchedule: '8:00 AM – 10:00 PM',
+      todaySchedule: '',
       nextOpening: '',
       mismatchMessage: ''
     }

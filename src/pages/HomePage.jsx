@@ -897,14 +897,7 @@ export default function HomePage() {
                 <i className="fa-solid fa-clock"></i> Working Hours &amp; Timings
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '0.88rem' }}>
-                <div style={{ color: '#38bdf8', fontWeight: 800, fontSize: '0.82rem', textTransform: 'uppercase', letterSpacing: '0.04em', marginTop: '2px' }}>
-                  Online Doorstep Order Window (PKT)
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(56, 189, 248, 0.25)', paddingBottom: '8px', background: 'rgba(56, 189, 248, 0.08)', padding: '6px 8px', borderRadius: '6px', gap: '12px' }}>
-                  <span style={{ color: '#38bdf8', fontWeight: 700 }}>Every day</span>
-                  <strong style={{ color: '#38bdf8', textAlign: 'right' }}>8:00 AM – 10:00 PM</strong>
-                </div>
-                <div style={{ color: '#cbd5e1', fontWeight: 800, fontSize: '0.82rem', textTransform: 'uppercase', letterSpacing: '0.04em', marginTop: '8px' }}>
+                <div style={{ color: '#cbd5e1', fontWeight: 800, fontSize: '0.82rem', textTransform: 'uppercase', letterSpacing: '0.04em', marginTop: '2px' }}>
                   Customer Support Desk &amp; Office Verification
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>

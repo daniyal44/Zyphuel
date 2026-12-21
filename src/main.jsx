@@ -4,7 +4,7 @@ import { BrowserRouter } from 'react-router-dom'
 import App from './App'
 import './index.css'
 import { initOrderGuardPlugin } from './plugins/zyphuelOrderGuard'
-import { initAnalytics, captureOrderCtaClick } from './analytics/posthog'
+import { initAnalytics, captureOrderCtaClick, captureWhatsappClick, capturePhoneClick } from './analytics/posthog'
 
 const rootElement = document.getElementById('root')
 
@@ -101,3 +101,30 @@ function setupOrderCtaTracking() {
   }, true)
 }
 setupOrderCtaTracking()
+
+// Global, privacy-safe attribution for WhatsApp and phone links.
+function setupContactLinkTracking() {
+  if (typeof document === 'undefined') return
+  document.addEventListener('click', (event) => {
+    const target = event.target && event.target.closest ? event.target.closest('a') : null
+    if (!target) return
+    const href = target.getAttribute('href') || ''
+    const lower = href.toLowerCase()
+    const isWhatsapp = lower.includes('wa.me') || lower.includes('whatsapp.com') || lower.includes('api.whatsapp')
+    const isPhone = lower.startsWith('tel:')
+    if (!isWhatsapp && !isPhone) return
+    const ctaLocation = target.getAttribute('data-cta-location') || 'other'
+    const payload = {
+      source_page: window.location.pathname || '/',
+      cta_location: ['header', 'hero', 'footer', 'order_page', 'contact_page', 'other'].includes(ctaLocation) ? ctaLocation : 'other',
+      destination_url: isPhone ? 'tel:' : (href.split('?')[0] || '/'),
+    }
+    try {
+      if (isWhatsapp) captureWhatsappClick(payload)
+      else capturePhoneClick(payload)
+    } catch {
+      /* never break navigation */
+    }
+  }, true)
+}
+setupContactLinkTracking()

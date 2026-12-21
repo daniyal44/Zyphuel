@@ -21,7 +21,7 @@
  *   Rs. 300 delivery fee for 5–10 L; 11L=320, 12L=340, 13L=360, 14L=380, 15L=400.
  *   Fuel billed at OGRA ex-depot rate + Rs. 5.00/L.
  *   One delivery window only: within 45 minutes. No urgent/express tier.
- *   Online order intake 8:00 AM – 10:00 PM PKT daily; Desk support: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM; WhatsApp helpline 24/7.
+ *   Desk support: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM; WhatsApp helpline 24/7.
  *   Exactly four refueling targets; no jerrycans or loose containers.
  */
 
@@ -73,7 +73,7 @@ const COVERAGE_AREAS = [
 
 const SHARED_FAQ = {
      q: 'What are Zyphuel desk support hours?',
-     a: 'Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Online order intake closes at 10:00 PM PKT and reopens at 8:00 AM. Between 10:00 PM and 8:00 AM the order button is disabled and the server rejects new orders. The WhatsApp helpline on +92 3230-112464 stays available around the clock for emergencies.',
+     a: 'Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. The WhatsApp helpline on +92 3230-112464 stays available around the clock for emergencies.',
 }
 
 const SHARED_FAQ_2 = {
@@ -381,7 +381,7 @@ export const FUEL_SERVICE_PAGES = [
         heading: 'What emergency fuel delivery costs',
         paragraphs: [
           'Emergency dispatch carries the standard fee — nothing extra is added for urgency. Fuel is billed at the OGRA ex-depot rate plus Rs. 5.00 per litre, and the delivery fee is Rs. 300 for 5 to 10 litres, rising to Rs. 400 at the 15-litre maximum.',
-          'Payment is cash on delivery for 5–10 litre orders, or a QR scan on arrival for JazzCash, Easypaisa, NayaPay and Raast. Requests outside the 8:00 AM – 10:00 PM online window are handled through WhatsApp.',
+          'Payment is cash on delivery for 5–10 litre orders, or a QR scan on arrival for JazzCash, Easypaisa, NayaPay and Raast. For emergencies at any hour, contact the WhatsApp helpline on +92 3230-112464.',
         ],
       },
       {

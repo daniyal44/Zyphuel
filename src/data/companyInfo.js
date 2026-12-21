@@ -36,8 +36,7 @@ export const COMPANY_INFO = {
     latitude: 31.507534,
     longitude: 74.334949,
   },
-  hours: 'Support Desk: Mon–Thu 8 AM – 10 PM, Fri–Sun 10 AM – 6 PM | Doorstep Orders: 8 AM – 10 PM Daily | WhatsApp Helpline: 24/7',
-  orderHours: '8:00 AM – 10:00 PM Daily (PKT)',
+  hours: 'Support Desk: Mon–Thu 10 AM – 8 PM, Fri 10 AM – 1 PM & 2 PM – 4 PM, Sat–Sun 10 AM – 2 PM | WhatsApp Helpline: 24/7',
   nightCutoffWindow: '10:00 PM – 8:00 AM (PKT)',
   founder: {
     name: 'Muhammad Daniyal',

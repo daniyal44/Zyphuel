@@ -51,15 +51,15 @@ This document defines the immutable business rules, operational constants, and a
 ## 2. Operational Invariants & Operating Hours
 
 ### 2.1 Service Availability, Order Intake & Strict 10:00 PM Cutoff
-- **Online Doorstep Fuel Intake Window**: Active daily strictly from **8:00 AM to 10:00 PM (PKT)** across Lahore.
-- **Strict Night Cutoff (10:00 PM – 8:00 AM PKT)**:
+- **Retired (PERMANENT)**: The "Every day 8:00 AM – 10:00 PM" online doorstep order intake window statement and its meaning are permanently removed from every active website location. Do NOT reintroduce an online ordering schedule, daily intake window, or "8:00 AM – 10:00 PM" ordering hours. There is no advertised online order intake schedule.
+- **Strict Night Cutoff (10:00 PM – 8:00 AM PKT)** (functional control, not an advertised schedule):
   - The "Complete Order" button (`.truck-button`, `#truck-submit-btn`) is **strictly hidden and removed from the DOM** under all circumstances.
-  - A dedicated Night Cutoff alert card is rendered with an 8:00 AM reopening notification, live PKT clock, and direct 24/7 WhatsApp emergency helpline button.
+  - A dedicated Night Cutoff alert card is rendered with a live PKT clock and direct 24/7 WhatsApp emergency helpline button.
   - Order submissions are blocked client-side and server-side via `plugins/zyphuel-order-guard/zyphuel-order-guard.php` (returning HTTP 403 Forbidden).
-- **Corporate Desk Support & Office Verification Schedule**:
-  - Monday – Thursday: 8:00 AM – 8:00 PM
-  - Friday: 8:00 AM – 1:00 PM
-  - Saturday – Sunday: 10:00 AM – 6:00 PM
+- **Customer Support Desk & Office Verification Schedule** (the only advertised hours):
+  - Monday – Thursday: 10:00 AM – 8:00 PM
+  - Friday: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM)
+  - Saturday – Sunday: 10:00 AM – 2:00 PM
 - **Automated Dispatch & Support**: Dedicated WhatsApp customer helpline available 24/7 at `+92 3230-112464`.
 
 ### 2.2 Coverage Area (Lahore Metropolitan)
