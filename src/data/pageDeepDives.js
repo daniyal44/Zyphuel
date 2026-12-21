@@ -245,7 +245,7 @@ export const ORDER_DEEP_DIVE = {
     {
       h3: 'Ordering window and the 10:00 PM cut-off',
       body: [
-        'Online ordering runs every day from 8:00 AM to 10:00 PM PKT. Between 10:00 PM and 8:00 AM the complete-order button is hidden on purpose, so an order cannot be accepted that nobody is awake to dispatch. The page shows a notice with the reopening time and the WhatsApp helpline instead.',
+        'Between 10:00 PM and 8:00 AM the complete-order button is hidden on purpose, so an order cannot be accepted that nobody is awake to dispatch. The page shows a notice with the WhatsApp helpline instead.',
         'The helpline on +92 3230-112464 stays available 24/7 for emergencies. It is a human dispatcher, not an automated booking form, and it will tell you honestly whether a delivery can be arranged outside the window.'
       ]
     },

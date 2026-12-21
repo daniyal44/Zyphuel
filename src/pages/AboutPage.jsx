@@ -258,7 +258,7 @@ export default function AboutPage() {
               short: 'Place order',
               icon: 'fa-clipboard-check',
               title: 'You place the order',
-                             desc: 'Pick petrol, High-Octane or diesel, choose a target (car, motorbike, standby generator or commercial machinery) and a volume between 5 L and 15 L. Order intake runs daily from 8:00 AM to 10:00 PM PKT; outside those hours the site shows the night cutoff notice instead of a checkout button. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
+                             desc: 'Pick petrol, High-Octane or diesel, choose a target (car, motorbike, standby generator or commercial machinery) and a volume between 5 L and 15 L. Outside operating hours the site shows the night cutoff notice instead of a checkout button. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
               meta: '5 L – 15 L per order · COD up to 10 L'
             },
             {

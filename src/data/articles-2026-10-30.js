@@ -8,7 +8,7 @@
  *
  * Fact rules for this file: 5–15 L doorstep volume, Rs. 300 fee up to 10 L and
  * Rs. 320–400 for 11–15 L, OGRA rate + Rs. 5.00/L, one 45-minute window with no
- * express tier, order intake 8:00 AM – 10:00 PM PKT, 24/7 WhatsApp helpline.
+ * express tier, 24/7 WhatsApp helpline.
  */
 
 export const NEW_ARTICLES_2026_10_30 = [
@@ -139,7 +139,7 @@ export const NEW_ARTICLES_2026_10_30 = [
       'A diesel generator uses roughly 0.21 litres per kWh at full load, and proportionally less at part load.',
       'A commonly used planning figure at 75% load is about 0.126 litres per hour for every 1 kVA of rating.',
       'A 15 litre doorstep order covers roughly 2.4 hours on a 50 kVA set at 75% load, so longer outages need scheduled supply.',
-      'Doorstep orders are accepted daily from 8:00 AM to 10:00 PM PKT; the WhatsApp helpline stays available 24/7 for emergencies.',
+      'The WhatsApp helpline stays available 24/7 for emergencies.',
       'Every refill is metered on a calibrated 0.01 litre flow meter and itemised on an invoice you can keep with the site log.'
     ],
     sections: [
@@ -183,7 +183,7 @@ export const NEW_ARTICLES_2026_10_30 = [
         subheading: 'Use your own feeder history, not a generic schedule',
         paragraphs: [
           'Outage length varies by feeder, transformer and season, so a generic city-wide schedule is a poor planning input. Keep a simple log for two weeks: the start and end time of each outage, the load you were running, and the litres added at the next refill. That log converts the formula above into a number that is specific to your building.',
-          'A workable pattern for most standby sites is to refill before the tank drops below a quarter, keep a written record of every metered delivery, and place the order during the 8:00 AM to 10:00 PM intake window rather than waiting for the generator to fail at midnight. If it does fail outside the window, the WhatsApp helpline on +92 3230-112464 is answered around the clock and the duty dispatcher will say plainly whether a delivery can be arranged.'
+          'A workable pattern for most standby sites is to refill before the tank drops below a quarter, keep a written record of every metered delivery, and place the order in good time. The WhatsApp helpline on +92 3230-112464 is answered around the clock and the duty dispatcher will say plainly whether a delivery can be arranged.'
         ]
       },
       {
@@ -214,7 +214,7 @@ export const NEW_ARTICLES_2026_10_30 = [
       {
         question: 'Can I get generator diesel at night in Lahore?',
         answer:
-          'Online order intake runs daily from 8:00 AM to 10:00 PM PKT, and the checkout is disabled outside that window by design. For an emergency after 10:00 PM, message the 24/7 WhatsApp helpline on +92 3230-112464 and the dispatcher will confirm what is possible.'
+          'For an emergency, message the 24/7 WhatsApp helpline on +92 3230-112464 and the dispatcher will confirm what is possible.'
       }
     ],
     content: [

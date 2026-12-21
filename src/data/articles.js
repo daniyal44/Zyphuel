@@ -843,7 +843,7 @@ export const articles = [
           'To ensure safety in residential neighborhoods and maintain lightning-fast response times, Zyphuel enforces transparent, non-negotiable operational rules:',
           '1. Volume Limits: Doorstep consumer orders are strictly 5 Litres minimum up to 15 Litres maximum per delivery. This ensures optimal vehicle balance and fits standard car reserve tanks, motorbike tanks, and standby generators.',
           '2. Delivery Charges: Orders between 5 and 10 Litres have a fixed nominal delivery fee of Rs. 300.00. Orders from 11 to 15 Litres Max scale linearly between Rs. 300.00 and Rs. 400.00 (+Rs. 20/L step: 11L = Rs. 320, 12L = Rs. 340, 13L = Rs. 360, 14L = Rs. 380, 15L = Rs. 400). There are zero hidden fees and no express surcharge.',
-          '3. Operating Hours: Online order intake operates daily from 8:00 AM to 10:00 PM (PKT). A strict night cutoff is enforced between 10:00 PM and 8:00 AM, during which order intake closes and our 24/7 WhatsApp emergency helpline (+92 3230-112464) handles on-demand roadside assistance.'
+          '3. Operating Hours: Customer Support Desk & Office Verification hours are Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. The WhatsApp emergency helpline (+92 3230-112464) is available 24/7.'
         ]
       }
     ],
@@ -986,7 +986,7 @@ export const articles = [
       },
       {
         question: 'Can you buy emergency petrol online at night in Lahore?',
-        answer: 'Standard online order intake operates daily from 8:00 AM to 10:00 PM PKT. During night hours (10:00 PM to 8:00 AM), our dedicated 24/7 WhatsApp emergency helpline (+92 3230-112464) coordinates on-demand roadside assistance for stranded motorists.'
+        answer: 'The WhatsApp emergency helpline (+92 3230-112464) is available 24/7 and coordinates on-demand roadside assistance for stranded motorists.'
       },
       {
         question: 'How much fuel can be delivered during a roadside emergency?',
@@ -1099,7 +1099,7 @@ export const articles = [
         paragraphs: [
           'Because Pakistan’s fuel rates update on daily Platts calculations, proactive consumers can save substantial money across monthly refueling budgets. The official Zyphuel Android APK cross-checks petrol, diesel and high-octane rates from five independent publishers and pushes a lock-screen alert the moment a rate actually changes.',
           'When a revision lands — an upward or downward move agreed by at least two publishers — Zyphuel users see it on their lock screen as a concrete before-and-after figure, for example “Petrol ↑ Rs. 315 → Rs. 320”. That lets motorists, transport managers and standby generator operators decide on the new number rather than guessing at a rumour.',
-          'Online order intake operates daily from 8:00 AM to 10:00 PM PKT. Placing your order before the 10:00 PM evening cutoff ensures your delivery is locked at today’s verified price with guaranteed 45-minute dispatch.'
+          'Place your order through the order page and your delivery is locked at the verified price with guaranteed 45-minute dispatch.'
         ]
       }
     ],
@@ -1142,7 +1142,7 @@ export const articles = [
       },
       {
         question: 'What are the operating hours for ordering fuel at today’s rate?',
-        answer: 'Online order intake operates daily from 8:00 AM to 10:00 PM PKT. Between 10:00 PM and 8:00 AM, online orders close and our 24/7 WhatsApp helpline (+92 3230-112464) handles on-demand emergency assistance.'
+        answer: 'The 24/7 WhatsApp helpline (+92 3230-112464) handles on-demand emergency assistance around the clock.'
       }
     ],
     content: [
@@ -1200,13 +1200,13 @@ export const articles = [
         heading: 'Playing It Safe: Hours, Payments and Verification',
         subheading: 'What to expect from the first order',
         paragraphs: [
-          'Online doorstep ordering runs every day from 8:00 AM to 10:00 PM PKT. Between 10:00 PM and 8:00 AM the order button is disabled by design and the WhatsApp emergency helpline on +92 3230-112464 stays available around the clock for roadside emergencies.',
+          'The WhatsApp emergency helpline on +92 3230-112464 stays available around the clock for roadside emergencies.',
           'Payment is cash on delivery or instant mobile wallet (JazzCash, Easypaisa, NayaPay, Raast). After delivery you receive a metered invoice with a verifiable QR/barcode, so the litres and the rate can be checked later instead of being taken on trust.'
         ]
       }
     ],
     faqs: [
-      { question: 'Is there a petrol pump near me in Lahore that delivers to my car?', answer: 'A conventional petrol pump cannot deliver, because fuel must move in a sealed and metered bowser. Zyphuel is a mobile refueling service: you order 5 to 15 litres online and a calibrated unit reaches your car, generator or machinery within 45 minutes anywhere in Lahore, subject to the 8:00 AM to 10:00 PM order window.' },
+      { question: 'Is there a petrol pump near me in Lahore that delivers to my car?', answer: 'A conventional petrol pump cannot deliver, because fuel must move in a sealed and metered bowser. Zyphuel is a mobile refueling service: you order 5 to 15 litres online and a calibrated unit reaches your car, generator or machinery within 45 minutes anywhere in Lahore.' },
       { question: 'How much does doorstep petrol delivery cost in Lahore?', answer: 'The fuel is billed at the official OGRA ex-depot rate plus a controlled Rs. 5.00 per litre retail pump margin. Delivery adds a fixed Rs. 300.00 for 5 to 10 litre orders, and scales from Rs. 320.00 to Rs. 400.00 for 11 to 15 litres. The invoice shows every line separately.' },
       { question: 'Can I order less than 5 litres or more than 15 litres?', answer: 'No. The doorstep limit is strictly 5 litres minimum and 15 litres maximum per order. Requests below 5 litres are clamped to 5 and anything above 15 is capped. Larger scheduled volumes are handled as separate commercial supply arrangements rather than a single doorstep order.' },
       { question: 'Which fuel types are available for doorstep delivery?', answer: 'Euro-V petrol, High-Octane 97 and diesel, sourced from OGRA-notified supply and delivered in sealed, metered bowsers by trained dispatch staff.' }
@@ -1258,7 +1258,7 @@ export const articles = [
         subheading: 'A worked example for a 15 litre order',
         paragraphs: [
           'Take a 15 litre diesel order on a day when the ex-depot diesel rate is R. The fuel line is 15 multiplied by (R + 5.00). The delivery line is a single Rs. 400.00. The invoice total is those two lines added together, and the litrage is confirmed by a calibrated 0.01 litre flow meter rather than by a dipstick estimate.',
-          'For load-shedding planning, keep two things in mind: orders are accepted daily from 8:00 AM to 10:00 PM PKT, and the WhatsApp helpline on +92 3230-112464 remains available 24/7 when a generator dies outside those hours.'
+          'For load-shedding planning, keep in mind that the WhatsApp helpline on +92 3230-112464 remains available 24/7 when a generator dies.'
         ]
       },
       {

@@ -2046,7 +2046,7 @@ export default function OrderPage() {
               short: 'Order placed',
               icon: 'fa-cart-shopping',
               title: 'Order placed online',
-                             desc: 'Choose Petrol, Diesel or High-Octane, set the volume between 5 and 15 litres, and confirm your Lahore delivery address. Online intake runs daily from 8:00 AM to 10:00 PM PKT. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
+                             desc: 'Choose Petrol, Diesel or High-Octane, set the volume between 5 and 15 litres, and confirm your Lahore delivery address. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
               meta: '5 L minimum · 15 L maximum per doorstep order'
             },
             {

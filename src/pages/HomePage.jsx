@@ -859,7 +859,7 @@ export default function HomePage() {
                 Zyphuel Operating &amp; Working Hours
               </h3>
               <p style={{ color: '#94a3b8', fontSize: '0.92rem', lineHeight: '1.6', marginBottom: '20px' }}>
-                                 Doorstep order intake and customer-support desk hours are separate schedules. Online orders are accepted daily from <strong>8:00 AM to 10:00 PM (PKT)</strong>. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. WhatsApp emergency assistance is available 24/7.
+                                 Customer-support desk hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. WhatsApp emergency assistance is available 24/7.
               </p>
               <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
                 <Link to="/order/" className="btn btn-primary" style={{ padding: '10px 20px', fontSize: '0.9rem' }}>

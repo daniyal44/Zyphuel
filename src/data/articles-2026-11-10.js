@@ -8,7 +8,7 @@
  *
  * Fact rules for this file: 5–15 L doorstep volume, Rs. 300 fee up to 10 L and
  * Rs. 320–400 for 11–15 L, OGRA rate + Rs. 5.00/L, one 45-minute window with no
- * express tier, order intake 8:00 AM – 10:00 PM PKT, 24/7 WhatsApp helpline.
+ * express tier, 24/7 WhatsApp helpline.
  */
 
 import { RELEASE_DATE, IOS_VERSION, IOS_SIZE } from './appVersion.js';

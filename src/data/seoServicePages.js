@@ -283,7 +283,7 @@ export const FUEL_SERVICE_PAGES = [
       },
       {
         q: 'Do you deliver diesel for generators during load-shedding?',
-                 a: 'Yes. Generator refueling is a core service and runs throughout the daily order window of 8:00 AM to 10:00 PM PKT. Scheduled refills are recommended so a tank never runs dry during an outage; the 24/7 WhatsApp helpline handles out-of-hours emergencies. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
+                 a: 'Yes. Generator refueling is a core service. Scheduled refills are recommended so a tank never runs dry during an outage; the 24/7 WhatsApp helpline handles emergencies. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM.',
       },
       {
         q: 'How much does diesel delivery cost?',
@@ -365,7 +365,7 @@ export const FUEL_SERVICE_PAGES = [
       {
         heading: 'How to request emergency fuel in Lahore',
         paragraphs: [
-                                           'Two channels are always open. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM and 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. The WhatsApp helpline is staffed 24/7 and accepts a live location pin plus a photo of the fuel gauge. The website order page takes a full metered order and is available daily from 8:00 AM to 10:00 PM PKT.',
+                                           'Two channels are always open. Desk support hours: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM and 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. The WhatsApp helpline is staffed 24/7 and accepts a live location pin plus a photo of the fuel gauge. The website order page takes a full metered order.',
           'Whichever channel you use, have four things ready: the live pin, the fuel grade, the litres needed (5 to 15), and the vehicle make or plate so the pilot finds you.',
         ],
         steps: ORDER_STEPS,
@@ -560,7 +560,7 @@ export const FUEL_SERVICE_PAGES = [
       {
         heading: 'Delivery hours and what happens out of hours',
         paragraphs: [
-          'Scheduled visits run inside the daily order window, 8:00 AM to 10:00 PM PKT, and each one targets dispatch within 45 minutes of confirmation. Online ordering closes at 10:00 PM and reopens at 8:00 AM; between those hours the order form is disabled and the server rejects new submissions.',
+                     'Scheduled visits target dispatch within 45 minutes of confirmation. The order form is disabled outside operating hours and the server rejects new submissions during that time.',
           'A genset failure at 2:00 AM is not a scheduled-visit problem, so the WhatsApp helpline on +92 3230-112464 stays open around the clock for emergencies. Tell dispatch the site, the tank position and the litres needed, and the request is handled as an emergency dispatch rather than a contract visit.',
         ],
       },
