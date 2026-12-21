@@ -15,6 +15,10 @@ import {
   captureOrderSuccess,
   captureRefuelTargetSelected,
   captureSelectFuelType,
+  captureAddressSubmit,
+  captureContactSubmit,
+  captureOrderReview,
+  captureOrderSubmitError,
 } from '../analytics/posthog'
 import { GOOGLE_REVIEW_ENABLED, GOOGLE_REVIEW_URL, REVIEW_PROMPT } from '../data/reviewConfig'
 import PageDeepDive from '../components/PageDeepDive'
@@ -547,6 +551,26 @@ export default function OrderPage() {
     return Object.keys(newErrors).length === 0
   }
 
+  // Address submitted: fires when delivery address is provided (step 04)
+  const onAddressSubmit = () => {
+    try { captureAddressSubmit({ fuel_grade: selectedFuelType, refuel_target: deliveryApplication, volume_litres: fuelQty }) } catch {}
+  }
+
+  // Contact submitted: fires when contact info is provided (step 05)
+  const onContactSubmit = () => {
+    try { captureContactSubmit({ fuel_grade: selectedFuelType, refuel_target: deliveryApplication, volume_litres: fuelQty }) } catch {}
+  }
+
+  // Order review: fires before submission when all steps are complete
+  const onOrderReview = () => {
+    try { captureOrderReview({ fuel_grade: selectedFuelType, refuel_target: deliveryApplication, volume_litres: fuelQty, delivery_fee_pkr: deliveryFee, total_pkr: total, payment_option: isCodEligible ? 'cod' : 'online' }) } catch {}
+  }
+
+  // Order submit error: fires when validation fails
+  const onOrderSubmitError = (errors) => {
+    try { captureOrderSubmitError({ fuel_grade: selectedFuelType, refuel_target: deliveryApplication, volume_litres: fuelQty, error_code: errors ? 'validation' : 'unknown' }) } catch {}
+  }
+
   // Tracker modal & WhatsApp Redirect
   const startTracking = (orderName, isAdditional = false) => {
     const id = 'ZYP-' + Math.floor(100000 + Math.random() * 900000)
@@ -722,15 +746,18 @@ export default function OrderPage() {
   // Truck button submit
   const handleTruckClick = (isSandbox = false) => {
     if (officeStatus.isNightCutoffActive) {
+      onOrderSubmitError(false)
       showToast('Online doorstep orders are closed between 10:00 PM and 8:00 AM PKT. Please contact our 24/7 WhatsApp emergency helpline.', 'error')
       return
     }
     if (isSubmittingRef.current) return
     if (!validateForm()) {
+      onOrderSubmitError(true)
       showToast('Please check form inputs for errors.', 'error')
       return
     }
 
+    onOrderReview()
     proceedOrderSubmission(false, isSandbox)
   }
 
@@ -1358,7 +1385,7 @@ export default function OrderPage() {
                     <label className="form-label" htmlFor="address-input">Delivery Address in Lahore</label>
                     <input type="text" className="form-control" id="address-input"
                       placeholder="e.g. House 45, Block Y, Phase 3, DHA, Lahore"
-                      value={address} onChange={e => setAddress(e.target.value)} required />
+                      value={address} onChange={e => setAddress(e.target.value)} onBlur={() => { if (address.trim().length >= 15) onAddressSubmit() }} required />
                     {errors.address && <div className="validation-error-label" style={{ display: 'block' }}>{errors.address}</div>}
                   </div>
 
@@ -1417,7 +1444,7 @@ export default function OrderPage() {
                       <label className="form-label" htmlFor="name-input">Full Name</label>
                       <input type="text" className="form-control" id="name-input"
                         placeholder="Enter your full name"
-                        value={name} onChange={e => setName(e.target.value)} required />
+                        value={name} onChange={e => setName(e.target.value)} onBlur={() => { if (name.trim().length >= 3 && phone && phone.trim().length >= 10) onContactSubmit() }} required />
                       {errors.name && <div className="validation-error-label" style={{ display: 'block' }}>{errors.name}</div>}
                     </div>
                     <div className="form-group">

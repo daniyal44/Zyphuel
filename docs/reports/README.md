@@ -73,7 +73,7 @@ Every chart in `charts/` now ships as both SVG and PNG (`node scripts/charts-to-
 
 ## Latest: 2026-10-30 fixes (report + 2D graphs)
 
-**Working hours corrected** — order intake is daily 8:00 AM – 10:00 PM; the support desk runs Mon–Thu 8:00 AM – 10:00 PM and Fri–Sun 10:00 AM – 6:00 PM. The contradictory "Every day 8:00 AM – 10:00 PM" block mixed two different schedules under one unlabelled heading, and Friday's half-day row is now gone.
+**Retired window** — the "Every day 8:00 AM – 10:00 PM" online order intake window is permanently removed. Customer support desk hours: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM, Sat–Sun 10:00 AM – 2:00 PM. WhatsApp helpline 24/7. The night cutoff (10 PM – 8 AM) remains a functional control.
 
 **Scroll animations fixed** — the canvas scrub requested `file(i × 3 + 4)` instead of `file(i × 3 + 1)`, so the last step asked for a frame that does not exist and the loop kept falling back to an empty image.
 

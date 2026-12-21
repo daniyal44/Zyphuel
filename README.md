@@ -40,7 +40,7 @@ The three URLs that Google kept out of the index — `/services/`, `/download/` 
 
 ## Latest Fix Verification — 2026-12-17
 
-**Working hours (updated):** customer support desk & office verification: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM. WhatsApp emergency helpline `+92 3230-112464` operates 24/7.
+**Working hours (updated):** customer support desk & office verification: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM. WhatsApp emergency helpline `+92 3230-112464` operates 24/7. The retired "Every day 8:00 AM – 10:00 PM" online order intake window is permanently removed. Analytics: 12 events tracked (order_page_viewed, order_cta_click, select_fuel_type, fuel_volume_selected, address_submit, contact_submit, order_review, order_submit_error, order_success, whatsapp_click, phone_click, refuel_target_selected).
 
 **Canvas scroll animations:** the frame index bug that froze the scrub is fixed; all five canvas stages now request only files that exist.
 
