@@ -21,9 +21,12 @@ export const ANALYTICS_CONSENT_KEY = 'zyphuel_analytics_consent'
 
 export const ANALYTICS_EVENTS = Object.freeze({
   ORDER_PAGE_VIEWED: 'order_page_viewed',
+  ORDER_CTA_CLICK: 'order_cta_click',
+  SELECT_FUEL_TYPE: 'select_fuel_type',
   REFUEL_TARGET_SELECTED: 'refuel_target_selected',
   FUEL_VOLUME_SELECTED: 'fuel_volume_selected',
   ORDER_REQUEST_SUBMITTED: 'order_request_submitted',
+  ORDER_SUCCESS: 'order_success',
 })
 
 /** Ingestion hosts we accept from configuration. A self-hosted domain must be added here. */
@@ -37,6 +40,8 @@ const REFUEL_TARGETS = ['car', 'bike', 'generator', 'machinery']
 const SELECTION_SOURCES = ['preset', 'stepper', 'input', 'slider']
 const ENTRY_SOURCES = ['direct', 'fuel_deeplink']
 const PAYMENT_OPTIONS = ['cash_on_delivery', 'advance_digital']
+const CTA_LOCATIONS = ['header', 'hero', 'services', 'footer', 'blog', 'about', 'contact', 'download', 'not_found', 'landing', 'deep_dive', 'other']
+const SELECT_FUEL_SOURCES = ['card', 'deeplink', 'state']
 
 /** Automatic PostHog properties that must never be sent. */
 const SCRUBBED_AUTOMATIC_KEYS = Object.freeze([
@@ -88,6 +93,22 @@ function moneyBetween(min, max) {
   }
 }
 
+function stringBetween(min, max) {
+  return (value) => {
+    if (typeof value !== 'string') return undefined
+    const trimmed = value.trim()
+    if (trimmed.length < min || trimmed.length > max) return undefined
+    return trimmed
+  }
+}
+
+function pathString(value) {
+  if (typeof value !== 'string') return undefined
+  const trimmed = value.trim()
+  if (trimmed.length === 0 || trimmed.length > 200) return undefined
+  return trimmed.startsWith('/') ? trimmed.split('?')[0].split('#')[0] : undefined
+}
+
 /**
  * The complete property contract. A key that is not listed for an event can never be
  * captured, which is what keeps personal data out of PostHog.
@@ -95,6 +116,17 @@ function moneyBetween(min, max) {
 const ALLOWED_PROPERTIES = Object.freeze({
   [ANALYTICS_EVENTS.ORDER_PAGE_VIEWED]: {
     entry_source: oneOf(ENTRY_SOURCES),
+  },
+  [ANALYTICS_EVENTS.ORDER_CTA_CLICK]: {
+    source_page: pathString,
+    cta_location: oneOf(CTA_LOCATIONS),
+    cta_text: stringBetween(1, 80),
+    destination_url: pathString,
+    town_prefill: stringBetween(0, 50),
+  },
+  [ANALYTICS_EVENTS.SELECT_FUEL_TYPE]: {
+    fuel_grade: oneOf(FUEL_GRADES),
+    selection_source: oneOf(SELECT_FUEL_SOURCES),
   },
   [ANALYTICS_EVENTS.REFUEL_TARGET_SELECTED]: {
     refuel_target: oneOf(REFUEL_TARGETS),
@@ -106,6 +138,14 @@ const ALLOWED_PROPERTIES = Object.freeze({
     selection_source: oneOf(SELECTION_SOURCES),
   },
   [ANALYTICS_EVENTS.ORDER_REQUEST_SUBMITTED]: {
+    fuel_grade: oneOf(FUEL_GRADES),
+    refuel_target: oneOf(REFUEL_TARGETS),
+    volume_litres: integerBetween(5, 15),
+    delivery_fee_pkr: moneyBetween(0, 10000),
+    total_pkr: moneyBetween(0, 1000000),
+    payment_option: oneOf(PAYMENT_OPTIONS),
+  },
+  [ANALYTICS_EVENTS.ORDER_SUCCESS]: {
     fuel_grade: oneOf(FUEL_GRADES),
     refuel_target: oneOf(REFUEL_TARGETS),
     volume_litres: integerBetween(5, 15),
@@ -388,6 +428,18 @@ export function captureFuelVolumeSelected(properties) {
 
 export function captureOrderRequestSubmitted(properties) {
   return emit(ANALYTICS_EVENTS.ORDER_REQUEST_SUBMITTED, properties)
+}
+
+export function captureOrderCtaClick(properties) {
+  return emit(ANALYTICS_EVENTS.ORDER_CTA_CLICK, properties)
+}
+
+export function captureSelectFuelType(properties) {
+  return emit(ANALYTICS_EVENTS.SELECT_FUEL_TYPE, properties)
+}
+
+export function captureOrderSuccess(properties) {
+  return emit(ANALYTICS_EVENTS.ORDER_SUCCESS, properties)
 }
 
 export function analyticsConsentDecision() {

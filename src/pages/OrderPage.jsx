@@ -9,9 +9,12 @@ import { FUEL_PRICES } from '../data/fuelPrices'
 import { checkOfficeHours, isOrderGateBypassed, setTestBypass } from '../utils/officeHours'
 import {
   captureFuelVolumeSelected,
+  captureOrderCtaClick,
   captureOrderPageViewed,
   captureOrderRequestSubmitted,
+  captureOrderSuccess,
   captureRefuelTargetSelected,
+  captureSelectFuelType,
 } from '../analytics/posthog'
 import { GOOGLE_REVIEW_ENABLED, GOOGLE_REVIEW_URL, REVIEW_PROMPT } from '../data/reviewConfig'
 import PageDeepDive from '../components/PageDeepDive'
@@ -687,6 +690,17 @@ export default function OrderPage() {
       payment_option: isCodEligible ? 'cash_on_delivery' : 'advance_digital'
     })
 
+    // Confirmed order (dispatch hand-off reached) — only fired when the order
+    // actually completes, never on a failed/aborted submission.
+    captureOrderSuccess({
+      fuel_grade: selectedFuelType,
+      refuel_target: deliveryApplication,
+      volume_litres: fuelQty,
+      delivery_fee_pkr: deliveryFee,
+      total_pkr: total,
+      payment_option: isCodEligible ? 'cash_on_delivery' : 'advance_digital'
+    })
+
     setTrackerOpen(true)
   }
 
@@ -1006,7 +1020,10 @@ export default function OrderPage() {
                         <div
                           key={type}
                           className={`category-card${isSelected ? ' active' : ''}`}
-                          onClick={() => setSelectedFuelType(type)}
+                          onClick={() => {
+                            setSelectedFuelType(type)
+                            captureSelectFuelType({ fuel_grade: type, selection_source: 'card' })
+                          }}
                           style={{
                             cursor: 'pointer',
                             userSelect: 'none',
