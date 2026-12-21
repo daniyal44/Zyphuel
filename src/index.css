@@ -94,10 +94,9 @@ img, svg, video, iframe {
     display: block;
 }
 
-/* 3D carousel cards rotate outside their box; clip horizontally so they can
-   never create a page-level horizontal scrollbar on narrow screens. */
+/* 3D carousel cards rotate outside their box; allow them to remain visible. */
 .slideshow-section {
-    overflow-x: clip;
+    overflow: visible;
 }
 
 button, input, select, textarea {
