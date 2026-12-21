@@ -108,7 +108,7 @@ export default function Carousel3D() {
       id="slideshow"
       ref={sectionRef}
       className="slideshow-section section-padding"
-      style={{ borderTop: '1px solid var(--border-color)', backgroundColor: '#090d16', padding: '80px 0', overflow: 'hidden' }}
+      style={{ borderTop: '1px solid var(--border-color)', backgroundColor: '#090d16', padding: '80px 0', overflow: 'visible' }}
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
