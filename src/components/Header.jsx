@@ -68,7 +68,7 @@ export default function Header({ onOpenInterestModal }) {
           <Link to="/" className="logo" title="Zyphuel – Doorstep Fuel Delivery in Lahore" aria-label="Zyphuel Home">
             {!logoError ? (
               <img
-                src="/images/Zyphuel-logo.png"
+                src="/images/Zyphuel-logo.webp"
                 alt="Zyphuel - On-Demand Mobile Fuel & Petrol Delivery Lahore"
                 title="Zyphuel - Mobile Fuel Delivery in Lahore"
                 className="logo-icon"

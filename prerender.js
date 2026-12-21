@@ -392,7 +392,7 @@ const ROUTES = [
     description: 'Order Euro-V petrol or diesel to your doorstep in Lahore in 45 mins — a metered petrol refill at home from 5 L, Rs. 300 fee, COD, OGRA rates.',
     keywords: "can i buy petrol online, can you buy petrol online, how to buy petrol online, can i order petrol online, how to book petrol online, how to order fuel online, how to order petrol, how to order petrol online near me, how can i get petrol online, online petrol delivery in lahore, petrol home delivery lahore, petrol delivery lahore price, petrol delivery lahore contact number, petrol delivery near me lahore, online petrol delivery near me, diesel home delivery near me, petrol delivery app pakistan, emergency petrol delivery lahore, buy petrol online pakistan, fuel delivery Lahore, diesel delivery Lahore, petrol delivery Lahore, petrol pump near me Lahore, fuel station near me, petrol price today Lahore, diesel price today Lahore, diesel supplier Lahore, fuel agency Lahore, mobile refueling Pakistan, doorstep fuel delivery, generator diesel delivery, generator refueling service, fleet refueling service, on-demand fuel delivery app, fuel delivery DHA Lahore, petrol delivery Gulberg, diesel delivery Johar Town, OGRA compliant fuel rates, what is Zyphuel, is Zyphuel safe, Zyphuel mobile app, Zyphuel APK download, emergency fuel delivery Lahore, petrol delivery near me, petrol price in Pakistan today, diesel price in Pakistan today, today petrol rate in Pakistan, which app delivers petrol, can petrol be delivered at home, doorstep diesel delivery, best delivery app in Pakistan, diesel delivery companies, petrol refill, petrol refill at home, fuel near me, diesel refueling services",
     canonical: `${DOMAIN}/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -590,7 +590,7 @@ const ROUTES = [
     description: 'How Zyphuel delivers on-demand petrol and diesel across Lahore, founded by Muhammad Daniyal with calibrated digital flow meters.',
     keywords: "about Zyphuel, fuel delivery company Lahore, mobile refueling Pakistan, diesel delivery Lahore, generator fuel Pakistan, calibrated fuel metering, Zyphuel team, Muhammad Daniyal Zyphuel, on-demand fuel delivery Pakistan, fuel delivery app Pakistan, what is Zyphuel, fuel delivery startup Pakistan, doorstep fuel delivery company, Zyphuel fuel company Lahore",
     canonical: `${DOMAIN}/about/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -673,7 +673,7 @@ const ROUTES = [
     description: 'Every Zyphuel fuel service in Lahore with its fee: petrol, High-Octane 97 and diesel to your car, bike or generator. 5–15 L, Rs. 300–400, metered.',
     keywords: "fuel delivery services Lahore, diesel delivery Lahore, petrol delivery Lahore, generator diesel refueling Lahore, commercial diesel supply Lahore, fleet refueling Pakistan, doorstep petrol delivery, high octane 97 delivery Lahore, Zyphuel services, fuel delivery DHA Lahore, petrol delivery Gulberg, diesel delivery Johar Town, generator diesel Model Town, emergency fuel Bahria Town Lahore, bulk diesel Sundar Industrial Estate, petrol pump near me Lahore, online fuel order Lahore, diesel delivery companies, load shedding generator fuel Lahore, standby generator diesel delivery, fuel supplier Lahore",
     canonical: `${DOMAIN}/services/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -745,7 +745,7 @@ const ROUTES = [
     description: `Official Zyphuel Android APK v${APP_VERSION} (${APP_SIZE}, Android ${MIN_ANDROID}): live tracking, 45-minute dispatch and fuel price alerts.`,
     keywords: `Download Zyphuel APK, Zyphuel App v${APP_VERSION}, petrol delivery app pakistan, fuel delivery app Lahore, online petrol delivery in lahore, doorstep diesel delivery lahore, generator fuel delivery lahore, emergency fuel app pakistan, buy fuel online pakistan, mobile fuel delivery app Pakistan, fuel rate alerts app Lahore, which app delivers petrol, best fuel delivery app Pakistan, petrol delivery app download, fuel delivery app with GPS tracking`,
     canonical: `${DOMAIN}/download/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -781,7 +781,7 @@ const ROUTES = [
           "@id": `${DOMAIN}/download/#app-article-1`,
           "headline": `Zyphuel Mobile App v${APP_VERSION}: Next-Gen Doorstep Fuel Logistics & Cloud Telemetry in Pakistan`,
           "description": `Explore how the official Zyphuel Android APK (v${APP_VERSION}, ${APP_SIZE}) transforms urban energy delivery in Lahore with instant GPS auto-detection and zero-latency cloud telemetry.`,
-          "image": `${DOMAIN}/images/1.jpeg`,
+          "image": `${DOMAIN}/images/1.webp`,
           "datePublished": "2026-09-02T00:00:00+05:00",
           "dateModified": "2026-11-10T00:00:00+05:00",
           "author": {
@@ -795,7 +795,7 @@ const ROUTES = [
           "@id": `${DOMAIN}/download/#app-article-2`,
           "headline": "Price-Change Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel",
           "description": "How Zyphuel's cross-checked notification engine alerts Android lock screens only when a fuel rate genuinely moves.",
-          "image": `${DOMAIN}/images/3.jpeg`,
+          "image": `${DOMAIN}/images/3.webp`,
           "datePublished": "2026-09-02T00:00:00+05:00",
           "dateModified": "2026-11-10T00:00:00+05:00",
           "author": {
@@ -809,7 +809,7 @@ const ROUTES = [
           "@id": `${DOMAIN}/download/#app-article-3`,
           "headline": "Commercial Generator Refueling & Sealed LPG Gas Cylinder Refills in Lahore",
           "description": "Eliminate power outage downtime in factories, hospitals, and corporate plazas with scheduled generator diesel refills and safety-tested LPG cylinder deliveries.",
-          "image": `${DOMAIN}/images/2.jpeg`,
+          "image": `${DOMAIN}/images/2.webp`,
           "datePublished": "2026-09-02T00:00:00+05:00",
           "dateModified": "2026-11-10T00:00:00+05:00",
           "author": {
@@ -895,7 +895,7 @@ const ROUTES = [
     description: 'Order 5–15 L of Euro-V petrol, High-Octane 97 or diesel to your door in Lahore. Rs. 300–400 fee, 45-minute dispatch, COD or online, metered invoice.',
     keywords: "order fuel online Lahore, book petrol delivery Lahore, order diesel Lahore, petrol delivery lahore price, diesel delivery lahore price, online fuel ordering Lahore, doorstep petrol delivery booking, generator diesel order, petrol cash on delivery Lahore, Zyphuel fuel booking, order petrol online near me, buy petrol online Lahore, fuel home delivery near me, doorstep fuel delivery cost, can I buy petrol online in Pakistan, 24/7 fuel delivery Lahore",
     canonical: `${DOMAIN}/order/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -925,7 +925,7 @@ const ROUTES = [
             "name": "Zyphuel Mobile Refueling - Diesel & Petrol Delivery",
             "serviceType": "On-Demand Doorstep Fuel Delivery",
             "description": "On-demand doorstep fuel delivery in Lahore with certified digital flow-meter calibration. Super petrol, diesel, and high-octane 97.",
-            "image": `${DOMAIN}/images/tank.png`,
+            "image": `${DOMAIN}/images/tank.webp`,
             "provider": { "@id": `${DOMAIN}/#organization` },
             "areaServed": {
               "@type": "City",
@@ -1046,7 +1046,7 @@ const ROUTES = [
     description: 'Reach Zyphuel for fuel orders, generator diesel and fleet accounts in Lahore. Call or WhatsApp +92 3230-112464, support in English and Urdu.',
     keywords: "Contact Zyphuel, fuel delivery helpline Lahore, diesel supplier contact Lahore, fleet fuel account Pakistan, generator diesel enquiry, Zyphuel support, emergency fuel delivery Lahore, 24/7 fuel delivery Pakistan, fuel delivery WhatsApp number, Zyphuel WhatsApp number, petrol delivery contact number Lahore, fuel delivery customer care",
     canonical: `${DOMAIN}/contact/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -1122,7 +1122,7 @@ const ROUTES = [
     description: "How Zyphuel collects, uses, and protects your personal data when you order fuel delivery in Lahore through our website and Android app.",
     keywords: "Zyphuel privacy policy, data protection, user security, Android app permissions, Lahore privacy standards",
     canonical: `${DOMAIN}/privacy/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -1152,7 +1152,7 @@ const ROUTES = [
     description: "The terms that govern your use of the Zyphuel website and Android app for fuel delivery in Lahore, including orders, payment, delivery, and dispute resolution.",
     keywords: "Terms of use, service contract, fuel order terms, cancellation rules, Zyphuel legal terms",
     canonical: `${DOMAIN}/terms/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -1182,7 +1182,7 @@ const ROUTES = [
     description: "Read the latest articles about fuel delivery, generator refueling, LPG gas delivery, and mobile energy logistics in Lahore, Pakistan.",
     keywords: "fuel delivery blog, diesel delivery articles, generator refueling guide, Lahore fuel news, Zyphuel blog, petrol price in Pakistan today, diesel price today Pakistan, OGRA fuel price update, fuel price news Pakistan, load shedding generator fuel, high octane petrol price Pakistan",
     canonical: `${DOMAIN}/blog/`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     schema: {
       "@graph": [
@@ -1207,7 +1207,7 @@ const ROUTES = [
     description: "The page you are looking for could not be found. Return to Zyphuel homepage or browse fuel delivery services in Lahore.",
     keywords: "404 not found, Zyphuel",
     canonical: `${DOMAIN}/404.html`,
-    ogImage: `${DOMAIN}/images/og-social-card.jpg`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
     ogType: 'website',
     noIndex: true,
     schema: {
@@ -1279,9 +1279,9 @@ const ROUTES = [
       canonical: `${DOMAIN}/blog/${article.slug}/`,
       // Each article ships its own branded card (scripts/make-social-cards.mjs).
       // Falls back to the site card / cropped article art if a card is missing.
-      ogImage: fs.existsSync(toAbsolute(path.join('public', 'images', 'social', `${article.slug}.jpg`)))
-        ? `${DOMAIN}/images/social/${article.slug}.jpg`
-        : socialImage(article.image, `${DOMAIN}/images/og-social-card.jpg`),
+      ogImage: fs.existsSync(toAbsolute(path.join('public', 'images', 'social', `${article.slug}.webp`)))
+        ? `${DOMAIN}/images/social/${article.slug}.webp`
+        : socialImage(article.image, `${DOMAIN}/images/og-social-card.webp`),
       ogType: 'article',
       articleMeta: {
         published: `${toISO(article.date)}T08:00:00+05:00`,
@@ -1537,43 +1537,43 @@ async function prerender() {
       if (r.path === '/') {
         priority = '1.0'
         changefreq = 'daily'
-        imageLoc = `${DOMAIN}/images/logo.png`
+        imageLoc = `${DOMAIN}/images/logo.webp`
         imageTitle = 'Zyphuel - Doorstep Fuel Delivery in Lahore'
         imageCaption = 'Doorstep petrol and diesel delivery in Lahore with 0.01L calibrated electronic positive-displacement flow meters.'
       } else if (r.path === '/order/') {
         priority = '0.9'
         changefreq = 'daily'
-        imageLoc = `${DOMAIN}/images/tank.png`
+        imageLoc = `${DOMAIN}/images/tank.webp`
         imageTitle = 'Order Fuel Online in Lahore - Zyphuel'
         imageCaption = 'Online doorstep fuel ordering portal in Lahore with 45-minute dispatch SLA.'
       } else if (r.path === '/services/') {
         priority = '0.9'
         changefreq = 'daily'
-        imageLoc = `${DOMAIN}/images/fuel.png`
+        imageLoc = `${DOMAIN}/images/fuel.webp`
         imageTitle = 'Zyphuel Fuel Delivery Services in Lahore'
         imageCaption = 'Comprehensive fuel delivery services: Super Euro-V Petrol, High-Octane 97, and Generator Diesel.'
       } else if (r.path === '/contact/') {
         priority = '0.9'
         changefreq = 'daily'
-        imageLoc = `${DOMAIN}/images/logo.png`
+        imageLoc = `${DOMAIN}/images/logo.webp`
         imageTitle = 'Contact Zyphuel Customer Support'
         imageCaption = 'Contact Zyphuel 24/7 emergency fuel delivery dispatch and customer support in Lahore.'
       } else if (r.path === '/about/') {
         priority = '0.9'
         changefreq = 'daily'
-        imageLoc = `${DOMAIN}/images/daniyal.jpeg`
+        imageLoc = `${DOMAIN}/images/daniyal.webp`
         imageTitle = 'About Zyphuel - Founder & Leading Web Developer Muhammad Daniyal'
         imageCaption = 'About Zyphuel - Founder & Leading Web Developer Muhammad Daniyal and the calibrated mobile refueling fleet.'
       } else if (r.path === '/download/') {
         priority = '0.9'
         changefreq = 'daily'
-        imageLoc = `${DOMAIN}/images/1.jpeg`
+        imageLoc = `${DOMAIN}/images/1.webp`
         imageTitle = 'Download Zyphuel Android App'
         imageCaption = `Download Zyphuel Android APK v${APP_VERSION} with real-time GPS tracking and 60-second checkout.`
       } else if (r.path === '/blog/') {
         priority = '0.9'
         changefreq = 'daily'
-        imageLoc = `${DOMAIN}/images/logo.png`
+        imageLoc = `${DOMAIN}/images/logo.webp`
         imageTitle = 'Zyphuel Energy & Fuel Guides Blog'
         imageCaption = 'Guides on doorstep fuel delivery, standby generator refueling, LPG cylinder delivery and mobile energy logistics in Lahore.'
       } else if (r.path.startsWith('/blog/') && r.path !== '/blog/') {

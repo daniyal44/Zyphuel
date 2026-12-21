@@ -41,7 +41,7 @@ export default function BlogListPage() {
           about: { '@id': 'https://zyphuel.netlify.app/#localbusiness' },
           primaryImageOfPage: {
             '@type': 'ImageObject',
-            url: 'https://zyphuel.netlify.app/images/logo.png'
+            url: 'https://zyphuel.netlify.app/images/logo.webp'
           },
           breadcrumb: { '@id': 'https://zyphuel.netlify.app/blog/#breadcrumb' }
         },

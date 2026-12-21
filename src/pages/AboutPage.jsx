@@ -10,12 +10,12 @@ import "./styles.css";
 const TOTAL_CARDS = 6;
 
 const cardImages = [
-  "/images/daniyal.jpeg",
-  "/images/adil.png",
-  "/images/logo.png",
-  "/images/Qr-code.png",
-  "/images/fuel.png",
-  "/images/Shirt.png"
+  "/images/daniyal.webp",
+  "/images/adil.webp",
+  "/images/logo.webp",
+  "/images/Qr-code.webp",
+  "/images/fuel.webp",
+  "/images/Shirt.webp"
 ];
 
 const teamMembers = [
@@ -78,8 +78,8 @@ export default function AboutPage() {
             "@id": "https://zyphuel.netlify.app/#organization",
             "name": "Zyphuel",
             "url": "https://zyphuel.netlify.app",
-            "logo": "https://zyphuel.netlify.app/images/og-social-card.jpg",
-            "image": "https://zyphuel.netlify.app/images/og-social-card.jpg",
+            "logo": "https://zyphuel.netlify.app/images/og-social-card.webp",
+            "image": "https://zyphuel.netlify.app/images/og-social-card.webp",
             "sameAs": [
               "https://www.linkedin.com/company/zyphuel/",
               "https://share.google/Nb4XGKYq5aU0nzLr3",
@@ -187,7 +187,7 @@ export default function AboutPage() {
           <div className="container" style={{ maxWidth: '960px' }}>
             <div className="fade-in-up">
               <div className="about-header-logo-row">
-                <img src="/images/Zyphuel-logo.png" alt="Zyphuel Company Logo" className="about-company-logo" width="180" height="48" />
+                <img src="/images/Zyphuel-logo.webp" alt="Zyphuel Company Logo" className="about-company-logo" width="180" height="48" />
                 <h1 className="section-title">About Zyphuel</h1>
               </div>
 
@@ -292,7 +292,7 @@ export default function AboutPage() {
               <div className="founder-image-col">
                 <div className="founder-card-frame" itemScope itemType="https://schema.org/Person">
                   <img loading="lazy" decoding="async"
-                    src="/images/daniyal.jpeg"
+                    src="/images/daniyal.webp"
                     alt="Muhammad Daniyal, Founder & Leading Web Developer of Zyphuel"
                     title="Muhammad Daniyal – Founder & Leading Web Developer of Zyphuel"
                     className="founder-avatar-img"

@@ -1,7 +1,7 @@
 export const footerData = {
   brand: {
     name: 'Zyphuel',
-    logoPath: '/images/Zyphuel-logo.png',
+    logoPath: '/images/Zyphuel-logo.webp',
     logoAlt: 'Zyphuel - Mobile Fuel Delivery Service Lahore',
     fallbackLogo: true, // triggers SVG if image fails
     description:

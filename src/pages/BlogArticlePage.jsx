@@ -49,7 +49,7 @@ export default function BlogArticlePage() {
       "publisher": {
         "@type": "Organization",
         "name": "Zyphuel",
-        "logo": "https://zyphuel.netlify.app/images/logo.png"
+        "logo": "https://zyphuel.netlify.app/images/logo.webp"
       },
       "mainEntityOfPage": articleUrl,
       "speakable": {

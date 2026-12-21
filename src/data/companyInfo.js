@@ -12,8 +12,8 @@ export const COMPANY_INFO = {
   email: 'm.daniyalkhan490@gmail.com',
   complaintEmail: 'm.daniyalkhan490@gmail.com',
   domain: 'https://zyphuel.netlify.app',
-  logoUrl: 'https://zyphuel.netlify.app/images/logo.png',
-  logoWideUrl: 'https://zyphuel.netlify.app/images/Zyphuel-logo.png',
+  logoUrl: 'https://zyphuel.netlify.app/images/logo.webp',
+  logoWideUrl: 'https://zyphuel.netlify.app/images/Zyphuel-logo.webp',
   hasMap: 'https://share.google/Nb4XGKYq5aU0nzLr3',
   headquarters: 'Lahore, Pakistan.',
   address: {
@@ -107,8 +107,8 @@ export const ORGANIZATION_SCHEMA = {
   description:
     'Zyphuel delivers petrol and diesel to your door in Lahore, Pakistan — serving households, generator owners, and commercial fleets with calibrated 0.01L positive-displacement metering and live GPS tracking.',
   url: 'https://zyphuel.netlify.app',
-  logo: 'https://zyphuel.netlify.app/images/logo.png',
-  image: 'https://zyphuel.netlify.app/images/logo.png',
+  logo: 'https://zyphuel.netlify.app/images/logo.webp',
+  image: 'https://zyphuel.netlify.app/images/logo.webp',
   telephone: '+923230112464',
   email: 'm.daniyalkhan490@gmail.com',
   hasMap: 'https://share.google/Nb4XGKYq5aU0nzLr3',
@@ -181,8 +181,8 @@ export const LOCAL_BUSINESS_SCHEMA = {
     'Zyphuel Energy Delivery',
   ],
   url: 'https://zyphuel.netlify.app',
-  logo: 'https://zyphuel.netlify.app/images/logo.png',
-  image: 'https://zyphuel.netlify.app/images/logo.png',
+  logo: 'https://zyphuel.netlify.app/images/logo.webp',
+  image: 'https://zyphuel.netlify.app/images/logo.webp',
   telephone: '+923230112464',
   email: 'm.daniyalkhan490@gmail.com',
   priceRange: '$$',
@@ -295,7 +295,8 @@ export const LOCAL_BUSINESS_SCHEMA = {
 }
 
 // ── Website schema ─────────────────────────────────────────────────────────
-// Single source: every page imports WEBSITE_SCHEMA from `companyInfo` instead of// defining it inline. Keeps Organization/LocalBusiness/@graph nodes in sync.
+// Single source: every page imports WEBSITE_SCHEMA from `companyInfo` instead of
+// defining it inline. Keeps Organization/LocalBusiness/@graph nodes in sync.
 export const WEBSITE_SCHEMA = {
   '@type': 'WebSite',
   '@id': 'https://zyphuel.netlify.app/#website',
@@ -307,11 +308,15 @@ export const WEBSITE_SCHEMA = {
   }
 }
 
-// ── Postal address ──────────────────────────────────────────────────────────// Single source of truth for all emitted PostalAddress nodes. Every page spreads// this object so the address can only be edited in one place (companyInfo.js).
+// ── Postal address ──────────────────────────────────────────────────────────
+// Single source of truth for all emitted PostalAddress nodes. Every page spreads
+// this object so the address can only be edited in one place (companyInfo.js).
 
 // ── Derived ──────────────────────────────────────────────────────────────
 // These are re‑exported here so the import surface stays the same, but downstream
 // files (prerender.js, useSEO.js) import directly from the individual exports above.
 
-// ── Version / cache hint ────────────────────────────────────────────────// Bump this when any schema field changes so a rebuild re‑evaluates the graph;// the SSG pipeline will detect the diff and refresh all 32 routes.
-export const SCHEMA_VERSION = '2026-12-12-post-nap-guard'
+// ── Version / cache hint ────────────────────────────────────────────────
+// Bump this when any schema field changes so a rebuild re‑evaluates the graph;
+// the SSG pipeline will detect the diff and refresh all 32 routes.
+export const SCHEMA_VERSION = '2026-12-12-post-nap-guard'

@@ -92,7 +92,7 @@ export const FUEL_SERVICE_PAGES = [
     slug: 'petrol-delivery-lahore',
     shortName: 'Petrol Delivery in Lahore',
     serviceType: 'Petrol delivery',
-    image: '/images/fuel.png',
+    image: '/images/fuel.webp',
     title: 'Petrol Delivery in Lahore — Doorstep Refill | Zyphuel',
     metaDescription:
       'Order 5–15 litres of Euro-V petrol or High-Octane 97 to your car, bike or home in Lahore. Rs. 300 delivery fee for 5–10 L, calibrated meter, 45-minute dispatch.',
@@ -214,7 +214,7 @@ export const FUEL_SERVICE_PAGES = [
     slug: 'diesel-delivery-lahore',
     shortName: 'Diesel Delivery in Lahore',
     serviceType: 'Diesel delivery',
-    image: '/images/tank.png',
+    image: '/images/tank.webp',
     title: 'Diesel Delivery in Lahore — Generators & Fleets | Zyphuel',
     metaDescription:
       'Euro-V diesel delivered to generators, fleets and machinery in Lahore. 5–15 L doorstep orders, Rs. 300–400 fee, metered invoice, dispatch within 45 minutes.',
@@ -334,7 +334,7 @@ export const FUEL_SERVICE_PAGES = [
     slug: 'emergency-fuel-delivery-lahore',
     shortName: 'Emergency Fuel Delivery in Lahore',
     serviceType: 'Emergency fuel delivery',
-    image: '/images/1.jpeg',
+    image: '/images/1.webp',
     title: 'Emergency Fuel Delivery in Lahore — Out of Petrol? | Zyphuel',
     metaDescription:
       'Ran out of petrol or diesel in Lahore? Send your live location on WhatsApp and a metered fuel bowser reaches you within 45 minutes. 5–15 L, Rs. 300 fee.',
@@ -462,7 +462,7 @@ export const FUEL_SERVICE_PAGES = [
     shortName: 'Automated Fuel Delivery in Lahore',
     serviceType: 'Scheduled commercial fuel supply',
     audience: 'Business',
-    image: '/images/tank.png',
+    image: '/images/tank.webp',
     title: 'Automated Fuel Delivery in Lahore — B2B Contracts | Zyphuel',
     metaDescription:
       'Scheduled fuel contracts for generators, fleets and commercial sites in Lahore. Recurring metered dispatch, consolidated invoicing, OGRA + Rs. 5.00/L.',

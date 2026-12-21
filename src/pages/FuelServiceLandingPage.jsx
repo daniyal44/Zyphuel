@@ -57,7 +57,7 @@ export default function FuelServiceLandingPage({ pagePath }) {
           about: { '@id': `${DOMAIN}/#localbusiness` },
           primaryImageOfPage: {
             '@type': 'ImageObject',
-            url: `${DOMAIN}${page_.image || '/images/og-social-card.jpg'}`,
+            url: `${DOMAIN}${page_.image || '/images/og-social-card.webp'}`,
           },
         },
         {

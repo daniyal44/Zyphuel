@@ -70,22 +70,22 @@ export default function DownloadPage() {
   // Slides mapped directly from actual app screenshots: 1.jpeg, 2.jpeg, 3.jpeg, 4.jpeg
   const slides = [
     {
-      img: '/images/1.jpeg',
+      img: '/images/1.webp',
       title: "Lahore's Premium Delivery Network",
       subtitle: 'Official Zyphuel mobile app initialization with automated push notification channel binding.'
     },
     {
-      img: '/images/2.jpeg',
+      img: '/images/2.webp',
       title: 'User Live Location & Live Fuel Rates',
       subtitle: 'GPS auto-detection (Green Town, Lahore) with live rates for Petrol, Diesel, HOBC 97 Octane, & LPG.'
     },
     {
-      img: '/images/3.jpeg',
+      img: '/images/3.webp',
       title: 'Fuel Rate Change Push Notifications',
       subtitle: 'Automatic price-change alert notifications and real-time delivery milestone updates.'
     },
     {
-      img: '/images/4.jpeg',
+      img: '/images/4.webp',
       title: 'Calibrated Dispensing & Digital Proof',
       subtitle: 'Zero short-fueling digital invoice breakdown with live telemetry sensor confirmation.'
     }
@@ -170,17 +170,17 @@ export default function DownloadPage() {
           "screenshot": [
             {
               "@type": "ImageObject",
-              "url": "https://zyphuel.netlify.app/images/1.jpeg",
+              "url": "https://zyphuel.netlify.app/images/1.webp",
               "caption": "Lahore's Premium Delivery Network Splash Screen"
             },
             {
               "@type": "ImageObject",
-              "url": "https://zyphuel.netlify.app/images/2.jpeg",
+              "url": "https://zyphuel.netlify.app/images/2.webp",
               "caption": "Zyphuel User Live Location & Live Rates Dashboard"
             },
             {
               "@type": "ImageObject",
-              "url": "https://zyphuel.netlify.app/images/3.jpeg",
+              "url": "https://zyphuel.netlify.app/images/3.webp",
               "caption": "Zyphuel Fuel Rate Change Notification System"
             }
           ],
@@ -188,7 +188,7 @@ export default function DownloadPage() {
             "@type": "Organization",
             "name": "Zyphuel",
             "url": "https://zyphuel.netlify.app",
-            "logo": "https://zyphuel.netlify.app/images/logo.png"
+            "logo": "https://zyphuel.netlify.app/images/logo.webp"
           },
           "description": `The official Zyphuel Android app v${APP_VERSION} for on-demand petrol and diesel delivery in Lahore, featuring GPS address detection, live multi-fuel rates, and change-only market price notifications.`
         },
@@ -204,7 +204,7 @@ export default function DownloadPage() {
           "@id": "https://zyphuel.netlify.app/download/#app-article-1",
           "headline": `Zyphuel Mobile App v${APP_VERSION}: Next-Gen Doorstep Fuel Logistics & Cloud Telemetry in Pakistan`,
           "description": `Explore how the official Zyphuel Android APK (v${APP_VERSION}, ${APP_SIZE}) transforms urban energy delivery in Lahore with instant GPS auto-detection and zero-latency cloud telemetry.`,
-          "image": "https://zyphuel.netlify.app/images/1.jpeg",
+          "image": "https://zyphuel.netlify.app/images/1.webp",
           "datePublished": "2026-09-05T00:00:00+05:00",
           "dateModified": "2026-09-06T00:00:00+05:00",
           "author": {
@@ -221,7 +221,7 @@ export default function DownloadPage() {
           "@id": "https://zyphuel.netlify.app/download/#app-article-2",
           "headline": "Price-Change Fuel Rate Push Notifications: Why Fleet Managers Rely on Zyphuel",
           "description": "How Zyphuel's cross-checked notification engine alerts Android lock screens only when a fuel rate genuinely moves.",
-          "image": "https://zyphuel.netlify.app/images/3.jpeg",
+          "image": "https://zyphuel.netlify.app/images/3.webp",
           "datePublished": "2026-09-05T00:00:00+05:00",
           "dateModified": "2026-09-06T00:00:00+05:00",
           "author": {
@@ -238,7 +238,7 @@ export default function DownloadPage() {
           "@id": "https://zyphuel.netlify.app/download/#app-article-3",
           "headline": "Commercial Generator Refueling & Sealed LPG Gas Cylinder Refills in Lahore",
           "description": "Eliminate power outage downtime in factories, hospitals, and corporate plazas with scheduled generator diesel refills and safety-tested LPG cylinder deliveries.",
-          "image": "https://zyphuel.netlify.app/images/2.jpeg",
+          "image": "https://zyphuel.netlify.app/images/2.webp",
           "datePublished": "2026-09-05T00:00:00+05:00",
           "dateModified": "2026-09-06T00:00:00+05:00",
           "author": {
@@ -396,7 +396,7 @@ export default function DownloadPage() {
                 <div className="qr-scanner-box">
                   <div className="qr-svg-container">
                     <img loading="lazy" decoding="async"
-                      src="/images/Qr-code.png"
+                      src="/images/Qr-code.webp"
                       alt="Scan QR Code to Download Zyphuel Mobile Application for Fuel Suppliers"
                       title="Zyphuel Mobile App Download QR Code"
                       className="qr-code-img"

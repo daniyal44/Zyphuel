@@ -32,7 +32,7 @@ export function useSEO({ title, description, schema, image, url, type, canonical
     // the real asset — pages that pass a custom image report no dimensions at
     // all instead of repeating a wrong claim.
     const hasCustomImage = Boolean(image)
-    const defaultImage = image || `${domain}/images/og-social-card.jpg`
+    const defaultImage = image || `${domain}/images/og-social-card.webp`
     const defaultType = type || 'website'
     const defaultAlt = imageAlt || 'Zyphuel — doorstep petrol and diesel delivery in Lahore within 45 minutes'
     const defaultWidth = imageWidth || (hasCustomImage ? null : '1200')

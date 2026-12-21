@@ -34,9 +34,9 @@ const FUEL_ICONS = {
 }
 
 export const FUEL_IMAGES = {
-  petrol: '/images/Petrol.jpg',
-  diesel: '/images/Diesel.jpg',
-  highOctane: '/images/High-Octane.jpg',
+  petrol: '/images/Petrol.webp',
+  diesel: '/images/Diesel.webp',
+  highOctane: '/images/High-Octane.webp',
 }
 
 export const DELIVERY_APPLICATION_CONFIG = {
@@ -45,7 +45,7 @@ export const DELIVERY_APPLICATION_CONFIG = {
     label: 'Car / Sedan / SUV',
     shortLabel: 'Car / SUV',
     icon: 'fa-car-side',
-    image: '/images/Car.jpg',
+    image: '/images/Car.webp',
     placeholder: 'Vehicle plate (e.g. LEA-2024)',
     fieldLabel: 'Vehicle Registration / Number Plate'
   },
@@ -54,7 +54,7 @@ export const DELIVERY_APPLICATION_CONFIG = {
     label: 'Motorbike / Scooter',
     shortLabel: 'Motorbike',
     icon: 'fa-motorcycle',
-    image: '/images/Motorbike.jpg',
+    image: '/images/Motorbike.webp',
     placeholder: 'Bike plate (e.g. LEM-5678)',
     fieldLabel: 'Motorbike Plate / Registration'
   },
@@ -63,7 +63,7 @@ export const DELIVERY_APPLICATION_CONFIG = {
     label: 'Standby Generator',
     shortLabel: 'Generator',
     icon: 'fa-charging-station',
-    image: '/images/Generator.jpg',
+    image: '/images/Generator.webp',
     placeholder: 'Generator capacity/model (e.g. 25kVA Perkins)',
     fieldLabel: 'Generator Make & Capacity'
   },
@@ -72,7 +72,7 @@ export const DELIVERY_APPLICATION_CONFIG = {
     label: 'Commercial Machinery',
     shortLabel: 'Machinery',
     icon: 'fa-tractor',
-    image: '/images/Machinery.jpg',
+    image: '/images/Machinery.webp',
     placeholder: 'Equipment make/unit (e.g. CAT Excavator)',
     fieldLabel: 'Machinery Model / Unit ID'
   }
@@ -81,42 +81,42 @@ export const DELIVERY_APPLICATION_CONFIG = {
 export const INSTANT_PAYMENT_METHODS = [
   {
     name: 'JazzCash',
-    img: '/images/JazzCash.png',
+    img: '/images/JazzCash.webp',
     bg: '#fee2e2',
     color: '#b91c1c',
     border: '#fca5a5'
   },
   {
     name: 'Easypaisa',
-    img: '/images/Easypaisa.jpg',
+    img: '/images/Easypaisa.webp',
     bg: '#dcfce7',
     color: '#15803d',
     border: '#86efac'
   },
   {
     name: 'NayaPay',
-    img: '/images/Naypay.png',
+    img: '/images/Naypay.webp',
     bg: '#ffedd5',
     color: '#c2410c',
     border: '#fdba74'
   },
   {
     name: 'SadaPay',
-    img: '/images/SadaPay.jpg',
+    img: '/images/SadaPay.webp',
     bg: '#ffe4e6',
     color: '#be123c',
     border: '#fecdd3'
   },
   {
     name: 'Raast / Bank',
-    img: '/images/Bank.png',
+    img: '/images/Bank.webp',
     bg: '#f1f5f9',
     color: '#334155',
     border: '#cbd5e1'
   },
   {
     name: 'Mashreq',
-    img: '/images/Mashreq.jpg',
+    img: '/images/Mashreq.webp',
     bg: '#fef3c7',
     color: '#b45309',
     border: '#fde68a'
@@ -158,7 +158,7 @@ export default function OrderPage() {
             "name": "Zyphuel Mobile Refueling - Diesel & Petrol Delivery",
             "serviceType": "On-Demand Doorstep Fuel Delivery",
             "description": "On-demand doorstep fuel delivery in Lahore with certified digital flow-meter calibration. Super petrol, high-octane 97, and Euro-V diesel.",
-            "image": "https://zyphuel.netlify.app/images/tank.png",
+            "image": "https://zyphuel.netlify.app/images/tank.webp",
             "provider": {
               "@type": "LocalBusiness",
               "name": "Zyphuel",
@@ -929,11 +929,11 @@ export default function OrderPage() {
                     overflowX: 'auto'
                   }}>
                     {[
-                      { num: '01', label: 'Fuel', active: Boolean(selectedFuelType), icon: 'fa-gas-pump', img: '/images/fuel.jpg' },
-                      { num: '02', label: 'Target Asset', active: Boolean(deliveryApplication), icon: 'fa-bullseye', img: '/images/Target Asset.jpg' },
-                      { num: '03', label: 'Volume (L)', active: Boolean(fuelQty >= 5), icon: 'fa-sliders', img: '/images/Volume L.jpg' },
-                      { num: '04', label: 'Delivery', active: Boolean(address.trim().length > 3), icon: 'fa-location-dot', img: '/images/Delivery.jpg' },
-                      { num: '05', label: 'Contact', active: Boolean(name && phone), icon: 'fa-truck-fast', img: '/images/Contact.jpg' }
+                      { num: '01', label: 'Fuel', active: Boolean(selectedFuelType), icon: 'fa-gas-pump', img: '/images/fuel.webp' },
+                      { num: '02', label: 'Target Asset', active: Boolean(deliveryApplication), icon: 'fa-bullseye', img: '/images/Target Asset.webp' },
+                      { num: '03', label: 'Volume (L)', active: Boolean(fuelQty >= 5), icon: 'fa-sliders', img: '/images/Volume L.webp' },
+                      { num: '04', label: 'Delivery', active: Boolean(address.trim().length > 3), icon: 'fa-location-dot', img: '/images/Delivery.webp' },
+                      { num: '05', label: 'Contact', active: Boolean(name && phone), icon: 'fa-truck-fast', img: '/images/Contact.webp' }
                     ].map((st, i) => (
                       <div key={st.num} className="stepper-step" style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0 }}>
                         <div
