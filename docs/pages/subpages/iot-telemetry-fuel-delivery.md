@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Weights & Measures certified positive-displacement flow meters with 1,000 pulses/litre optical encoders. 15°C Automatic Temperature Compensation (ATC) counteracts Lahore summer heat expansion with 0.01L verified precision.
 >
-- **Market Intelligence**: Govt cuts diesel price by Re1, keeps petrol rate unchanged - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Government cuts diesel price by Re1, keeps petrol unchanged from December 22 - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price in Pakistan from 22 December: Rs301 per litre - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: OGRA | Pakistan Petrol Price | Latest Diesel Rates | Fuel Prices - Aaj News - Aaj TV (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
