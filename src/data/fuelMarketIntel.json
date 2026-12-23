@@ -1,9 +1,18 @@
 {
-  "lastUpdated": "2026-12-23T08:29:28.141600",
+  "lastUpdated": "2026-12-23T19:45:04.638219",
   "dateFormatted": "December 23, 2026",
   "dateISO": "2026-12-23",
   "headlinesCount": 10,
   "headlines": [
+    {
+      "title": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News",
+      "summary": "Govt raises petrol, high-speed diesel prices by Re1 per litre &nbsp;&nbsp; Geo News",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pbXZtZUpsa1JoNmUyZ012SmFiTWdfOFY0Tm56QzE3dzVza1N0SUItZEtwODl0Sm8yU1ZRcDd0YUZMWnRpcWhzWUdhSlNtNkc4eE5TOGJMdFV0ZUpja1RGVjhycU45SzM1TEVnUk5uUmMwZDdt?oc=5",
+      "published": "Wed, 23 Dec 2026 17:41:09 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "0aa2e3a207a31e7e3a47ba9def4c94addb833215dde4de21bbae3e743f073e8b"
+    },
     {
       "title": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn",
       "summary": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged &nbsp;&nbsp; Dawn",
@@ -12,6 +21,15 @@
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
       "hash": "a79e524e060b32e1b400c96cd589d1c62315e061a1c28609167c4723ef957e87"
+    },
+    {
+      "title": "OGRA | Pakistan Petrol Price | Latest Diesel Rates | Fuel Prices - Aaj News - Aaj TV",
+      "summary": "OGRA | Pakistan Petrol Price | Latest Diesel Rates | Fuel Prices - Aaj News &nbsp;&nbsp; Aaj TV",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93VEhqTV9MUGRndy0wUTYxREw0STc2N0tkWjFiMWxnUEpfaHlqak5VdDNiTVgyYjhlRFpnemZCSXYzakVRRTFqbGpyQWjSAUxBVV95cUxPd1RIak1fTFBkZ3ctMFE2MURMNEk3NjdLZFoxYjFsZ1BKX2h5ampOVXQzYk1YMmI4ZURaZ3pmQkl2M2pFUUUxamxqckFo?oc=5",
+      "published": "Tue, 22 Dec 2026 06:37:05 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "b0fe163875ceeb351eaf705a2f531b8fa55b9dbf7a1f500b30f57b7bb6dbf4d9"
     },
     {
       "title": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune",
@@ -23,13 +41,13 @@
       "hash": "f5f6d72ce9b8f37e142f1ee0066803feee84a730e6b5378efb0b2aa91b120250"
     },
     {
-      "title": "OGRA | Pakistan Petrol Price | Latest Diesel Rates | Fuel Prices - Aaj News - Aaj TV",
-      "summary": "OGRA | Pakistan Petrol Price | Latest Diesel Rates | Fuel Prices - Aaj News &nbsp;&nbsp; Aaj TV",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93VEhqTV9MUGRndy0wUTYxREw0STc2N0tkWjFiMWxnUEpfaHlqak5VdDNiTVgyYjhlRFpnemZCSXYzakVRRTFqbGpyQWjSAUxBVV95cUxPd1RIak1fTFBkZ3ctMFE2MURMNEk3NjdLZFoxYjFsZ1BKX2h5ampOVXQzYk1YMmI4ZURaZ3pmQkl2M2pFUUUxamxqckFo?oc=5",
-      "published": "Tue, 22 Dec 2026 06:37:05 GMT",
+      "title": "Petrol and diesel prices rise by Rs1 per litre - The Nation (Pakistan )",
+      "summary": "Petrol and diesel prices rise by Rs1 per litre &nbsp;&nbsp; The Nation (Pakistan )",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQTVTOUR6S1RieHdKZHdMNnlGa2hlZ2I5SGQzczlySVp4NmtqTHZzaWNEQTY2d3U1dVhZSXREUnluV3VSak13VnlzMWduWU9VRGpmcHhqam1CVFhDN1VSTF9Nd2JvNl9ZSXZBekRrRlVLQ1BGazM4MzJ5dG8wcC1NS0xrRQ?oc=5",
+      "published": "Wed, 23 Dec 2026 17:11:45 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "b0fe163875ceeb351eaf705a2f531b8fa55b9dbf7a1f500b30f57b7bb6dbf4d9"
+      "hash": "8a6d0d52b7e867f0abbe6d951864f2bcaa7b230a61d3c80eb08bdfabde83b414"
     },
     {
       "title": "Pakistan raises petrol price by Rs1 to Rs302 per litre, keeps diesel unchanged - Investify",
@@ -50,13 +68,22 @@
       "hash": "35ec64d6cf37871ab9f2f3e8c725e932aae1facdc07e7beaaa1f39320dee44e6"
     },
     {
-      "title": "Government cuts diesel price by Re1, keeps petrol unchanged from December 22 - The Nation (Pakistan )",
-      "summary": "Government cuts diesel price by Re1, keeps petrol unchanged from December 22 &nbsp;&nbsp; The Nation (Pakistan )",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSEktb3lYRGpuS3YzeUdWdG8wcHBnNjZnTHB3RVRFblQ1U0ttNU1JbTZiUDhsRDlvbklJQktyWC12YjEtdW5FUjdURFNtOXhOcU44aGFYalpRZW85a3YyMTNOOW9zTDRIYzkzOWJxWFhCRjBtOE5FeUIzUEhENTMtYUw0TTZrMEFzTi1NQ2tLNGVid044Z1pRZ0hXV2Y5ai10MGdIZGhORFY?oc=5",
-      "published": "Mon, 21 Dec 2026 18:19:00 GMT",
+      "title": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - Investify",
+      "summary": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM09BRDV1aHVkdFVGWnd0WEhlTVNxLThZSVY1cXBvRFo4R2lIYzdqa3psQ0xkN0xicU9jSG5PUHR3NXhyUExxbVZSSm9Ob1dqUXo1VzBXNTEzT09EdHV4WnlZUjdDTE9HOFdHbmFCOE5nQU5UaTRWeV9lUHBtREM1a1M3WFZTZURhZ294UWx4NFNrcW02UG5Fa0lQUWs1LUo0VWFQT182amwxVWFJbGVscTVlRGcyVGczVVNGbA?oc=5",
+      "published": "Tue, 22 Dec 2026 17:00:33 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "ec4fd1c3452a5dd39ebeb707e64e4687406cee3c769df80de57f813586dc507e"
+      "hash": "fac50bfb9a6a837dae75ad2a9268f57cf0d34ade89774594bc5d0c440f162b46"
+    },
+    {
+      "title": "Govt increases petrol, diesel prices by Re1 per litre for Dec 24 - The Express Tribune",
+      "summary": "Govt increases petrol, diesel prices by Re1 per litre for Dec 24 &nbsp;&nbsp; The Express Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2ZxUXRtUnVNamxpdTVPRlBTLWRUSFVLbDNFN0N6bkMxak9FRVVxRGdIb0ZIMEhBWmstRHpXQ3BsWlBVdS1ESDZuNGI1UkNqeURvNm14aWJNMldnblNWckxrclVhV0E3M1RGeU1rSGd0YU5MM3NTSUg3N0tmWkFvNGl0bjdJQTRZNjBNYVBzNFlaOURaS2c1aEZkRkRxSHdURWfSAaoBQVVfeXFMTlpFaWE3Zk8zS1BaaDRzX3VuUzBZMGlWVFM2aW1uTHZPM2UzNUVhWlhuNllYOElhTGVyRXdLbzEzekZKYlFDb1d2a2ZpdFRmSFRyWTdQS3NxNjJYdGdNRE44TFMySGhmeWhzTkVkZ1J4cFU4aWJXZ1FKVGkyYnREYVBKYXJiZ0VQcVp2QTBmVjFkMUJ4djJYZVRjTURHSEZ0c29FODd6ekVqV3c?oc=5",
+      "published": "Wed, 23 Dec 2026 17:04:18 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "2ee0f33dcdea5a8ce2d2831bbdbe411bddec8f506937ca9534d0c001612d0c6b"
     },
     {
       "title": "Petrol price raised by Rs1 to Rs302 per litre, diesel unchanged - Investify",
@@ -66,33 +93,6 @@
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
       "hash": "af25123d38d7a6e5e9d17cff691156e09d5a0db24fcd8e0ebe820e2f0f6203bb"
-    },
-    {
-      "title": "Petrol price in Pakistan from 23 December: Rs301 per litre - Investify",
-      "summary": "Petrol price in Pakistan from 23 December: Rs301 per litre &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeU9DejZkYXdZNFN4dU5SeDFuWmgxY0ZLRjFBT3dPVTZiQTNCdU13UlluVndzdkdBMEdJSzcxVTlsSWw3TVBwVVpLYlFtZ3hDdVdSNkd4TkxZaFJDX0cwRi1VaWtnQ1F4X2ZLbWNJWmlsV0NDZjgyZnpXVmNCQ1RFSFBEdVNFSnpfY2VpdzBMdE5GSkZVS3YxTkRnNXFuMGJjZkE?oc=5",
-      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "d40accb0c8e869715e61ce7c80384ca714392c6d50e805dd927d51ee15927f6c"
-    },
-    {
-      "title": "Petrol price in Pakistan from 22 December: Rs301 per litre - Investify",
-      "summary": "Petrol price in Pakistan from 22 December: Rs301 per litre &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVFRZU1BWjlBUmU1MzQ5TTYwMG1tN1FMNk52SFhFZDlYeW0zMjQwMFF1WS00OXZxNm93NzdUODJDZWowUzE5ck0wQ3VSRUozb3FqVFZNVE56WVhCYkxPZ0FvUG9GQ0M3X2M2d3Awc2NMZkVzTGY1cnBKLUgyM1BSWUtiOWJpUkRMNjREbFlVSnR2X09PTFhMaTdvTkNfRV91M0E?oc=5",
-      "published": "Tue, 22 Dec 2026 02:30:00 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "f53ae8a0868e4e8f3a335c6e8be43ff06d4136fb5e0ddb3f369b61b8fee7b8b0"
-    },
-    {
-      "title": "HSD down Rs1 to Rs313/litre; petrol held at Rs301 - Investify",
-      "summary": "HSD down Rs1 to Rs313/litre; petrol held at Rs301 &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXg5c3V0UXlCZm92UDk5YWFwQmNWeE13WjZndXotVC0xYTMwRG1CTzlGUlZUbXljcXBOQVZ0YVFoNDlxQzFiSllmQkhPUGYyUWk4dUpZYU5aZkFLdnQySV9jVm1DM3BjTUlXcGtWMnZ6bHhvTTRfeHRCYWRMMThud25EVlRoeTZhaTlPYzZzTk9QYUU3TGc?oc=5",
-      "published": "Tue, 22 Dec 2026 02:24:04 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "5ee62d7bdba7b15a11d4c19817ab7d53d2ece75f3e44779a7cef71897fc8d4f7"
     }
   ],
   "businessRules": {
@@ -113,11 +113,11 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -135,11 +135,11 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -157,11 +157,11 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -179,11 +179,11 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -201,11 +201,11 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -223,11 +223,11 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
@@ -245,11 +245,11 @@
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged for Dec 23 - The Express Tribune (Google News (Petrol Price Pakistan))"
+          "text": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
