@@ -23,8 +23,8 @@
 > - **Summary**: Emergency load-shedding generator backup: 100% Euro-V Hi-Cetane Diesel delivered directly to your rooftop or basement generator with 50-meter anti-static reels. Zero manual jerrycan risks in residential or commercial plazas.
 >
 - **Market Intelligence**: Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Pakistan raises petrol, diesel prices by Rs1 per litre - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

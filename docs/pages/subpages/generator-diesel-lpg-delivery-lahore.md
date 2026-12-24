@@ -23,8 +23,8 @@
 > - **Summary**: Certified hazardous materials handling: Positive-displacement calibrated dispensing and sealed utilities. Strict 5L min to 15L max per dispatch with fixed Rs. 300 fee up to 10L, avoiding hazardous loose decanting.
 >
 - **Market Intelligence**: Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Govt raises petrol price by Re1 per litre as diesel rate remains unchanged - Dawn (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Pakistan raises petrol, diesel prices by Rs1 per litre - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
