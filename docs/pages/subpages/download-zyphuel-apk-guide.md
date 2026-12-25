@@ -17,14 +17,14 @@
 
 <!-- ZYPHUEL_FUEL_UPDATE_START -->
 > [!NOTE]
-> **⚡ Live Daily Fuel Intelligence & Market Monitor (December 24, 2026)**
+> **⚡ Live Daily Fuel Intelligence & Market Monitor (December 25, 2026)**
 > - **Operational SLA**: Within 45 Mins (single delivery window) across Lahore.
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
 >
-- **Market Intelligence**: Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

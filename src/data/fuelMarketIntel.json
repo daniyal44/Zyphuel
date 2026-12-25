@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-24T19:44:03.751605",
-  "dateFormatted": "December 24, 2026",
-  "dateISO": "2026-12-24",
+  "lastUpdated": "2026-12-25T08:44:02.405608",
+  "dateFormatted": "December 25, 2026",
+  "dateISO": "2026-12-25",
   "headlinesCount": 10,
   "headlines": [
-    {
-      "title": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News",
-      "summary": "Govt raises petrol, high-speed diesel prices by Re1 per litre &nbsp;&nbsp; Geo News",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pbXZtZUpsa1JoNmUyZ012SmFiTWdfOFY0Tm56QzE3dzVza1N0SUItZEtwODl0Sm8yU1ZRcDd0YUZMWnRpcWhzWUdhSlNtNkc4eE5TOGJMdFV0ZUpja1RGVjhycU45SzM1TEVnUk5uUmMwZDdt?oc=5",
-      "published": "Thu, 24 Dec 2026 10:36:54 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "0aa2e3a207a31e7e3a47ba9def4c94addb833215dde4de21bbae3e743f073e8b"
-    },
     {
       "title": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn",
       "summary": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 &nbsp;&nbsp; Dawn",
@@ -32,31 +23,40 @@
       "hash": "f7df6dabd0e330288b9574a85a68c2c3c10e114ac001331bf845ea1043bfa3e0"
     },
     {
-      "title": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged until Dec 28 - The Express Tribune",
-      "summary": "OGRA increases petrol price by Re1 per litre, diesel rate unchanged until Dec 28 &nbsp;&nbsp; The Express Tribune",
+      "title": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune",
+      "summary": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 &nbsp;&nbsp; The Express Tribune",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnUwb0stUVFrRDlTcHN2YmY4X3VDbmgxS3lqb3FJQmR2c2tDTEZBR0wxTzY4aDRSOHlFV3BjQ0lYWmhTdUNRakRaZnEzdkJGMUkyclRCZEtyRlBEQ2h1ME9LSlNoQ0ZtVnA4bGtYWlVKRDBGQXFxOEN1ckFVV18tVV9tcjZsY1hCY0RWdmF6Q09tZWpxdnlNMGdFWnRnV0RRazZ0MGZuUU1HOVBjM3NkZU5uLTVaSDTSAb8BQVVfeXFMTmpjRjE3MU1zVWtIWDZpYUo1MURWaFp1VDloRjVMaHJkWUk3ZXB5Y0VyYjdEZGNFRkt6U3NXLTBxcnV2dkFiZlNjT0I4ZDhKeE9adHoxdWZFY1NtY2ZSbV9URDNKakttWW1TblgzNUJkTkFnMzUwLTgycDIyaElJWTlRWVE0YmV2ektDSWtaUmJ6RHJwRmRhdzFxVnVHVzV2M2tHOHVQc2Z3Zl9GQUx2aFB3aG42dzNRQnlYUm00d3M?oc=5",
-      "published": "Thu, 24 Dec 2026 17:04:18 GMT",
+      "published": "Thu, 24 Dec 2026 17:12:46 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "29cc17ee30a252461a7a17039f9c6ebb200c77113ead2e914a7c162e40bfe0b3"
+      "hash": "200e8ee57a9d5ec8d44b066975c24948dbdd55502505f53f0e13759ab1229460"
     },
     {
-      "title": "Government raises petrol price to Rs305 per litre from December 25 - Minute Mirror",
-      "summary": "Government raises petrol price to Rs305 per litre from December 25 &nbsp;&nbsp; Minute Mirror",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFFJbWptR0NZTUJCWHE4bEhIMjY0b3p3b3dTdXpPX0lrOEEzWnBjSUV5WURsS0JHRi1CeFloTVhGNnpZTkNvZ2RzNzZHc3BsWUpwTFU5bVJHU3V3dENxbnlRbjZhcVkzSUNDM3Y0RVltb2duQ0hLRktOZV94enJZdzhrcVFlX1ZWTGJOdFczRXZ1cEZ1MF9tbUlHYTMxNmsyblZpdw?oc=5",
-      "published": "Thu, 24 Dec 2026 17:40:36 GMT",
+      "title": "SNGPL challenges OGRA’s licence fee hike, warns of Rs12.3 billion additional burden on gas consumers - Investify",
+      "summary": "SNGPL challenges OGRA’s licence fee hike, warns of Rs12.3 billion additional burden on gas consumers &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRm1Ubkg4X2FOeVl2N2pvbTZKZXpGSTZtdUlDSmxqOEwwLVdQZ1Q4eGhYOTJqUnkzTFlCbHBCVXhiNXlLZjhUdDllM2pTczBDR3V2TWtGQUdiQUxPSDczMlRCZERLbHQ2VXhmUllUNHJ2UGFOYmlENnZFd2NyVUtBVkwyaGFEeHkzY280ajRjMFFNZUVyemNmdk95SHNCWm1TVDRaNjUxbHFSWkE0Zl9fYS1mVnhBcUJYek9nazcyV1ZOazd2X1lCQVlKb2g?oc=5",
+      "published": "Fri, 25 Dec 2026 07:29:46 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "cf5eb796c2f5305dcdd7c9fcd3c318d1c398a3b5dca87b67339ef1fe3739fd55"
+      "hash": "1e14390426e84a954f4335676d9e831c93b260ada3b53c69969f65ca3aec8d2d"
     },
     {
-      "title": "Petrol price in Pakistan from 25 December: Rs305 per litre - Investify",
-      "summary": "Petrol price in Pakistan from 25 December: Rs305 per litre &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmZ3cXlfdGxpanI4SFV1d25RNk94YmI4NnVwLVNpU2ZONE1fUHlTSXJSUFNNb1VKRm9PVTJVdTVvQUhDLURSWGl4eUlIVFF3eC1kZnlIdlYyQ2UtVmtTVWI2cVUzd1pIWDJlXzFhUlVfaENYMkRUOGNSX2RTNHVyaWNHVkIyT1M1YVNWbzFLYThiLUpQNzhJTVp4YnR3ZllXZHc?oc=5",
-      "published": "Thu, 24 Dec 2026 19:00:00 GMT",
+      "title": "Pakistan hikes petrol price by Rs 2 per litre, diesel rate unchanged - The Tribune",
+      "summary": "Pakistan hikes petrol price by Rs 2 per litre, diesel rate unchanged &nbsp;&nbsp; The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHRsc1V1bEVoYm5peFN1TllqZVFELUJoQjY5alFzVUdNYlZueUx3bi04OGtROF8wLVBDWmJtSkhQQk1waW9JQzgzU0NQT3dQMk1TdXhEVU4wYnE2UTdNb3dnQVlHVVUzWi1DTVRYTWtpRk5mWjlITWRRRDg3NFBqRDloVUNOY1VxSE85OXd6dGVqcG13aFVHb3FHX2l3RW1DdzhiWHM3NHQ2bTV50gGwAUFVX3lxTE96ODdxTFFibkNxclVrZTlDSGNsRTE0VXBQWFdTTENLdWxGTjQ2Q1FxaDJZaDhOY04taFlvdzJfdjF1ak9VMXBfWWtmWmV1eXNYVDBHVmVEd0VZa3d4VDYtbGxzcjNTWmp2WXh2MXFnS0NNWDdpVFJ5cmlQRGxhUGYzODYzNlhkbDFndWRoN0ducXMwSDRCYldOSGNGblU5T0NxdGEyMWRpMVFPYmRtdjBB?oc=5",
+      "published": "Thu, 24 Dec 2026 23:27:07 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "63a8c1c8e0398dc8a9c06c723826923d527bb05d2f3e914f00b045340cb0aae5"
+      "hash": "7adaa36a934151fe8459a0660e15508f6cb0a9259d3de30d27c96dd137694462"
+    },
+    {
+      "title": "SNGPL challenges OGRA fee hike, estimates 2026-27 charge at Rs12.87bn - Investify",
+      "summary": "SNGPL challenges OGRA fee hike, estimates 2026-27 charge at Rs12.87bn &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYktPRldjU01nVy1kTVBUUnpiNFJhWGJWMGZUenFoUnhrSjBuTkx0OGpMUGlFQWpMVVkyUlI4WmItVkxPc3JfOUk5c2JuM1lNeEx5OUozeGhCNHdwWUcyMHZ1M2ZxSUFwcVB3UGFqSGRyWGt1MUZHWkFUMmtXZG80TmI0RURObUhGSFJqaUVOMl9FOGdubk5QamI5SV9HRWxKcWRzWFRTdW9QUUFjNXhhRA?oc=5",
+      "published": "Fri, 25 Dec 2026 02:30:00 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "e1c79f41f98fc92a3539da7613402c15600c1ede1f483167850016b25a324cbf"
     },
     {
       "title": "Petrol and diesel prices rise by Rs1 per litre - The Nation (Pakistan )",
@@ -86,13 +86,13 @@
       "hash": "8c36b6ee2f3997eeb04b33eef2188942d8c1ad724df2492ffc754b9f94105dea"
     },
     {
-      "title": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Investify",
-      "summary": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlvajdFZUxUMXFjczBjMWNDWFVPWWlRc092TXRmcmMwOFhwNnR4MVBiTVpiS0h0LU9OUEhDUGIwdXBLQ3JJRzJlQmN4TVFJcXc5SkloLWU3Um5XWF9SWk9XblkxZUZLVWpURjZTNzRhWVhqdjhWYVdDRjdXVnpfYi1OSjVLSW40dWk3SzJCTjBldjlNVi1GRklEY3ZFZVU1NWVzZzNOR0I5OS1tQW5xc0J5Q085a0w2SnREYXZB?oc=5",
-      "published": "Thu, 24 Dec 2026 16:47:36 GMT",
+      "title": "SNGPL files petition challenging OGRA’s licence renewal fee hike - Investify",
+      "summary": "SNGPL files petition challenging OGRA’s licence renewal fee hike &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2NqVW9XeXRQaDNRMkhJSWpyVUZmcHAzczVIQ3A1MFBEZ3RiZTREYXMtbDRRRnpsZzZYZmtZQS1kdjNtZmZwd09CSEZDRVFlYlV0aW9QTnExRzF5d2s1bUhXNUVHQTVsYjBCQi1kR0pDNlNmS1pEbnRRVktiY2dJTXM2WTkwVzJBVTBmd0ZTR3pxVlY5Ty1BT1p6NjhJWU1zODE0SWJ0S2ZJTmM?oc=5",
+      "published": "Fri, 25 Dec 2026 02:28:04 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "6102adb62c1780cf72db764f115afa411a39968172f1638d9f848127e5e6b6fa"
+      "hash": "19982294c50dc793e07291194e84099590748af2b9e11d74fe0039de1e808c6c"
     }
   ],
   "businessRules": {
@@ -106,15 +106,11 @@
   },
   "articles": {
     "future-of-fuel-delivery-lahore": {
-      "date": "December 24, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 24, 2026)",
+      "date": "December 25, 2026",
+      "headline": "Daily Petroleum Market Intelligence (December 25, 2026)",
       "summary": "OGRA daily rolling Platts benchmark monitor active. Rates adjust daily Monday through Friday, with weekend rates locked. Lock in your doorstep refuel at current rates before depot changes. Fixed Rs. 300.00 delivery fee for 5L–10L; Rs. 320–Rs. 400 for 11L–15L Max.",
       "topic": "daily_pricing_ogra",
       "points": [
-        {
-          "label": "Market Intelligence",
-          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
-        },
         {
           "label": "Market Intelligence",
           "text": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))"
@@ -122,21 +118,21 @@
         {
           "label": "Market Intelligence",
           "text": "Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))"
+        },
+        {
+          "label": "Market Intelligence",
+          "text": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "download-zyphuel-apk-guide": {
-      "date": "December 24, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 24, 2026)",
+      "date": "December 25, 2026",
+      "headline": "Daily Petroleum Market Intelligence (December 25, 2026)",
       "summary": "Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.",
       "topic": "apk_mobile_telemetry",
       "points": [
-        {
-          "label": "Market Intelligence",
-          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
-        },
         {
           "label": "Market Intelligence",
           "text": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))"
@@ -144,21 +140,21 @@
         {
           "label": "Market Intelligence",
           "text": "Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))"
+        },
+        {
+          "label": "Market Intelligence",
+          "text": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "generator-refueling-services-lahore": {
-      "date": "December 24, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 24, 2026)",
+      "date": "December 25, 2026",
+      "headline": "Daily Petroleum Market Intelligence (December 25, 2026)",
       "summary": "Emergency load-shedding generator backup: 100% Euro-V Hi-Cetane Diesel delivered directly to your rooftop or basement generator with 50-meter anti-static reels. Zero manual jerrycan risks in residential or commercial plazas.",
       "topic": "generator_diesel_backup",
       "points": [
-        {
-          "label": "Market Intelligence",
-          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
-        },
         {
           "label": "Market Intelligence",
           "text": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))"
@@ -166,21 +162,21 @@
         {
           "label": "Market Intelligence",
           "text": "Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))"
+        },
+        {
+          "label": "Market Intelligence",
+          "text": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "generator-diesel-lpg-delivery-lahore": {
-      "date": "December 24, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 24, 2026)",
+      "date": "December 25, 2026",
+      "headline": "Daily Petroleum Market Intelligence (December 25, 2026)",
       "summary": "Certified hazardous materials handling: Positive-displacement calibrated dispensing and sealed utilities. Strict 5L min to 15L max per dispatch with fixed Rs. 300 fee up to 10L, avoiding hazardous loose decanting.",
       "topic": "safe_fuel_handling",
       "points": [
-        {
-          "label": "Market Intelligence",
-          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
-        },
         {
           "label": "Market Intelligence",
           "text": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))"
@@ -188,21 +184,21 @@
         {
           "label": "Market Intelligence",
           "text": "Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))"
+        },
+        {
+          "label": "Market Intelligence",
+          "text": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "iot-telemetry-fuel-delivery": {
-      "date": "December 24, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 24, 2026)",
+      "date": "December 25, 2026",
+      "headline": "Daily Petroleum Market Intelligence (December 25, 2026)",
       "summary": "Weights & Measures certified positive-displacement flow meters with 1,000 pulses/litre optical encoders. 15°C Automatic Temperature Compensation (ATC) counteracts Lahore summer heat expansion with 0.01L verified precision.",
       "topic": "metering_telemetry",
       "points": [
-        {
-          "label": "Market Intelligence",
-          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
-        },
         {
           "label": "Market Intelligence",
           "text": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))"
@@ -210,21 +206,21 @@
         {
           "label": "Market Intelligence",
           "text": "Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))"
+        },
+        {
+          "label": "Market Intelligence",
+          "text": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "zyphuel-calibrated-telemetry-fleet": {
-      "date": "December 24, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 24, 2026)",
+      "date": "December 25, 2026",
+      "headline": "Daily Petroleum Market Intelligence (December 25, 2026)",
       "summary": "Founder Muhammad Daniyal's agile micro-refueler fleet operates across DHA, Gulberg, Johar Town, Bahria Town, and Model Town. Delivered within within 45 minutes (single delivery window) with instant Raast, JazzCash, Easypaisa QR payments.",
       "topic": "founder_fleet_network",
       "points": [
-        {
-          "label": "Market Intelligence",
-          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
-        },
         {
           "label": "Market Intelligence",
           "text": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))"
@@ -232,21 +228,21 @@
         {
           "label": "Market Intelligence",
           "text": "Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))"
+        },
+        {
+          "label": "Market Intelligence",
+          "text": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "global-vs-pakistan-on-demand-fuel-delivery-benchmarks": {
-      "date": "December 24, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 24, 2026)",
+      "date": "December 25, 2026",
+      "headline": "Daily Petroleum Market Intelligence (December 25, 2026)",
       "summary": "Comparing global leaders (CAFU, Booster, FuelBuddy) with Zyphuel in Lahore. Calibrated 0.01L flow meters, 50m long-reach hoses, dual optical verification (QR + Code 128), and strictly 5L–15L order limits tailored for Pakistan.",
       "topic": "global_benchmarks",
       "points": [
-        {
-          "label": "Market Intelligence",
-          "text": "Govt raises petrol, high-speed diesel prices by Re1 per litre - Geo News (Google News (Petrol Price Pakistan))"
-        },
         {
           "label": "Market Intelligence",
           "text": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314 - Dawn (Google News (Petrol Price Pakistan))"
@@ -254,6 +250,10 @@
         {
           "label": "Market Intelligence",
           "text": "Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))"
+        },
+        {
+          "label": "Market Intelligence",
+          "text": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28 - The Express Tribune (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
