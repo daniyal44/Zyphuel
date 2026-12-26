@@ -270,11 +270,19 @@ const ROUTE_SOURCE_FILES = {
   ],
   '/global/': ['src/pages/GlobalGuidesPage.jsx', 'src/data/globalGuides.js'],
   ...Object.fromEntries(
-    GLOBAL_COUNTRIES.map((country) => [
-      `/global/${country.slug}/`,
-      ['src/pages/CountryGuidePage.jsx', 'src/data/globalGuides.js'],
-    ])
-  ),
+      GLOBAL_COUNTRIES.map((country) => [
+        `/global/${country.slug}/`,
+        ['src/pages/CountryGuidePage.jsx', 'src/data/globalGuides.js'],
+      ])
+    ),
+    ...Object.fromEntries(
+      GLOBAL_COUNTRIES.flatMap((country) =>
+        SUB_PAGE_TOPICS.map((topic) => [
+          `/global/${country.slug}/${topic.slug}/`,
+          ['src/pages/CountrySubPage.jsx', 'src/data/globalSubPages.js', 'src/data/globalGuides.js'],
+        ])
+      )
+    ),
   '/order/': ['src/pages/OrderPage.jsx', 'src/data/pageDeepDives.js', 'src/components/PageDeepDive.jsx', 'src/utils/officeHours.js'],
   '/contact/': ['src/pages/ContactPage.jsx', 'src/data/companyInfo.js'],
   '/download/': [
@@ -397,6 +405,39 @@ function buildCountryGuideRoute(country) {
           `${country.name} fuel delivery guide`,
           `How Zyphuel’s fuel delivery model works in ${country.name}, explained for an international audience. Operations are in Lahore, Pakistan.`
         ),
+      ],
+    },
+  }
+}
+
+function buildCountrySubPageRoute(country, topic) {
+  const path = `/global/${country.slug}/${topic.slug}/`
+  return {
+    path,
+    outFile: `dist${path}index.html`,
+    title: `${topic.title} in ${country.name} | Zyphuel`,
+    description: topic.description(country),
+    keywords: `${topic.title} ${country.shortName}, fuel delivery ${country.shortName}, Zyphuel ${country.shortName}, generator diesel ${country.shortName}`,
+    canonical: `${DOMAIN}${path}`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
+    ogType: 'website',
+    schema: {
+      '@graph': [
+        WEBSITE_SCHEMA,
+        ORGANIZATION_SCHEMA,
+        LOCAL_BUSINESS_SCHEMA,
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${DOMAIN}${path}#breadcrumb`,
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+            { '@type': 'ListItem', position: 2, name: 'Global Guides', item: `${DOMAIN}/global/` },
+            { '@type': 'ListItem', position: 3, name: country.name, item: `${DOMAIN}/global/${country.slug}/` },
+            { '@type': 'ListItem', position: 4, name: topic.title, item: `${DOMAIN}${path}` },
+          ],
+        },
+        deepDiveWebPage(path, `${topic.title} in ${country.name}`, topic.description(country)),
+        subPageFaqSchema(path, topic.faqs),
       ],
     },
   }
@@ -815,8 +856,9 @@ const ROUTES = [
               },
             },
             ...GLOBAL_COUNTRIES.map(buildCountryGuideRoute),
-            {
-              path: '/download/',
+              ...GLOBAL_COUNTRIES.flatMap((country) => SUB_PAGE_TOPICS.map((topic) => buildCountrySubPageRoute(country, topic))),
+              {
+                path: '/download/',
     outFile: 'dist/download/index.html',
     title: 'Download Zyphuel APK | Doorstep Fuel App for Android',
     description: `Official Zyphuel Android APK v${APP_VERSION} (${APP_SIZE}, Android ${MIN_ANDROID}): live tracking, 45-minute dispatch and fuel price alerts.`,
