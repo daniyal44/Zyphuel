@@ -6,7 +6,7 @@ export const PUMP_RATE_MARKUP = 5.00;
 // These are fallback values — live prices are fetched from public/fuelPricesLive.json
 // which is auto-updated by the GitHub Actions daily workflow.
 export const FUEL_BASE_PRICES = {
-  petrol: 305.00,
+  petrol: 303.00,
   diesel: 314.00,
   highOctane: 345.00,
   lpg: 450.00,
