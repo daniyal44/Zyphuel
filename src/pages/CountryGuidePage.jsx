@@ -235,11 +235,58 @@ export default function CountryGuidePage() {
       </section>
 
       <section className="section-padding" style={{ backgroundColor: '#ffffff' }}>
-        <div className="container" style={{ maxWidth: '1120px' }}>
-          <div className="section-header fade-in-up" style={{ textAlign: 'center', marginBottom: '20px' }}>
-            <h2 className="section-title" style={{ fontSize: 'clamp(1.3rem, 2.4vw, 1.8rem)', margin: '0 0 8px 0' }}>
-              More country guides
-            </h2>
+              <div className="container" style={{ maxWidth: '1120px' }}>
+                <div className="section-header fade-in-up" style={{ textAlign: 'center', marginBottom: '20px' }}>
+                  <h2 className="section-title" style={{ fontSize: 'clamp(1.3rem, 2.4vw, 1.8rem)', margin: '0 0 8px 0' }}>
+                    Deep dives for {country.name}
+                  </h2>
+                  <p className="section-subtitle" style={{ maxWidth: '680px', margin: '0 auto' }}>
+                    Two focused guides explain the delivery and emergency models in more detail.
+                  </p>
+                </div>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '16px' }}>
+                  <Link
+                    to={`/global/${country.slug}/delivery/`}
+                    style={{
+                      padding: '20px',
+                      borderRadius: '14px',
+                      background: '#f8fafc',
+                      border: '1px solid #e2e8f0',
+                      textDecoration: 'none',
+                      color: 'inherit',
+                    }}
+                  >
+                    <div style={{ fontWeight: 700, color: '#0f172a', marginBottom: '6px' }}>Fuel Delivery</div>
+                    <div style={{ fontSize: '0.94rem', color: '#475569', lineHeight: 1.65 }}>
+                      Metered doorstep delivery, quantities, targets, fees and what to check locally.
+                    </div>
+                  </Link>
+                  <Link
+                    to={`/global/${country.slug}/emergency/`}
+                    style={{
+                      padding: '20px',
+                      borderRadius: '14px',
+                      background: '#f8fafc',
+                      border: '1px solid #e2e8f0',
+                      textDecoration: 'none',
+                      color: 'inherit',
+                    }}
+                  >
+                    <div style={{ fontWeight: 700, color: '#0f172a', marginBottom: '6px' }}>Emergency / Roadside</div>
+                    <div style={{ fontSize: '0.94rem', color: '#475569', lineHeight: 1.65 }}>
+                      The emergency flow, dispatch expectations and what to verify before an emergency.
+                    </div>
+                  </Link>
+                </div>
+              </div>
+            </section>
+
+            <section className="section-padding" style={{ backgroundColor: '#f8fafc' }}>
+              <div className="container" style={{ maxWidth: '1120px' }}>
+                <div className="section-header fade-in-up" style={{ textAlign: 'center', marginBottom: '20px' }}>
+                  <h2 className="section-title" style={{ fontSize: 'clamp(1.3rem, 2.4vw, 1.8rem)', margin: '0 0 8px 0' }}>
+                    More country guides
+                  </h2>
             <p className="section-subtitle" style={{ maxWidth: '640px', margin: '0 auto' }}>
               Keep exploring how the model works in other markets.
             </p>

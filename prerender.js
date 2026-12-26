@@ -437,7 +437,7 @@ function buildCountrySubPageRoute(country, topic) {
           ],
         },
         deepDiveWebPage(path, `${topic.title} in ${country.name}`, topic.description(country)),
-        subPageFaqSchema(path, topic.faqs),
+        subPageFaqSchema(path, topic.faqs(country)),
       ],
     },
   }

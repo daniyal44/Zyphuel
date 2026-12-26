@@ -53,7 +53,7 @@ export default function CountrySubPage() {
                 ],
               },
             },
-            subPageFaqSchema(`/global/${country.slug}/${topicData.slug}/`, topicData.faqs),
+            subPageFaqSchema(`/global/${country.slug}/${topicData.slug}/`, topicData.faqs(country)),
           ],
         }
                   : {
@@ -219,7 +219,7 @@ export default function CountrySubPage() {
             </h2>
           </div>
           <div style={{ display: 'grid', gap: '14px' }}>
-            {topicData.faqs.map((faq) => (
+            {topicData.faqs(country).map((faq) => (
               <details
                 key={faq.q}
                 style={{ background: '#f8fafc', borderRadius: '12px', padding: '16px 20px', border: '1px solid #e2e8f0' }}
