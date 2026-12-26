@@ -332,6 +332,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zyphuel.netlify.app/global/saudi-arabia/blog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/saudi-arabia/blog/fuel-delivery-saudi-model/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/saudi-arabia/blog/generator-diesel-refill-saudi/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/saudi-arabia/blog/app-payments-receipts-saudi/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/saudi-arabia/blog/emergency-fuel-prep-saudi/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/saudi-arabia/blog/fleet-telemetry-reconciliation-saudi/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zyphuel.netlify.app/download/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
