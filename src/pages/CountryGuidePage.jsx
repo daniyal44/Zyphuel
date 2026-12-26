@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 import { useSEO } from '../hooks/useSEO'
 import { GLOBAL_COUNTRIES } from '../data/globalGuides'
+import { getCountryPosts } from '../data/countryPosts'
 import { APP_VERSION } from '../data/appVersion'
 
 const BRAND = 'https://zyphuel.netlify.app'
@@ -76,6 +77,7 @@ export default function CountryGuidePage() {
   }
 
   const others = GLOBAL_COUNTRIES.filter((item) => item.slug !== country.slug)
+  const countryPosts = getCountryPosts(country.slug)
 
   return (
     <div ref={pageRef}>
@@ -277,6 +279,24 @@ export default function CountryGuidePage() {
                       The emergency flow, dispatch expectations and what to verify before an emergency.
                     </div>
                   </Link>
+                  {countryPosts.length > 0 && (
+                    <Link
+                      to={`/global/${country.slug}/blog/`}
+                      style={{
+                        padding: '20px',
+                        borderRadius: '14px',
+                        background: '#f8fafc',
+                        border: '1px solid #e2e8f0',
+                        textDecoration: 'none',
+                        color: 'inherit',
+                      }}
+                    >
+                      <div style={{ fontWeight: 700, color: '#0f172a', marginBottom: '6px' }}>Country blog</div>
+                      <div style={{ fontSize: '0.94rem', color: '#475569', lineHeight: 1.65 }}>
+                        Articles and sub-articles about the fuel delivery model, explained for this market.
+                      </div>
+                    </Link>
+                  )}
                 </div>
               </div>
             </section>

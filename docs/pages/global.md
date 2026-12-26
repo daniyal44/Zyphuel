@@ -42,7 +42,15 @@ back to the country page and hub.
 Countries: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (Gulf), United Kingdom, Ireland,
 Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (Pacific), Germany.
 
-## Business rules that MUST stay accurate
+## Country blog (Phase 3 pilot)
+
+- Index: `/global/{country}/blog/` — lists a country's posts (articles and sub-articles).
+- Post: `/global/{country}/blog/{post}/` — Article schema, breadcrumbs, related posts, CTAs.
+- Data source: `src/data/countryPosts.js` (currently 5 UAE posts: 3 articles + 2 sub-articles).
+- Prerender/sitemap: blog indexes and posts are generated only for countries that have posts,
+  so empty indexes are not published or indexed.
+- To add a country: append posts to `src/data/countryPosts.js`; the country page shows a
+  "Country blog" card automatically when posts exist.
 
 - 5 L minimum / 15 L maximum, +1 L step, chips 5/7/10/12/15.
 - Rs. 300 delivery fee for 5–10 L; 11L=320, 12L=340, 13L=360, 14L=380, 15L=400.

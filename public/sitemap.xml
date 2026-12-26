@@ -296,6 +296,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zyphuel.netlify.app/global/uae/blog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/uae/blog/fuel-delivery-uae-model/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/uae/blog/generator-diesel-refill-uae/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/uae/blog/app-payments-receipts-uae/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/uae/blog/emergency-fuel-prep-uae/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zyphuel.netlify.app/global/uae/blog/fleet-telemetry-reconciliation-uae/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zyphuel.netlify.app/download/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>

@@ -9,6 +9,7 @@ import { SERVICES_DEEP_DIVE, DOWNLOAD_DEEP_DIVE, ORDER_DEEP_DIVE } from './src/d
 import { FUEL_SERVICE_PAGES } from './src/data/seoServicePages.js'
 import { GLOBAL_COUNTRIES, globalFaqSchema } from './src/data/globalGuides.js'
 import { SUB_PAGE_TOPICS, subPageFaqSchema } from './src/data/globalSubPages.js'
+import { getCountryPosts } from './src/data/countryPosts.js'
 import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA, POSTAL_ADDRESS } from './src/data/companyInfo.js'
 import { clipTitle, clipDescription } from './src/utils/seoText.js'
 
@@ -283,6 +284,22 @@ const ROUTE_SOURCE_FILES = {
         ])
       )
     ),
+  ...Object.fromEntries(
+      GLOBAL_COUNTRIES.flatMap((country) => {
+        const posts = getCountryPosts(country.slug)
+        return [
+          ...(posts.length
+            ? [
+                [`/global/${country.slug}/blog/`, ['src/pages/CountryBlogPage.jsx', 'src/data/countryPosts.js', 'src/data/globalGuides.js']],
+              ]
+            : []),
+          ...posts.map((post) => [
+            `/global/${country.slug}/blog/${post.slug}/`,
+            ['src/pages/CountryBlogPage.jsx', 'src/data/countryPosts.js', 'src/data/globalGuides.js'],
+          ]),
+        ]
+      })
+    ),
   '/order/': ['src/pages/OrderPage.jsx', 'src/data/pageDeepDives.js', 'src/components/PageDeepDive.jsx', 'src/utils/officeHours.js'],
   '/contact/': ['src/pages/ContactPage.jsx', 'src/data/companyInfo.js'],
   '/download/': [
@@ -438,6 +455,81 @@ function buildCountrySubPageRoute(country, topic) {
         },
         deepDiveWebPage(path, `${topic.title} in ${country.name}`, topic.description(country)),
         subPageFaqSchema(path, topic.faqs(country)),
+      ],
+    },
+  }
+}
+
+function buildCountryBlogIndexRoute(country) {
+  const path = `/global/${country.slug}/blog/`
+  return {
+    path,
+    outFile: `dist${path}index.html`,
+    title: `${country.name} Blog | Zyphuel`,
+    description: `Articles and sub-articles about Zyphuel’s fuel delivery model, explained for readers in ${country.name}. Operations in Lahore, Pakistan.`,
+    keywords: `${country.name} fuel delivery blog, Zyphuel ${country.shortName}, fuel delivery guide, generator diesel`,
+    canonical: `${DOMAIN}${path}`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
+    ogType: 'website',
+    schema: {
+      '@graph': [
+        WEBSITE_SCHEMA,
+        ORGANIZATION_SCHEMA,
+        LOCAL_BUSINESS_SCHEMA,
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${DOMAIN}${path}#breadcrumb`,
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+            { '@type': 'ListItem', position: 2, name: 'Global Guides', item: `${DOMAIN}/global/` },
+            { '@type': 'ListItem', position: 3, name: country.name, item: `${DOMAIN}/global/${country.slug}/` },
+            { '@type': 'ListItem', position: 4, name: 'Blog', item: `${DOMAIN}${path}` },
+          ],
+        },
+        deepDiveWebPage(path, `${country.name} Blog`, `Articles and sub-articles about Zyphuel’s fuel delivery model for readers in ${country.name}. Operations are in Lahore, Pakistan.`),
+      ],
+    },
+  }
+}
+
+function buildCountryPostRoute(country, post) {
+  const path = `/global/${country.slug}/blog/${post.slug}/`
+  return {
+    path,
+    outFile: `dist${path}index.html`,
+    title: `${post.title} | Zyphuel`,
+    description: post.excerpt,
+    keywords: `${post.title}, Zyphuel ${country.shortName}, fuel delivery, generator diesel`,
+    canonical: `${DOMAIN}${path}`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
+    ogType: 'article',
+    schema: {
+      '@graph': [
+        WEBSITE_SCHEMA,
+        ORGANIZATION_SCHEMA,
+        LOCAL_BUSINESS_SCHEMA,
+        {
+          '@type': 'Article',
+          '@id': `${DOMAIN}${path}#article`,
+          url: `${DOMAIN}${path}`,
+          headline: post.title,
+          description: post.excerpt,
+          dateModified: post.dateModified,
+          inLanguage: 'en',
+          author: { '@type': 'Organization', name: 'Zyphuel' },
+          publisher: { '@id': `${DOMAIN}/#organization` },
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${DOMAIN}${path}#breadcrumb`,
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+            { '@type': 'ListItem', position: 2, name: 'Global Guides', item: `${DOMAIN}/global/` },
+            { '@type': 'ListItem', position: 3, name: country.name, item: `${DOMAIN}/global/${country.slug}/` },
+            { '@type': 'ListItem', position: 4, name: 'Blog', item: `${DOMAIN}/global/${country.slug}/blog/` },
+            { '@type': 'ListItem', position: 5, name: post.title, item: `${DOMAIN}${path}` },
+          ],
+        },
       ],
     },
   }
@@ -857,8 +949,15 @@ const ROUTES = [
             },
             ...GLOBAL_COUNTRIES.map(buildCountryGuideRoute),
               ...GLOBAL_COUNTRIES.flatMap((country) => SUB_PAGE_TOPICS.map((topic) => buildCountrySubPageRoute(country, topic))),
-              {
-                path: '/download/',
+                ...GLOBAL_COUNTRIES.flatMap((country) => {
+                                  const posts = getCountryPosts(country.slug)
+                                  return [
+                                    ...(posts.length ? [buildCountryBlogIndexRoute(country)] : []),
+                                    ...posts.map((post) => buildCountryPostRoute(country, post)),
+                                  ]
+                                }),
+                {
+                  path: '/download/',
     outFile: 'dist/download/index.html',
     title: 'Download Zyphuel APK | Doorstep Fuel App for Android',
     description: `Official Zyphuel Android APK v${APP_VERSION} (${APP_SIZE}, Android ${MIN_ANDROID}): live tracking, 45-minute dispatch and fuel price alerts.`,
