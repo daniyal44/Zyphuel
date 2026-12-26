@@ -28,7 +28,7 @@
      1. **Muhammad Daniyal**: Founder & Leading Web Developer of Zyphuel.
      2. **Adil Farooq**: Zyphuel Sales Manager.
      3. **Zyphuel Executive Team**: Mobile Energy Logistics.
-     4. **Zyphuel QR Code**: Mobile Application v2.6.4.0.0.34 (dynamically linked to `APP_VERSION`).
+     4. **Zyphuel QR Code**: Mobile Application v2.6.4.0.0.508 (Build 260400508, 42.0 MB, dynamically linked to `APP_VERSION`).
      5. **Accurate Measurement**: Calibrated Fuel Tanker & Flow Meter.
      6. **Rider Identity**: HAZMAT Certified Safety Uniform.
 4. **Our Story & Engineering Ethos**:
