@@ -325,6 +325,307 @@ export const GLOBAL_COUNTRIES = [
       'Verify licensing, insurance and local fuel-delivery rules.',
     ],
   },
+  {
+    slug: 'qatar',
+    name: 'Qatar',
+    shortName: 'Qatar',
+    region: 'Gulf',
+    flag: '🇶🇦',
+    intro:
+      'A high-income, expat-heavy market with strong mobile-wallet use and a fuel retail sector led by licensed suppliers. This guide explains Zyphuel’s model so international readers can compare it honestly.',
+    language: 'Arabic and English are widely used; the Zyphuel website and app are in English.',
+    payments: 'Card and mobile wallet payments are common; cash is accepted in many places.',
+    appNote: 'The Android app and web order flow are built for Pakistan/Lahore orders.',
+    features: [
+      {
+        title: 'Doorstep fuel delivery',
+        text: 'Zyphuel delivers metered petrol or diesel to the door, 5–15 L per order, with a QR/barcode invoice. Fuel retail in Qatar is supplier-led and regulated — check operator licensing, insurance and logistics before relying on any doorstep provider.',
+      },
+      {
+        title: 'Emergency / roadside delivery',
+        text: 'Emergency top-ups follow the same metered model where a dispatch unit can reach you. Roadside-assistance cover, insurer positions and road rules differ — verify them before an emergency.',
+      },
+      {
+        title: 'Automated / telemetered fleet delivery',
+        text: 'Fleet orders can be metered, tracked and invoiced. Align that with local fuel-tax, reporting and safety requirements.',
+      },
+      {
+        title: 'Generator refueling',
+        text: 'Standby-generator diesel refills use the 5–15 L per-order model. Outside Pakistan, check grade, storage, ventilation and any local refueling permits.',
+      },
+      {
+        title: 'App and web ordering',
+        text: `Order via the web or the Android app (current build v${APP_VERSION}); both target Lahore/Pakistan. Outside Pakistan, use them for information first and contact us.`,
+      },
+      {
+        title: 'Payments, receipts and support',
+        text: 'Pakistan supports cash on delivery or JazzCash, Easypaisa, NayaPay and Raast transfers with a QR/barcode invoice. Local payment, tax and receipt norms differ — confirm with the provider.',
+      },
+    ],
+    checklist: [
+      'Confirm fuel grade and vehicle/generator fit.',
+      'Check quantity (5–15 L) and the exact address.',
+      'Verify operator licensing, insurance and transport rules.',
+    ],
+  },
+  {
+    slug: 'kuwait',
+    name: 'Kuwait',
+    shortName: 'Kuwait',
+    region: 'Gulf',
+    flag: '🇰🇼',
+    intro:
+      'A high-income market with a large expatriate workforce and a licensed, supplier-led fuel sector. This guide sets out Zyphuel’s model for an international audience.',
+    language: 'Arabic and English are widely used; the Zyphuel website and app are in English.',
+    payments: 'Card and mobile wallet payments are common; cash is accepted in many places.',
+    appNote: 'The Android app and web order flow are built for Pakistan/Lahore orders.',
+    features: [
+      {
+        title: 'Doorstep fuel delivery',
+        text: 'Zyphuel’s model is metered fuel at the door, 5–15 L per order, with a QR/barcode invoice. Kuwait’s fuel market is licensed and supplier-led — check licensing, insurance and carrier rules.',
+      },
+      {
+        title: 'Emergency / roadside delivery',
+        text: 'Emergency top-ups depend on the nearest dispatch unit. Roadside-assistance cover, insurance and road rules vary — verify them before you need them.',
+      },
+      {
+        title: 'Automated / telemetered fleet delivery',
+        text: 'Fleet deliveries can be metered and tracked with invoices. Reconcile that with local fuel-tax, reporting and safety obligations.',
+      },
+      {
+        title: 'Generator refueling',
+        text: 'Standby-generator diesel refills follow the 5–15 L per-order model. Outside Pakistan, check grade, storage, ventilation and local refueling rules.',
+      },
+      {
+        title: 'App and web ordering',
+        text: `Order on the web or the Android app (current build v${APP_VERSION}); both are built for Lahore/Pakistan. Outside Pakistan, treat them as information and contact us first.`,
+      },
+      {
+        title: 'Payments, receipts and support',
+        text: 'Pakistan offers cash on delivery or JazzCash, Easypaisa, NayaPay and Raast transfers with a QR/barcode invoice. Local payment and receipt norms differ — confirm locally.',
+      },
+    ],
+    checklist: [
+      'Confirm fuel grade and vehicle/generator requirement.',
+      'Check quantity (5–15 L) and delivery address.',
+      'Verify licensing, insurance and transport rules.',
+    ],
+  },
+  {
+    slug: 'oman',
+    name: 'Oman',
+    shortName: 'Oman',
+    region: 'Gulf',
+    flag: '🇴🇲',
+    intro:
+      'A growing economy with a mixed expat population and a licensed fuel retail sector. This guide helps international readers understand Zyphuel’s model and what to compare locally.',
+    language: 'Arabic and English are widely used; the Zyphuel website and app are in English.',
+    payments: 'Card and mobile wallet payments are common; cash is accepted in many places.',
+    appNote: 'The Android app and web order flow are built for Pakistan/Lahore orders.',
+    features: [
+      {
+        title: 'Doorstep fuel delivery',
+        text: 'Zyphuel delivers metered petrol or diesel to the door, 5–15 L per order, with a QR/barcode invoice. Oman’s fuel retail is licensed and supplier-led — check operator licensing, insurance and logistics.',
+      },
+      {
+        title: 'Emergency / roadside delivery',
+        text: 'Emergency top-ups depend on the nearest dispatch unit. Roadside-assistance cover, insurance and local road rules differ — verify before an emergency.',
+      },
+      {
+        title: 'Automated / telemetered fleet delivery',
+        text: 'Fleet orders can be metered, tracked and invoiced. Align that with local fuel-tax, reporting and safety requirements.',
+      },
+      {
+        title: 'Generator refueling',
+        text: 'Standby-generator diesel refills use the 5–15 L per-order model. Outside Pakistan, check grade, storage, ventilation and local refueling/permit rules.',
+      },
+      {
+        title: 'App and web ordering',
+        text: `Order via the web or the Android app (current build v${APP_VERSION}); both target Lahore/Pakistan. Outside Pakistan, use them for information and contact us.`,
+      },
+      {
+        title: 'Payments, receipts and support',
+        text: 'Pakistan supports cash on delivery or JazzCash, Easypaisa, NayaPay and Raast transfers with a QR/barcode invoice. Local payment, tax and receipt norms differ — confirm locally.',
+      },
+    ],
+    checklist: [
+      'Confirm fuel grade and vehicle/generator fit.',
+      'Check quantity (5–15 L) and the exact address.',
+      'Verify licensing, insurance and transport rules.',
+    ],
+  },
+  {
+    slug: 'bahrain',
+    name: 'Bahrain',
+    shortName: 'Bahrain',
+    region: 'Gulf',
+    flag: '🇧🇭',
+    intro:
+      'A small, densely populated island market with a large expatriate community and a licensed fuel sector. This guide explains Zyphuel’s model for international comparison.',
+    language: 'Arabic and English are widely used; the Zyphuel website and app are in English.',
+    payments: 'Card and mobile wallet payments are common; cash is accepted in many places.',
+    appNote: 'The Android app and web order flow are built for Pakistan/Lahore orders.',
+    features: [
+      {
+        title: 'Doorstep fuel delivery',
+        text: 'Zyphuel’s model is metered fuel at the door, 5–15 L per order, with a QR/barcode invoice. Bahrain’s fuel retail is licensed and supplier-led — check licensing, insurance and transport rules.',
+      },
+      {
+        title: 'Emergency / roadside delivery',
+        text: 'Emergency top-ups depend on the nearest dispatch unit. Roadside-assistance cover, insurance and island road/ferry logistics differ — verify them first.',
+      },
+      {
+        title: 'Automated / telemetered fleet delivery',
+        text: 'Fleet deliveries can be metered and tracked with invoices. Reconcile that with local fuel-tax, reporting and safety requirements.',
+      },
+      {
+        title: 'Generator refueling',
+        text: 'Standby-generator diesel refills follow the 5–15 L per-order model. Outside Pakistan, check grade, storage, ventilation and local refueling rules.',
+      },
+      {
+        title: 'App and web ordering',
+        text: `Order via the web or the Android app (current build v${APP_VERSION}); both are built for Lahore/Pakistan. Outside Pakistan, treat them as information and contact us.`,
+      },
+      {
+        title: 'Payments, receipts and support',
+        text: 'Pakistan offers cash on delivery or JazzCash, Easypaisa, NayaPay and Raast transfers with a QR/barcode invoice. Local payment and receipt norms differ — confirm with the provider.',
+      },
+    ],
+    checklist: [
+      'Confirm fuel grade and vehicle/generator fit.',
+      'Check quantity (5–15 L) and the exact address.',
+      'Verify licensing, insurance and transport/ferry rules.',
+    ],
+  },
+  {
+    slug: 'ireland',
+    name: 'Ireland',
+    shortName: 'Ireland',
+    region: 'Europe',
+    flag: '🇮🇪',
+    intro:
+      'A small, English-speaking market with strong card payments and a forecourt-led fuel retail sector. This guide explains Zyphuel’s model for an international audience.',
+    language: 'English is the default; the Zyphuel website and app are in English.',
+    payments: 'Contactless cards and mobile wallets are standard; cash is accepted in many places.',
+    appNote: 'The Android app and web order flow are built for Pakistan/Lahore orders.',
+    features: [
+      {
+        title: 'Doorstep fuel delivery',
+        text: 'Zyphuel delivers metered petrol or diesel to the door, 5–15 L per order, with a QR/barcode invoice. Irish fuel retail is forecourt-led and delivery is a specialist, regulated activity — check licensing and insurance.',
+      },
+      {
+        title: 'Emergency / roadside delivery',
+        text: 'Emergency top-ups depend on the nearest dispatch unit. Roadside-assistance cover, insurance and local emergency rules differ — verify before an emergency.',
+      },
+      {
+        title: 'Automated / telemetered fleet delivery',
+        text: 'Fleet orders can be metered and tracked with invoices. Align that with Irish fuel-tax, reporting and safety requirements.',
+      },
+      {
+        title: 'Generator refueling',
+        text: 'Standby-generator diesel refills use the 5–15 L per-order model. Outside Pakistan, check grade, storage, ventilation and local refueling rules.',
+      },
+      {
+        title: 'App and web ordering',
+        text: `Order on the web or the Android app (current build v${APP_VERSION}); both target Lahore/Pakistan. Outside Pakistan, use them for information first and contact us.`,
+      },
+      {
+        title: 'Payments, receipts and support',
+        text: 'Pakistan supports cash on delivery or JazzCash, Easypaisa, NayaPay and Raast transfers with a QR/barcode invoice. Irish payment, tax and receipt norms differ — confirm locally.',
+      },
+    ],
+    checklist: [
+      'Confirm fuel grade and vehicle/generator fit.',
+      'Check quantity (5–15 L) and delivery address.',
+      'Verify operator licensing, insurance and local rules.',
+    ],
+  },
+  {
+    slug: 'netherlands',
+    name: 'Netherlands',
+    shortName: 'Netherlands',
+    region: 'Europe',
+    flag: '🇳🇱',
+    intro:
+      'A dense, highly connected market with strong card/SEPA payment habits and strict environmental and safety rules. This guide sets out Zyphuel’s model for international comparison.',
+    language: 'Dutch and English are widely used; the Zyphuel website and app are in English.',
+    payments: 'Card and SEPA/online transfers are common; mobile wallets are used; cash is accepted in some places.',
+    appNote: 'The Android app and web order flow are built for Pakistan/Lahore orders.',
+    features: [
+      {
+        title: 'Doorstep fuel delivery',
+        text: 'Zyphuel’s model is metered fuel at the door, 5–15 L per order, with a QR/barcode invoice. Dutch fuel delivery is tightly regulated — check operator licensing, insurance and vehicle/transport rules.',
+      },
+      {
+        title: 'Emergency / roadside delivery',
+        text: 'Emergency top-ups depend on the nearest dispatch unit. Roadside-assistance cover, insurance and local emergency rules differ — verify them first.',
+      },
+      {
+        title: 'Automated / telemetered fleet delivery',
+        text: 'Fleet deliveries can be metered and tracked with invoices. Align that with Dutch fuel-tax, reporting and safety obligations.',
+      },
+      {
+        title: 'Generator refueling',
+        text: 'Standby-generator diesel refills follow the 5–15 L per-order model. Outside Pakistan, check grade, storage, ventilation and local refueling/permit rules.',
+      },
+      {
+        title: 'App and web ordering',
+        text: `Order via the web or the Android app (current build v${APP_VERSION}); both target Lahore/Pakistan. Outside Pakistan, use them for information and contact us.`,
+      },
+      {
+        title: 'Payments, receipts and support',
+        text: 'Pakistan offers cash on delivery or JazzCash, Easypaisa, NayaPay and Raast transfers with a QR/barcode invoice. Dutch payment, tax and receipt norms differ — confirm locally.',
+      },
+    ],
+    checklist: [
+      'Confirm fuel grade and vehicle/generator fit.',
+      'Check quantity (5–15 L) and the exact address.',
+      'Verify licensing, insurance and local fuel-delivery rules.',
+    ],
+  },
+  {
+    slug: 'new-zealand',
+    name: 'New Zealand',
+    shortName: 'New Zealand',
+    region: 'Pacific',
+    flag: '🇳🇿',
+    intro:
+      'A geographically dispersed market with strong card payments and a forecourt-led fuel sector. This guide helps international readers understand Zyphuel’s model and what to compare locally.',
+    language: 'English is the default; the Zyphuel website and app are in English.',
+    payments: 'Cards and mobile wallets are common; cash is accepted in many places.',
+    appNote: 'The Android app and web order flow are built for Pakistan/Lahore orders.',
+    features: [
+      {
+        title: 'Doorstep fuel delivery',
+        text: 'Zyphuel delivers metered petrol or diesel to the door, 5–15 L per order, with a QR/barcode invoice. NZ fuel retail is forecourt-led and delivery is regulated — check licensing, insurance and transport rules.',
+      },
+      {
+        title: 'Emergency / roadside delivery',
+        text: 'Emergency top-ups depend on the nearest dispatch unit. Roadside-assistance cover, insurance and local road/weather rules differ — verify before an emergency.',
+      },
+      {
+        title: 'Automated / telemetered fleet delivery',
+        text: 'Fleet orders can be metered, tracked and invoiced. Reconcile that with local fuel-tax, reporting and safety requirements.',
+      },
+      {
+        title: 'Generator refueling',
+        text: 'Standby-generator diesel refills use the 5–15 L per-order model. Outside Pakistan, check grade, storage, ventilation and local refueling rules.',
+      },
+      {
+        title: 'App and web ordering',
+        text: `Order on the web or the Android app (current build v${APP_VERSION}); both are built for Lahore/Pakistan. Outside Pakistan, treat them as information and contact us first.`,
+      },
+      {
+        title: 'Payments, receipts and support',
+        text: 'Pakistan supports cash on delivery or JazzCash, Easypaisa, NayaPay and Raast transfers with a QR/barcode invoice. Local payment, tax and receipt norms differ — confirm with the provider.',
+      },
+    ],
+    checklist: [
+      'Confirm fuel grade and vehicle/generator fit.',
+      'Check quantity (5–15 L) and the exact address.',
+      'Verify licensing, insurance and regional transport rules.',
+    ],
+  },
 ]
 
 export const GLOBAL_FAQS = [

@@ -29,7 +29,7 @@ Seven country guides, each with:
 - A "before you rely on any fuel-delivery service" checklist
 - A disclaimer that operations are in Lahore, Pakistan
 
-Countries: UAE, Saudi Arabia, United Kingdom, United States, Canada, Australia, Germany.
+Countries: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (Gulf), United Kingdom, Ireland, Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (Pacific).
 
 ## Business rules that MUST stay accurate
 
