@@ -486,7 +486,7 @@ ${form.message.trim()}`
               icon: 'fa-truck-fast',
               title: 'A dispatch slot is scheduled',
               desc: 'Every doorstep order is scheduled inside the single within-45-minute delivery window. There is no priority tier and no express surcharge.',
-              meta: 'Within 45 mins · 8 AM–10 PM PKT'
+              meta: 'Within 45 mins · 10 PM–8 AM PKT cutoff'
             },
             {
               short: 'WhatsApp confirmation',

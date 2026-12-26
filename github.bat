@@ -1,189 +1,241 @@
 @echo off
-setlocal enabledelayedexpansion
-title Zyphuel Web Direct Push to GitHub
+setlocal EnableExtensions EnableDelayedExpansion
+set "GIT_TERMINAL_PROMPT=0"
+title Zyphuel Web Push to GitHub
+
+:: Always work from the folder that contains this script.
+cd /d "%~dp0"
 
 set "OUTPUT_FILE=github_push_log.txt"
+set "REMOTE_NAME=origin"
+set "TARGET_BRANCH=main"
+set "DRY_RUN=0"
+if /i "%~1"=="--dry-run" set "DRY_RUN=1"
+if /i "%~1"=="/dry-run" set "DRY_RUN=1"
+
+set "EXIT_CODE=0"
+set "HAS_CHANGES=0"
+set "REMOTE_AHEAD=0"
+set "LOCAL_AHEAD=0"
 
 echo ==============================================================
-echo          ZYPHUEL WEB 1-CLICK GIT DIRECT PUSH TO GITHUB
+echo          ZYPHUEL WEB 1-CLICK PUSH TO GITHUB
 echo ==============================================================
 echo.
 
-:: Log output to file as well as console
-echo [%TIME%] Script started >> "%OUTPUT_FILE%"
+call :log "Script started (dry-run=%DRY_RUN%)"
 
-:: 1. Non-interactive Git environment (Never hang waiting for vim/editor)
-:: Disable auto-editor to prevent hanging
-set "GIT_EDITOR="
-set "GIT_MERGE_AUTOEDIT=no"
-set "GIT_SEQUENCE_EDITOR="
-
-:: 2. Verify Git availability
 where git >nul 2>nul
-if !ERRORLEVEL! neq 0 (
-    echo [ERROR] Git is not installed or not in system PATH.
-    echo.
-    pause
-    endlocal
-    exit /b 1
-)
-echo [%TIME%] Git verified >> "%OUTPUT_FILE%"
-
-:: 3. Verify git repository
-git rev-parse --is-inside-work-tree >nul 2>nul
-if !ERRORLEVEL! neq 0 (
-    echo [ERROR] Current folder is not a Git repository.
-    echo.
-    pause
-    exit /b 1
-)
-
-:: 4. Remove stale lock files if any exist
-:: Use cd to ensure proper path handling for lock file deletion
-if exist "%CD%\.git\index.lock" del /f /q "%CD%\.git\index.lock" >nul 2>nul
-if exist "%CD%\.git\HEAD.lock" del /f /q "%CD%\.git\HEAD.lock" >nul 2>nul
-if exist "%CD%\.git\refs\heads\main.lock" del /f /q "%CD%\.git\refs\heads\main.lock" >nul 2>nul
-if exist "%CD%\.git\refs\remotes\origin\main.lock" del /f /q "%CD%\.git\refs\remotes\origin\main.lock" >nul 2>nul
-if exist "%CD%\.git\config.lock" del /f /q "%CD%\.git\config.lock" >nul 2>nul
-
-:: 5. Auto-recover from any stuck rebase or merge from earlier interruptions
-:: Handle incomplete rebase
-if exist ".gitebase-merge" (
-    echo [!] Incomplete rebase detected. Aborting...
-    git rebase --abort 2>nul
-)
-:: Handle incomplete rebase-apply
-if exist ".gitebase-apply" (
-    echo [!] Incomplete rebase-apply detected. Aborting...
-    git rebase --abort 2>nul
-)
-:: Handle incomplete merge
-if exist ".git\MERGE_HEAD" (
-    echo [!] Incomplete merge detected. Aborting...
-    git merge --abort 2>nul
-)
-
-:: 6. Detect current active branch
-set "CURRENT_BRANCH="
-for /f "delims=" %%i in ('git branch --show-current 2^>nul') do set "CURRENT_BRANCH=%%i"
-if errorlevel 1 set "CURRENT_BRANCH="
-if "%CURRENT_BRANCH%"=="" (
-    for /f "delims=" %%i in ('git rev-parse --abbrev-ref HEAD 2^>nul') do set "CURRENT_BRANCH=%%i"
-)
-if /i "%CURRENT_BRANCH%"=="HEAD" set "CURRENT_BRANCH=main"
-if "%CURRENT_BRANCH%"=="" set "CURRENT_BRANCH=main"
-
-:: If detached HEAD, switch back to the target branch
-git rev-parse --abbrev-ref HEAD 2>nul | findstr /i "^HEAD$" >nul
 if errorlevel 1 (
-    echo [i] On branch %CURRENT_BRANCH%.
-) else (
-    echo [i] HEAD was detached. Switching to %CURRENT_BRANCH%...
-    git checkout %CURRENT_BRANCH% >nul 2>&1
+    call :log "[ERROR] Git is not installed or not in PATH."
+    set "EXIT_CODE=1"
+    goto :cleanup
 )
 
-echo [i] Repository    : %CD%
-echo [i] Target Branch : %CURRENT_BRANCH%
-echo.
+git rev-parse --is-inside-work-tree >nul 2>nul
+if errorlevel 1 (
+    call :log "[ERROR] Current folder is not a Git repository."
+    set "EXIT_CODE=1"
+    goto :cleanup
+)
 
-:: 7. Fetch remote updates first (in case GitHub Actions bot added daily rates)
-echo [1/4] Checking remote status (fetching origin/%CURRENT_BRANCH%)...
-git fetch origin %CURRENT_BRANCH% >nul 2>&1
+:: Lock files are checked below. They are never deleted while another operation may use them.
+if exist "%CD%\.git\index.lock" (
+    call :log "[ERROR] .git\index.lock exists. Remove it only if no Git operation is running."
+    set "EXIT_CODE=1"
+    goto :cleanup
+)
+if exist "%CD%\.git\HEAD.lock" (
+    call :log "[ERROR] .git\HEAD.lock exists. Resolve it before pushing."
+    set "EXIT_CODE=1"
+    goto :cleanup
+)
 
-:: 8. Stage all modified and new files
-echo [2/4] Staging all files (git add -A)...
-git add -A
+:: Recover from an interrupted rebase/merge only when it is safe to abort.
+if exist "%CD%\.git\rebase-merge" (
+    call :log "[!] Incomplete rebase detected. Aborting it..."
+    git rebase --abort >nul 2>&1
+)
+if exist "%CD%\.git\rebase-apply" (
+    call :log "[!] Incomplete rebase-apply detected. Aborting it..."
+    git rebase --abort >nul 2>&1
+)
+if exist "%CD%\.git\MERGE_HEAD" (
+    call :log "[!] Incomplete merge detected. Aborting it..."
+    git merge --abort >nul 2>&1
+)
 
-:: 9. Commit changes if any exist
-echo [3/4] Checking for changes to commit...
-git diff --staged --quiet
-if !ERRORLEVEL! neq 0 (
-    set "CUSTOM_MSG=%~1"
-    if not "!CUSTOM_MSG!"=="" (
-        set "COMMIT_MSG=!CUSTOM_MSG!"
-    ) else (
-        set "COMMIT_MSG=feat(update): automated 1-click push on %DATE% at %TIME%"
+:: The requested target is main. Switch safely when needed.
+for /f "usebackq delims=" %%b in (`git symbolic-ref --short -q HEAD`) do set "CURRENT_BRANCH=%%b"
+if not defined CURRENT_BRANCH set "CURRENT_BRANCH=HEAD"
+if /i "%CURRENT_BRANCH%"=="HEAD" (
+    call :log "[i] HEAD is detached; switching to %TARGET_BRANCH%..."
+    git switch "%TARGET_BRANCH%" >nul 2>&1
+    if errorlevel 1 git checkout "%TARGET_BRANCH%" >nul 2>&1
+    if errorlevel 1 (
+        call :log "[ERROR] Could not switch to %TARGET_BRANCH%. Commit or stash your work first."
+        set "EXIT_CODE=1"
+        goto :cleanup
     )
-    git commit -m "!COMMIT_MSG!"
-    echo [OK] Changes committed successfully.
-) else (
-    echo [i] No new uncommitted changes detected.
 )
-echo.
-
-:: 10. Push to GitHub
-echo [4/4] Pushing to GitHub (origin/%CURRENT_BRANCH%)..
-:: Check if branch is tracking remote
-set "HAS_TRACKING=0"
-git branch -vv 2>nul | findstr /i "%CURRENT_BRANCH%.*\[origin/%CURRENT_BRANCH%" >nul
-if !ERRORLEVEL! equ 0 set "HAS_TRACKING=1"
-
-if %HAS_TRACKING% equ 0 (
-    echo [i] Setting upstream tracking for %CURRENT_BRANCH%...
-    git push -u origin %CURRENT_BRANCH% >nul 2>&1
-) else (
-    git push origin %CURRENT_BRANCH% >nul 2>&1
+if /i not "%CURRENT_BRANCH%"=="%TARGET_BRANCH%" (
+    call :log "[i] Current branch is %CURRENT_BRANCH%; switching to %TARGET_BRANCH%..."
+    git switch "%TARGET_BRANCH%" >nul 2>&1
+    if errorlevel 1 git checkout "%TARGET_BRANCH%" >nul 2>&1
+    if errorlevel 1 (
+        call :log "[ERROR] Could not switch to %TARGET_BRANCH%. Commit or stash your work first."
+        set "EXIT_CODE=1"
+        goto :cleanup
+    )
 )
 
-if !ERRORLEVEL! equ 0 (
-    goto :push_success
+call :log "[i] Repository : %CD%"
+call :log "[i] Target     : %TARGET_BRANCH%"
+
+:: Fetch first so the ahead/behind check is meaningful.
+call :log "[1/5] Fetching %REMOTE_NAME%/%TARGET_BRANCH%..."
+git fetch "%REMOTE_NAME%" "%TARGET_BRANCH%"
+if errorlevel 1 (
+    call :log "[ERROR] Fetch failed. Check your network or GitHub access."
+    set "EXIT_CODE=1"
+    goto :cleanup
+)
+
+:: Stage changes (skip staging entirely in dry-run mode).
+call :log "[2/5] Checking working tree..."
+if "%DRY_RUN%"=="1" (
+    git diff --quiet || set "HAS_CHANGES=1"
+    git diff --cached --quiet || set "HAS_CHANGES=1"
+    set "UNTRACKED="
+        for /f "usebackq delims=" %%u in (`git ls-files --others --exclude-standard`) do (
+            if /i not "%%u"=="nul" set "UNTRACKED=1"
+        )
+        if defined UNTRACKED set "HAS_CHANGES=1"
 ) else (
-    echo.
-    echo [!] Push failed - checking if remote has newer commits...
-    echo [%TIME%] Push failed, checking remote >> "%OUTPUT_FILE%"
-    :: Fetch and check if we need to pull first
-    git fetch origin %CURRENT_BRANCH% >nul 2>&1
-    git rev-list --count HEAD..origin/%CURRENT_BRANCH% >nul 2>&1
-    if !ERRORLEVEL! equ 0 (
-        set "REMOTE_AHEAD=0"
-        for /f "delims=" %%i in ('git rev-list --count HEAD..origin/%CURRENT_BRANCH% 2^>nul') do set "REMOTE_AHEAD=%%i"
-        if "%REMOTE_AHEAD%" gtr "0" (
-            echo [!] Remote has %REMOTE_AHEAD% newer commit(s). Pulling first...
-            echo [%TIME%] Pulling remote changes >> "%OUTPUT_FILE%"
-            git pull --no-rebase origin %CURRENT_BRANCH% >nul 2>&1
-            if !ERRORLEVEL! equ 0 (
-                echo [i] Pulled remote changes. Pushing again...
-                echo [%TIME%] Pushing after pull >> "%OUTPUT_FILE%"
-                git push origin %CURRENT_BRANCH% >nul 2>&1
-                if !ERRORLEVEL! equ 0 goto :push_success_synced
+    :: Stage tracked modifications/deletions first, then add untracked files
+    :: individually. This avoids git add -A failing on Windows reserved-name
+    :: artifacts such as a stray "nul" file.
+    git add -u
+    if errorlevel 1 (
+        call :log "[ERROR] Staging tracked changes failed. Check file permissions."
+        set "EXIT_CODE=1"
+        goto :cleanup
+    )
+    for /f "usebackq delims=" %%f in (`git ls-files --others --exclude-standard`) do (
+            if /i not "%%f"=="nul" (
+                git add -- "%%f"
+                if errorlevel 1 (
+                    call :log "[ERROR] Could not stage untracked file: %%f"
+                    set "EXIT_CODE=1"
+                    goto :cleanup
+                )
             )
         )
+        git diff --staged --quiet || set "HAS_CHANGES=1"
+)
+
+if "%HAS_CHANGES%"=="1" (
+    if "%DRY_RUN%"=="1" (
+        call :log "[DRY RUN] Would commit working-tree changes."
+    ) else (
+        set "COMMIT_MSG=feat(update): automated 1-click push on %DATE% at %TIME%"
+                set "CUSTOM_MSG=%~1"
+                if /i "!CUSTOM_MSG!"=="--dry-run" set "CUSTOM_MSG="
+                if /i "!CUSTOM_MSG!"=="/dry-run" set "CUSTOM_MSG="
+                if defined CUSTOM_MSG set "COMMIT_MSG=!CUSTOM_MSG!"
+                call :log "[3/5] Committing: !COMMIT_MSG!"
+                git commit -m "!COMMIT_MSG!"
+        if errorlevel 1 (
+            call :log "[ERROR] Commit failed. Check git config user.name/user.email and any merge state."
+            set "EXIT_CODE=1"
+            goto :cleanup
+        )
     )
-    echo.
-    echo ==============================================================
-    echo  [ERROR] Push failed. Please check your internet or GitHub access.
-    echo ==============================================================
-    echo [%TIME%] Push failed completely >> "%OUTPUT_FILE%"
-    goto :push_end
+) else (
+    call :log "[i] No new changes to commit."
+)
+
+:: Compare local and remote before deciding whether a merge is required.
+for /f "usebackq delims=" %%c in (`git rev-list --count HEAD.."%REMOTE_NAME%/%TARGET_BRANCH%" 2^>nul`) do set "REMOTE_AHEAD=%%c"
+for /f "usebackq delims=" %%c in (`git rev-list --count "%REMOTE_NAME%/%TARGET_BRANCH%"..HEAD 2^>nul`) do set "LOCAL_AHEAD=%%c"
+if not defined REMOTE_AHEAD set "REMOTE_AHEAD=0"
+if not defined LOCAL_AHEAD set "LOCAL_AHEAD=0"
+call :log "[i] Local-only commits: %LOCAL_AHEAD% / remote-only commits: %REMOTE_AHEAD%."
+
+if "%REMOTE_AHEAD%" gtr "0" (
+    call :log "[i] Remote is %REMOTE_AHEAD% commit(s) ahead; integrating before push..."
+    if "%DRY_RUN%"=="1" (
+        call :log "[DRY RUN] Would merge %REMOTE_NAME%/%TARGET_BRANCH% into %TARGET_BRANCH%."
+    ) else (
+        git merge --no-edit "%REMOTE_NAME%/%TARGET_BRANCH%"
+        if errorlevel 1 (
+            call :log "[ERROR] Merge failed. Resolve the conflicts, then run the script again."
+            git merge --abort >nul 2>&1
+            set "EXIT_CODE=1"
+            goto :cleanup
+        )
+    )
+) else (
+    call :log "[i] No remote commits to merge."
+)
+
+if "%DRY_RUN%"=="1" (
+    call :log "[DRY RUN] Would push %TARGET_BRANCH% to %REMOTE_NAME%/%TARGET_BRANCH%."
+    set "EXIT_CODE=0"
+    goto :cleanup
+)
+
+call :log "[4/5] Pushing %TARGET_BRANCH%..."
+git push "%REMOTE_NAME%" "%TARGET_BRANCH%"
+if errorlevel 1 (
+    call :log "[!] Push rejected. Checking whether the remote moved..."
+    git fetch "%REMOTE_NAME%" "%TARGET_BRANCH%"
+    for /f "usebackq delims=" %%c in (`git rev-list --count HEAD.."%REMOTE_NAME%/%TARGET_BRANCH%" 2^>nul`) do set "REMOTE_AHEAD=%%c"
+    if not defined REMOTE_AHEAD set "REMOTE_AHEAD=0"
+    if "%REMOTE_AHEAD%" gtr "0" (
+        call :log "[i] Remote moved; merging and retrying once..."
+        git merge --no-edit "%REMOTE_NAME%/%TARGET_BRANCH%"
+        if errorlevel 1 (
+            call :log "[ERROR] Merge during push retry failed. Resolve conflicts manually."
+            git merge --abort >nul 2>&1
+            set "EXIT_CODE=1"
+            goto :cleanup
+        )
+        git push "%REMOTE_NAME%" "%TARGET_BRANCH%"
+        if errorlevel 1 (
+            call :log "[ERROR] Push still failed after retry. Check permissions, protected-branch rules and network."
+            set "EXIT_CODE=1"
+            goto :cleanup
+        )
+    ) else (
+        call :log "[ERROR] Push failed for another reason (authentication, protected branch, or remote rejection)."
+        set "EXIT_CODE=1"
+        goto :cleanup
+    )
 )
 
 :push_success
+for /f "usebackq delims=" %%s in (`git rev-parse --short HEAD`) do set "SHORT_SHA=%%s"
+call :log "[SUCCESS] Pushed to %REMOTE_NAME%/%TARGET_BRANCH% at %SHORT_SHA%"
 echo.
 echo ==============================================================
 echo  [SUCCESS] Code successfully pushed to GitHub!
 echo ==============================================================
-echo Commit SHA :
-git rev-parse --short HEAD
-echo [%TIME%] Push success (no sync needed) >> "%OUTPUT_FILE%"
-goto :push_end
+echo Branch : %TARGET_BRANCH%
+echo Commit : %SHORT_SHA%
+goto :cleanup
 
-:push_success_synced
+:cleanup
 echo.
-echo ==============================================================
-echo  [SUCCESS] Code successfully synced and pushed to GitHub!
-echo ==============================================================
-echo Commit SHA :
-git rev-parse --short HEAD
-echo [%TIME%] Push success after sync >> "%OUTPUT_FILE%"
-goto :push_end
-
-:push_end
+call :log "Script finished with exit code %EXIT_CODE%."
 echo.
 echo ==============================================================
 echo  Script complete. Press any key to close...
 echo ==============================================================
-echo [%TIME%] Script finished >> "%OUTPUT_FILE%"
 pause >nul
-echo.
-endlocal
+endlocal & exit /b %EXIT_CODE%
+
+:log
+echo %~1
+if not "%DRY_RUN%"=="1" echo [%DATE% %TIME%] %~1 >> "%OUTPUT_FILE%"
 exit /b 0

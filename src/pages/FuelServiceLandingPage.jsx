@@ -288,7 +288,7 @@ export default function FuelServiceLandingPage({ pagePath }) {
             </p>
           ) : (
             <p className="fsl-paragraph">
-                             Order online between 8:00 AM and 10:00 PM PKT. Desk support: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Outside those hours the order button is
+                             Order online subject to the live 10:00 PM – 8:00 AM PKT cutoff; the Complete Order action is hidden during cutoff. Desk support: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. Outside cutoff hours the order button is
               disabled and the server rejects new orders — use the 24/7 WhatsApp helpline on{' '}
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
                 +92 3230-112464

@@ -3,37 +3,49 @@
 //
 // Verified source of truth: the Zyphuel app repository's shared version file
 // (Claude/version.properties), which drives BOTH platforms:
-//   versionName = 2.6.4.0.0.421 | versionCode = 260400421 | compileSdk = 36 | minSdk = 24 (Android 7.0)
+//   versionName = 2.6.4.0.0.508 | versionCode = 260400508 | compileSdk = 36 | minSdk = 24 (Android 7.0)
 //   package = com.aistudio.zyphuel.appv2 | AGP 9.1.1
-//   AndroidManifest merged output confirms versionCode="260400421" versionName="2.6.4.0.0.421"
+//   AndroidManifest merged output confirms versionCode="260400508" versionName="2.6.4.0.0.508"
 //
 // NOTE: Every user-visible version, build, size, minimum-Android and SHA-256 string on the
 // website, in the SEO/GEO metadata and in the knowledge files is derived from this file.
 // Never hardcode these values anywhere else.
 
-export const APP_VERSION = '2.6.4.0.0.421';
-export const BUILD_NUMBER = '260400421';
-export const RELEASE_DATE = 'December 14, 2026';
-export const APP_SIZE = '32.6 MB';
-export const APP_BYTES = '34,131,044';
+export const APP_VERSION = '2.6.4.0.0.508';
+export const BUILD_NUMBER = '260400508';
+export const RELEASE_DATE = 'December 27, 2026';
+export const APP_SIZE = '42.0 MB';
+export const APP_BYTES = '44,016,886';
 export const MIN_ANDROID = '7.0 (Nougat)+';
 export const TARGET_SDK = '36 (Android 15/16 Ready)';
-export const APP_SHA256 = '5d6105313b669e13ee8cd061828b30619701328dd744ec11ce95efc24d0dc88c';
+export const APP_SHA256 = 'cd90581afee24f91e2655d5e753d983b853731ff54abf5f852e7096795124e0b';
 export const APP_PACKAGE = 'com.aistudio.zyphuel.appv2';
 
 // iOS distribution — the .ipa ships directly from this website (no App Store listing yet).
-// iOS reads the same shared version.properties: MARKETING_VERSION 2.6.4.0.0.421,
-// CURRENT_PROJECT_VERSION 260400421, IPHONEOS_DEPLOYMENT_TARGET 17.0.
-export const IOS_VERSION = '2.6.4.0.0.421';
-export const IOS_BUILD_NUMBER = '260400421';
+// iOS reads the same shared version.properties: MARKETING_VERSION 2.6.4.0.0.508,
+// CURRENT_PROJECT_VERSION 260400508, IPHONEOS_DEPLOYMENT_TARGET 17.0.
+export const IOS_VERSION = '2.6.4.0.0.508';
+export const IOS_BUILD_NUMBER = '260400508';
 export const IOS_MIN_OS = 'iOS 17.0+';
-export const IOS_SIZE = '171.4 KB';
-export const IOS_BYTES = '175,509';
-export const IOS_SHA256 = 'ece53379a2a0c646f3325493795c1ce5c38349c91e242b578e12056082a466c9';
+export const IOS_SIZE = '1.4 MB';
+export const IOS_BYTES = '1,447,841';
+export const IOS_SHA256 = '64246ead3331f4100e2efc8c9b83a23b1c6c86e7e7e2a67e11811f7d905b0ee0';
 export const IOS_FILENAME = 'Zyphuel.ipa';
 export const IOS_DOWNLOAD_URL = '/IOS/Zyphuel.ipa';
 
 export const CHANGELOG = [
+  {
+    version: '2.6.4.0.0.508',
+    build: '260400508',
+    date: 'December 27, 2026',
+    title: 'Production Release 2.6.4.0.0.508 (Build 260400508) — Refreshed Android & iOS Binaries, Integrity Metadata Sync',
+    features: [
+      'Refreshed Android APK (42.0 MB / 44,016,886 bytes) and iOS package/source bundle (1.4 MB / 1,447,841 bytes) built from the shared version.properties with versionCode 260400508',
+      'Published SHA-256 hashes and exact byte counts synchronized across src/data/appVersion.js, website metadata, sitemap, feed and documentation so every download page reports the shipped binaries',
+      'Single source of truth retained: versionName 2.6.4.0.0.508 and versionCode 260400508 in the app repository version.properties, mirrored by APP_VERSION/IOS_VERSION and BUILD_NUMBER/IOS_BUILD_NUMBER',
+      'Doorstep dispatch compliance unchanged: strict 5L–15L Max capacity with synchronized tariff (Rs. 300.00 flat up to 10L, Rs. 320–Rs. 400 for 11L–15L Max)'
+    ]
+  },
   {
     version: '2.6.4.0.0.421',
     build: '260400421',

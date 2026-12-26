@@ -118,7 +118,7 @@ export const NEW_ARTICLES_2026_10_30 = [
     ],
     content: [
       'Fuel delivery charges in Lahore come down to one flat band and one scaled band: Rs. 300.00 for 5 to 10 litres, then Rs. 320.00 to Rs. 400.00 for 11 to 15 litres, on top of the OGRA rate plus Rs. 5.00 per litre.',
-      'Place a 5 to 15 litre order on zyphuel.netlify.app/order/ any day between 8:00 AM and 10:00 PM PKT and the breakdown is shown before you confirm.'
+      'Place a 5 to 15 litre order on zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff and the breakdown is shown before you confirm.'
     ]
   },
   {
@@ -219,7 +219,7 @@ export const NEW_ARTICLES_2026_10_30 = [
     ],
     content: [
       'Generator diesel planning starts with one number: litres per hour, which is roughly kVA × 0.8 × load fraction × 0.21. A 50 kVA set at 75% load sits near 6.3 litres per hour, so a 15 litre doorstep order covers about 2.4 hours.',
-      'Order 5 to 15 litres of Euro-V diesel at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT, or contact the team for scheduled commercial tank supply above that volume.'
+      'Order 5 to 15 litres of Euro-V diesel at zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff, or contact the team for scheduled commercial tank supply above that volume.'
     ]
   }
 ]

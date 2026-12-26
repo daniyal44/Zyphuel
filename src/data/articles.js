@@ -866,7 +866,7 @@ export const articles = [
       },
       {
         question: 'How to book petrol online in advance?',
-        answer: 'You can book petrol online through Zyphuel’s online portal between 8:00 AM and 10:00 PM PKT daily. Choose your preferred time window or request immediate dispatch within 45 minutes. For recurring corporate fleet and generator refills, scheduled recurring deliveries are also supported.'
+        answer: 'You can book petrol online through Zyphuel’s online portal subject to the live 10:00 PM – 8:00 AM PKT cutoff. Choose your preferred time window or request immediate dispatch within 45 minutes. For recurring corporate fleet and generator refills, scheduled recurring deliveries are also supported.'
       },
       {
         question: 'How to order fuel online near me?',
@@ -1278,7 +1278,7 @@ export const articles = [
     ],
     content: [
       'Diesel delivery in Lahore is only useful if the numbers hold up under scrutiny. A fixed Rs. 5.00 per litre margin over the OGRA ex-depot rate, a published delivery band and a metered invoice make that possible.',
-      'Place a diesel order for 5 to 15 litres on zyphuel.netlify.app/order/ any day between 8:00 AM and 10:00 PM PKT.'
+      'Place a diesel order for 5 to 15 litres on zyphuel.netlify.app/order/ any day subject to the live 10:00 PM – 8:00 AM PKT cutoff.'
     ]
   }
   ,

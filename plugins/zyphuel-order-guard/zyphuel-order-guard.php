@@ -121,7 +121,7 @@ class ZyphuelOrderGuard {
             'test_bypass'           => $is_bypassed,
             'current_time_pkt'      => $currentTimeFormatted,
             'timezone'              => self::TIMEZONE,
-            'order_intake_window'   => '8:00 AM – 10:00 PM PKT',
+            'order_cutoff'             => '10:00 PM – 8:00 AM PKT (night cutoff; Complete Order hidden)',
             'cutoff_window'         => '10:00 PM – 8:00 AM PKT',
             'reopen_time_pkt'       => $reopenTime,
             'button_selector'       => '#truck-submit-btn, .truck-button',

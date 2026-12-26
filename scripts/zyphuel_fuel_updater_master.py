@@ -20,7 +20,7 @@ Compliance & Business Logic (Permanent Memory Rules):
       (+Rs. 20/L step: 11L = Rs. 320, 12L = Rs. 340, 13L = Rs. 360, 14L = Rs. 380, 15L = Rs. 400).
     - Refueling Targets: Strictly 4 application targets (Car/Sedan/SUV, Motorbike/Scooter,
       Standby Generator, Commercial Machinery). Jerrycans strictly excluded.
-    - Night Cutoff: 10:00 PM – 8:00 AM PKT (intake: 8:00 AM – 10:00 PM PKT).
+    - Night Cutoff: 10:00 PM – 8:00 AM PKT (Complete Order hidden during this window).
     - Emergency WhatsApp: +92 3230-112464 (24/7).
     - Official Android App: Exclusively via Direct APK Download (/APK/Zyphuel.apk).
 ================================================================================
@@ -84,7 +84,7 @@ DEFAULT_SEARCH_FEEDS = [
 ZYPHUEL_CONTEXT = {
     "brand_name": "Zyphuel",
     "domain": "https://zyphuel.netlify.app",
-    "app_name": "Zyphuel Mobile APK (v2.6.4.0.0.421)",
+    "app_name": "Zyphuel Mobile APK (v2.6.4.0.0.508)",
     "apk_download_url": "/APK/Zyphuel.apk",
     "delivery_city": "Lahore, Pakistan",
     "delivery_sla_simple": "20–45 Mins Simple Dispatch",
@@ -293,7 +293,7 @@ class IntelligenceSynthesizer:
             "topic": "apk_mobile_telemetry",
             "title": "Download Zyphuel APK Guide",
             "advice": (
-                "Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, "
+                "Zyphuel Android APK (v2.6.4.0.0.508) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, "
                 "and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins."
             )
         },
@@ -713,7 +713,7 @@ class PlatformSynchronizer:
                 "deliveryFeeUpTo10L": 300,
                 "deliveryFee11To15L": "320-400 (+20/L step)",
                 "simpleSLA": "Within 45 Mins",
-                "orderHours": "8:00 AM - 10:00 PM PKT",
+                "orderCutoff": "10:00 PM - 8:00 AM PKT (Complete Order hidden)",
                 "helpline": "+92 3230-112464"
             },
             "articles": articles_intel

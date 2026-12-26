@@ -101,7 +101,7 @@
     "deliveryFeeUpTo10L": 300,
     "deliveryFee11To15L": "320-400 (+20/L step)",
     "simpleSLA": "Within 45 Mins",
-    "orderHours": "8:00 AM - 10:00 PM PKT",
+    "orderCutoff": "10:00 PM - 8:00 AM PKT (night cutoff; Complete Order hidden)",
     "helpline": "+92 3230-112464"
   },
   "articles": {
@@ -130,7 +130,7 @@
     "download-zyphuel-apk-guide": {
       "date": "December 26, 2026",
       "headline": "Daily Petroleum Market Intelligence (December 26, 2026)",
-      "summary": "Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.",
+      "summary": "Zyphuel Android APK (v2.6.4.0.0.508) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.",
       "topic": "apk_mobile_telemetry",
       "points": [
         {

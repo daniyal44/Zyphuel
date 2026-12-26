@@ -20,7 +20,7 @@
 > **⚡ Live Daily Fuel Intelligence & Market Monitor (December 26, 2026)**
 > - **Operational SLA**: Within 45 Mins (single delivery window) across Lahore.
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
-> - **Summary**: Zyphuel Android APK (v2.6.4.0.0.421) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
+> - **Summary**: Zyphuel Android APK (v2.6.4.0.0.508) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
 >
 - **Market Intelligence**: Petrol price increased by Rs 2 per litre, diesel rate unchanged - The Nation (Pakistan ) (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: SNGPL challenges OGRA’s licence fee hike, warns of Rs12.3 billion additional burden on gas consumers - Investify (Google News (Petrol Price Pakistan))
@@ -30,7 +30,7 @@
 ## Pillar Guide Architecture & Content Structure
 
 ### 1. Key Takeaways (AEO & GEO Optimization)
-- Official Android APK v2.6.4.0.0.421 (Build 260400421) available via direct cryptographic download (`32.6 MB`).
+- Official Android APK v2.6.4.0.0.508 (Build 260400508) available via direct cryptographic download (`42.0 MB`).
 - Built with Jetpack Compose, Material 3, and Kotlin Coroutines for zero battery drain.
 - Hardware-backed biometric authentication (Class 3 Strong BiometricPrompt) replaces passwords.
 - Real-time GPS auto-pinning accurate within <3 meters across Lahore sectors (DHA, Gulberg, Johar Town, Bahria Town).
@@ -54,7 +54,7 @@
   - Google Play Services Fused Location Provider.
   - Rider Foreground Service for real-time bowser telemetry.
 - **Expert Perspective: Mobile Engineering Lead**:
-  > *"When dealing with volatile petroleum rates and mobile refuelers navigating Lahore traffic, milliseconds matter. We compiled our APK using R8 optimization and AGP 9.1.1 to deliver a lightweight 32.6 MB footprint that launches in under 400 milliseconds."*
+  > *"When dealing with volatile petroleum rates and mobile refuelers navigating Lahore traffic, milliseconds matter. We compiled our APK using R8 optimization and AGP 9.1.1 to deliver a lightweight 42.0 MB footprint that launches in under 400 milliseconds."*
 - **Order Limits & Payment Integration**: 5L–15L Max doorstep volume, COD for 5L–10L and instant Online Payments (JazzCash, Easypaisa, NayaPay, Raast).
 
 ### 3. Structured 5-Question FAQ Section (Schema.org FAQPage)
@@ -78,6 +78,7 @@
 ## Changelog
 | Date | Changes Made | Rationale / User Request |
 | :--- | :--- | :--- |
+| **2026-12-27** | Synchronized this guide to `v2.6.4.0.0.508` (Build 260400508, `42.0 MB` / `44,016,886 bytes`) and updated the live market-intelligence header to the 2026-12-26 feed. | User: *"update app current own latest version"* — keep the guide aligned with the shipped APK. |
 | **2026-10-24** | Synchronized APK guide version references to `v2.6.4.0.0.34` (Build 61, `35.3 MB`, `35,321,064 bytes`) and extended the compatibility matrix down to Android 7.0 Nougat (API 24) and up to Android 16 (API 36). | Match latest production APK release `v2.6.4.0.0.34`, verified by parsing the shipped binary's `AndroidManifest.xml`. |
 | **2026-10-15** | Ensured all in-guide references to the Download portal enforce canonical trailing slash (`https://zyphuel.netlify.app/download/`) to eliminate 301 crawler redirect delays. | Standardize canonical linking and prevent GSC redirect indexing flags. |
 | **2026-10-13** | Synchronized APK guide version references to `v2.6.4.0.0.31` (Build 59, Target SDK 36, Android 15/16 Ready, `31.7 MB`). | Match latest production APK release `v2.6.4.0.0.31`. |

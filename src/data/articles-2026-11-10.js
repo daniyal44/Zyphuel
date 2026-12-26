@@ -29,7 +29,7 @@ export const NEW_ARTICLES_2026_11_10 = [
     tags: ['ZyphueliOS', 'iOSFuelDelivery', 'iPhoneFuelApp', 'iPadFuelOrder', 'iOS17Plus'],
     keyTakeaways: [
       `The Zyphuel iOS web app (v${IOS_VERSION}, ${IOS_SIZE}) works on iPhone and iPad with iOS 17.0+`,
-      'Orders are placed through the iOS web portal at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT daily',
+      'Orders are placed through the iOS web portal at zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff',
       'GPS auto-pinning detects your Lahore address to sub-sector accuracy — DHA, Gulberg, Johar Town, Bahria Town and all covered zones',
       'You choose a fuel grade (Euro-V Petrol, High-Octane 97 or Euro-V Diesel), pick 5 to 15 litres, and see the full price breakdown before confirming',
       'A grounded micro-refueler bowser dispatches within 45 minutes with a calibrated 0.01 litre digital flow meter',
@@ -41,7 +41,7 @@ export const NEW_ARTICLES_2026_11_10 = [
         subheading: 'Two entry points, one ordering flow',
         paragraphs: [
           'Zyphuel accepts fuel orders through the iOS web portal at zyphuel.netlify.app/order/. This channel feeds into the same dispatch system as the Android app, so the experience after checkout is identical regardless of which platform you use.',
-          'The iOS web portal opens daily at 8:00 AM PKT and closes strictly at 10:00 PM PKT. Outside that window the checkout button is disabled by design, not by a bug. For genuine emergencies after hours, the WhatsApp helpline on +92 3230-112464 is answered around the clock.'
+          'The iOS web portal follows the live 10:00 PM – 8:00 AM PKT cutoff: the Complete Order action is hidden during that window by design, not by a bug. For genuine emergencies after hours, the WhatsApp helpline on +92 3230-112464 is answered around the clock.'
         ]
       },
       {
@@ -73,7 +73,7 @@ export const NEW_ARTICLES_2026_11_10 = [
     faqs: [
       {
         question: 'How do I order petrol online on iPhone in Lahore?',
-        answer: 'Visit zyphuel.netlify.app/order/ on your iPhone or iPad between 8:00 AM and 10:00 PM PKT. Pin your location, select your fuel grade and volume (5 to 15 litres), review the price breakdown, and confirm. A bowser dispatches within 45 minutes.'
+        answer: 'Visit zyphuel.netlify.app/order/ on your iPhone or iPad subject to the live 10:00 PM – 8:00 AM PKT cutoff. Pin your location, select your fuel grade and volume (5 to 15 litres), review the price breakdown, and confirm. A bowser dispatches within 45 minutes.'
       },
       {
         question: 'Is there a Zyphuel app for iOS?',
@@ -90,7 +90,7 @@ export const NEW_ARTICLES_2026_11_10 = [
     ],
     content: [
       'Ordering fuel through the Zyphuel iOS web app is a five-step process: open the web portal, pin your GPS location, select fuel grade and volume (5 to 15 litres), review the transparent price breakdown, and confirm. A micro-refueler bowser dispatches within 45 minutes.',
-      'Place an order at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT, or use the iOS web app on your iPhone or iPad. With automatic price alerts, 45-minute delivery, a fixed Rs. 300 fee for orders up to 10 Litres, and flexible payments (Cash on Delivery up to 10L, plus JazzCash, Easypaisa, NayaPay, and Raast QR), the iOS web app gives you certified fuel without station queues.',
+      'Place an order at zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff, or use the iOS web app on your iPhone or iPad. With automatic price alerts, 45-minute delivery, a fixed Rs. 300 fee for orders up to 10 Litres, and flexible payments (Cash on Delivery up to 10L, plus JazzCash, Easypaisa, NayaPay, and Raast QR), the iOS web app gives you certified fuel without station queues.',
       `Version ${IOS_VERSION} includes live GPS auto-detection, real-time fuel rate tracking, and metered dispensing with 0.01L precision for iPhone and iPad users in Lahore.`
     ]
   },
@@ -109,7 +109,7 @@ export const NEW_ARTICLES_2026_11_10 = [
     image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=720&q=80',
     tags: ['PetrolDeliveryApp', 'FuelDeliveryPakistan', 'OrderPetrolOnline', 'ZyphuelApp', 'LahoreDelivery'],
     keyTakeaways: [
-      'Orders are placed through the Zyphuel Android app or the web portal at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT daily.',
+      'Orders are placed through the Zyphuel Android app or the web portal at zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff.',
       'GPS auto-pinning detects your Lahore address to sub-sector accuracy — DHA, Gulberg, Johar Town, Bahria Town and all covered zones.',
       'You choose a fuel grade (Euro-V Petrol, High-Octane 97 or Euro-V Diesel), pick 5 to 15 litres, and see the full price breakdown before confirming.',
       'A grounded micro-refueler bowser dispatches within 45 minutes with a calibrated 0.01 litre digital flow meter.',
@@ -122,7 +122,7 @@ export const NEW_ARTICLES_2026_11_10 = [
         paragraphs: [
           'Zyphuel accepts fuel orders through two channels: the official Android APK and the web-based order form at zyphuel.netlify.app/order/. Both channels feed into the same dispatch system, so the experience after checkout is identical regardless of which one you use.',
           'The Android app adds background features that the website cannot replicate — cross-checked fuel rate alerts pushed directly to your notification shade the moment a rate moves, biometric fingerprint checkout, and persistent GPS tracking that keeps your saved addresses up to date. If you order regularly, the app saves time on every repeat order.',
-          'The order form opens daily at 8:00 AM PKT and closes strictly at 10:00 PM PKT. Outside that window the checkout button is disabled by design, not by a bug. For genuine emergencies after hours, the WhatsApp helpline on +92 3230-112464 is answered around the clock.'
+          'The order form follows the live 10:00 PM – 8:00 AM PKT cutoff: the Complete Order action is hidden during that window by design, not by a bug. For genuine emergencies after hours, the WhatsApp helpline on +92 3230-112464 is answered around the clock.'
         ]
       },
       {
@@ -164,7 +164,7 @@ export const NEW_ARTICLES_2026_11_10 = [
       {
         question: 'How do I order petrol online in Lahore?',
         answer:
-          'Visit zyphuel.netlify.app/order/ or open the Zyphuel Android app between 8:00 AM and 10:00 PM PKT. Pin your location, select your fuel grade and volume (5 to 15 litres), review the price breakdown, and confirm. A bowser dispatches within 45 minutes.'
+          'Visit zyphuel.netlify.app/order/ or open the Zyphuel Android app subject to the live 10:00 PM – 8:00 AM PKT cutoff. Pin your location, select your fuel grade and volume (5 to 15 litres), review the price breakdown, and confirm. A bowser dispatches within 45 minutes.'
       },
       {
         question: 'Is there a fuel delivery app for Pakistan?',
@@ -189,7 +189,7 @@ export const NEW_ARTICLES_2026_11_10 = [
     ],
     content: [
       'Ordering fuel through a delivery app in Lahore is a five-step process: open the app or web portal, pin your GPS location, select fuel grade and volume (5 to 15 litres), review the transparent price breakdown, and confirm. A micro-refueler bowser dispatches within 45 minutes.',
-      'Place an order at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT, or download the Zyphuel Android app for automated price alerts and biometric checkout.'
+      'Place an order at zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff, or download the Zyphuel Android app for automated price alerts and biometric checkout.'
     ]
   },
   {
@@ -245,7 +245,7 @@ export const NEW_ARTICLES_2026_11_10 = [
         heading: 'Doorstep Delivery as a Winter Preparedness Strategy',
         subheading: 'Avoiding pump queues on cold foggy mornings',
         paragraphs: [
-          'Lahore fog season runs from late December through early February, and dense fog mornings are exactly when petrol station queues are longest — everyone is running low, visibility is poor, and pump attendants work slower. A doorstep delivery ordered the evening before, between 8:00 AM and 10:00 PM PKT, means the fuel is already in your tank before the fog rolls in.',
+          'Lahore fog season runs from late December through early February, and dense fog mornings are exactly when petrol station queues are longest — everyone is running low, visibility is poor, and pump attendants work slower. A doorstep delivery ordered the evening before, subject to the live 10:00 PM – 8:00 AM PKT cutoff, means the fuel is already in your tank before the fog rolls in.',
           'For generator owners, scheduling a weekly or fortnightly top-up through the order form at zyphuel.netlify.app/order/ keeps the tank full and the condensation space minimal. The delivery is metered on a calibrated 0.01 litre flow meter, and the invoice records the exact volume — which matters for building managers who need to reconcile fuel spend against generator run-hours through winter.'
         ]
       },
@@ -282,12 +282,12 @@ export const NEW_ARTICLES_2026_11_10 = [
       {
         question: 'Can I order fuel before a fog morning?',
         answer:
-          'Yes. Place an order the evening before between 8:00 AM and 10:00 PM PKT at zyphuel.netlify.app/order/. The delivery arrives within 45 minutes, so your tank is full before the fog rolls in.'
+          'Yes. Place an order the evening before subject to the live 10:00 PM – 8:00 AM PKT cutoff at zyphuel.netlify.app/order/. The delivery arrives within 45 minutes, so your tank is full before the fog rolls in.'
       }
     ],
     content: [
       'Winter in Lahore brings diesel gelling risk from poor-quality fuel, condensation buildup in idle generator tanks, and hard starts from stale petrol. Keep tanks full, run generators weekly, and use fresh fuel ordered before the cold snap.',
-      'Order 5 to 15 litres of certified Euro-V fuel at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT, or contact the 24/7 WhatsApp helpline on +92 3230-112464 for emergencies.'
+      'Order 5 to 15 litres of certified Euro-V fuel at zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff, or contact the 24/7 WhatsApp helpline on +92 3230-112464 for emergencies.'
     ]
   },
   {
@@ -400,7 +400,7 @@ export const NEW_ARTICLES_2026_11_10 = [
     ],
     content: [
       'A petrol station fill looks cheaper until you add the round-trip fuel burn (Rs. 140–210), queue time (20–30 minutes) and short-fueling risk (3–7%). For 10 litres at Rs. 346/L, the effective pump rate is about Rs. 382/L versus Rs. 381/L for metered doorstep delivery.',
-      'Compare for yourself at zyphuel.netlify.app/order/ between 8:00 AM and 10:00 PM PKT, or contact the 24/7 WhatsApp helpline on +92 3230-112464.'
+      'Compare for yourself at zyphuel.netlify.app/order/ subject to the live 10:00 PM – 8:00 AM PKT cutoff, or contact the 24/7 WhatsApp helpline on +92 3230-112464.'
     ]
   }
 ]

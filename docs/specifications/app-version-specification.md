@@ -10,13 +10,13 @@ This single file is the source of truth for all app version numbers displayed ac
 
 | Platform | Version | Build | Size | Last Updated |
 |----------|---------|-------|------|--------------|
-| **Android** | `2.6.4.0.0.421` | `260400421` | `32.6 MB` | December 14, 2026 |
-| **iOS** | `2.6.4.0.0.421` | `260400421` | `171.4 KB` | December 14, 2026 |
+| **Android** | `2.6.4.0.0.508` | `260400508` | `42.0 MB` | December 27, 2026 |
+| **iOS** | `2.6.4.0.0.508` | `260400508` | `1.4 MB` | December 27, 2026 |
 
 > Both platforms now read the same `version.properties` in the Zyphuel app repository
-> (`versionCode=260400421`, `versionName=2.6.4.0.0.421`), so Android and iOS always ship
-> identical version numbers. The previous release was Android `2.6.4.0.0.41` (Build 69)
-> and iOS `2.6.4.0.0.38` (Build 66).
+> (`versionCode=260400508`, `versionName=2.6.4.0.0.508`), so Android and iOS always ship
+> identical version numbers. The previous release was `2.6.4.0.0.421` (Build 260400421)
+> on both platforms; earlier builds are listed in the version history below.
 
 ## Dynamic Import Across Pages
 
@@ -24,7 +24,7 @@ All website pages dynamically import version numbers from `src/data/appVersion.j
 
 ### Android Version (`APP_VERSION`)
 - Import: `import { APP_VERSION } from './data/appVersion.js'`
-- Display format: `v${APP_VERSION}` (e.g., `v2.6.4.0.0.421`)
+- Display format: `v${APP_VERSION}` (e.g., `v2.6.4.0.0.508`)
 - Pages displaying Android version:
   - `HomePage.jsx` - "Download App v${APP_VERSION} →"
   - `AboutPage.jsx` - "Mobile Application v${APP_VERSION}"
@@ -35,7 +35,7 @@ All website pages dynamically import version numbers from `src/data/appVersion.j
 
 ### iOS Version (`IOS_VERSION`)
 - Import: `import { IOS_VERSION } from './data/appVersion.js'`
-- Display format: `v${IOS_VERSION}` (e.g., `v2.6.4.0.0.421`)
+- Display format: `v${IOS_VERSION}` (e.g., `v2.6.4.0.0.508`)
 - Pages displaying iOS version:
   - `DownloadPage.jsx` - iOS download card: "Zyphuel for iPhone & iPad • v${IOS_VERSION} • ${IOS_SIZE} • iOS 17.0+ • App Store listing pending"
 
@@ -65,6 +65,7 @@ All website pages dynamically import version numbers from `src/data/appVersion.j
 
 | Version | Date | Notes |
 |---------|------|-------|
+| `2.6.4.0.0.508` | Dec 27, 2026 | Production build 260400508, APK 42.0 MB, iOS package/source bundle 1.4 MB |
 | `2.6.4.0.0.421` | Dec 14, 2026 | Unified Android + iOS release, build 260400421, APK 32.6 MB, iOS 171.4 KB |
 | `2.6.4.0.0.41` | Nov 10, 2026 | Production build 69, APK size 31.7 MB, Android 7.0+ |
 | `2.6.4.0.0.40` | — | (placeholder) |
