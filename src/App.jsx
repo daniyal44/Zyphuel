@@ -31,6 +31,7 @@ const BlogArticlePage = lazy(() => import('./pages/BlogArticlePage'))
 const FuelServiceLandingPage = lazy(() => import('./pages/FuelServiceLandingPage'))
 const GlobalGuidesPage = lazy(() => import('./pages/GlobalGuidesPage'))
 const CountryGuidePage = lazy(() => import('./pages/CountryGuidePage'))
+const CountrySubPage = lazy(() => import('./pages/CountrySubPage'))
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 
 function ScrollToTop() {
@@ -70,6 +71,8 @@ function App() {
             <Route path="/global/" element={<GlobalGuidesPage />} />
             <Route path="/global/:slug" element={<CountryGuidePage />} />
             <Route path="/global/:slug/" element={<CountryGuidePage />} />
+            <Route path="/global/:slug/:topic" element={<CountrySubPage />} />
+            <Route path="/global/:slug/:topic/" element={<CountrySubPage />} />
             <Route path="/order" element={<OrderPage />} />
             <Route path="/order/" element={<OrderPage />} />
             <Route path="/contact" element={<ContactPage />} />

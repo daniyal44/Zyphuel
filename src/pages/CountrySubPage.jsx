@@ -56,8 +56,19 @@ export default function CountrySubPage() {
             subPageFaqSchema(`/global/${country.slug}/${topicData.slug}/`, topicData.faqs),
           ],
         }
-      : undefined,
-  })
+                  : {
+                      '@context': 'https://schema.org',
+                      '@graph': [
+                        {
+                          '@type': 'WebPage',
+                          '@id': `${BRAND}/global/#webpage`,
+                          url: `${BRAND}/global/`,
+                          name: 'Country Guide Not Found | Zyphuel',
+                          inLanguage: 'en',
+                        },
+                      ],
+                    },
+          })
 
   const pageRef = useScrollReveal()
 

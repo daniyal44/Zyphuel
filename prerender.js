@@ -8,6 +8,7 @@ import { ALL_SERVICE_FAQS } from './src/data/servicesFaqs.js'
 import { SERVICES_DEEP_DIVE, DOWNLOAD_DEEP_DIVE, ORDER_DEEP_DIVE } from './src/data/pageDeepDives.js'
 import { FUEL_SERVICE_PAGES } from './src/data/seoServicePages.js'
 import { GLOBAL_COUNTRIES, globalFaqSchema } from './src/data/globalGuides.js'
+import { SUB_PAGE_TOPICS, subPageFaqSchema } from './src/data/globalSubPages.js'
 import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA, POSTAL_ADDRESS } from './src/data/companyInfo.js'
 import { clipTitle, clipDescription } from './src/utils/seoText.js'
 
