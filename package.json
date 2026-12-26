@@ -40,7 +40,8 @@
         "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node prerender.js && node scripts/nap-check.mjs && node scripts/indexnow.js",
         "build:check-nap": "node scripts/nap-check.mjs",
     "gsc:index": "node scripts/gsc_indexing.js",
-    "preview": "vite preview"
+        "check:version": "node scripts/check-app-version.mjs",
+        "preview": "vite preview"
   },
   "dependencies": {
     "jsbarcode": "^3.12.3",
