@@ -10,26 +10,30 @@ fleet supply and the mobile app — country by country, for an international aud
 It is **informational**: it is not a claim that Zyphuel delivers in any country other
 than Pakistan, and it does not replace local advice on fuel, transport, insurance or tax.
 
-## Route and entry points
+## Routes and entry points
 
-- URL: `/global/` (also `/global`)
-- React page: `src/pages/GlobalGuidesPage.jsx`
+- URL: `/global/` (hub with country cards) and `/global/{country}/` (one page per country)
+  for all 14 countries: uae, saudi-arabia, qatar, kuwait, oman, bahrain, united-kingdom,
+  ireland, netherlands, united-states, canada, australia, new-zealand, germany.
+- Hub page: `src/pages/GlobalGuidesPage.jsx`
+- Country page: `src/pages/CountryGuidePage.jsx` (reads `:slug`, renders one country)
 - Content source: `src/data/globalGuides.js`
-- Prerender + schema: `prerender.js` (route entry and `ROUTE_SOURCE_FILES`)
-- Linked from: `/services/` ("Global Fuel Guides" button)
+- Prerender + schema: `prerender.js` (hub route, one route per country via
+  `buildCountryGuideRoute`, and source-files entries for accurate lastmod)
+- Linked from: `/services/` ("Global Fuel Guides" button) and the hub cards.
 
 ## Content structure
 
-Seven country guides, each with:
+Hub (`/global/`): intro, scope note, country cards (all 14), the six feature areas, FAQ and CTAs.
 
-- Short intro and region/flag
-- Quick facts: language, payments, app note
-- Six feature explanations: doorstep delivery, emergency/roadside, automated/telemetered
-  fleet delivery, generator refueling, app/web ordering, payments/receipts/support
-- A "before you rely on any fuel-delivery service" checklist
-- A disclaimer that operations are in Lahore, Pakistan
+Each country page (`/global/{country}/`): scope note near the top, quick facts (language,
+payments, app), six feature explanations (doorstep delivery, emergency/roadside,
+automated/telemetered fleet delivery, generator refueling, app/web ordering,
+payments/receipts/support), a "before you rely on any fuel-delivery service" checklist, the
+Lahore/Pakistan disclaimer, CTAs, and links to the other country guides.
 
-Countries: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (Gulf), United Kingdom, Ireland, Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (Pacific).
+Countries: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (Gulf), United Kingdom, Ireland,
+Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (Pacific), Germany.
 
 ## Business rules that MUST stay accurate
 

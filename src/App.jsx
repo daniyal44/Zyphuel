@@ -30,6 +30,7 @@ const BlogArticlePage = lazy(() => import('./pages/BlogArticlePage'))
 // used to land on the homepage or /services/ (see src/data/seoServicePages.js).
 const FuelServiceLandingPage = lazy(() => import('./pages/FuelServiceLandingPage'))
 const GlobalGuidesPage = lazy(() => import('./pages/GlobalGuidesPage'))
+const CountryGuidePage = lazy(() => import('./pages/CountryGuidePage'))
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 
 function ScrollToTop() {
@@ -67,6 +68,8 @@ function App() {
             <Route path="/services/" element={<ServicesPage />} />
             <Route path="/global" element={<GlobalGuidesPage />} />
             <Route path="/global/" element={<GlobalGuidesPage />} />
+            <Route path="/global/:slug" element={<CountryGuidePage />} />
+            <Route path="/global/:slug/" element={<CountryGuidePage />} />
             <Route path="/order" element={<OrderPage />} />
             <Route path="/order/" element={<OrderPage />} />
             <Route path="/contact" element={<ContactPage />} />

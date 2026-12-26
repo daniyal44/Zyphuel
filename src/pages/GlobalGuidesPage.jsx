@@ -6,6 +6,15 @@ import { APP_VERSION } from '../data/appVersion'
 
 const BRAND = 'https://zyphuel.netlify.app'
 
+const TOPIC_FEATURES = [
+  'Doorstep fuel delivery (metered, 5–15 L)',
+  'Emergency / roadside delivery',
+  'Automated / telemetered fleet delivery',
+  'Generator refueling',
+  'App and web ordering',
+  'Payments, receipts and support',
+]
+
 export default function GlobalGuidesPage() {
   const pageRef = useScrollReveal()
 
@@ -61,10 +70,7 @@ export default function GlobalGuidesPage() {
     <div ref={pageRef}>
       <section
         className="section-padding"
-        style={{
-          background: 'linear-gradient(180deg, #0f172a 0%, #1e293b 100%)',
-          color: '#f8fafc',
-        }}
+        style={{ background: 'linear-gradient(180deg, #0f172a 0%, #1e293b 100%)', color: '#f8fafc' }}
       >
         <div className="container" style={{ maxWidth: '1120px' }}>
           <div className="section-header fade-in-up" style={{ textAlign: 'center', marginBottom: '28px' }}>
@@ -95,9 +101,9 @@ export default function GlobalGuidesPage() {
               style={{ maxWidth: '820px', margin: '0 auto', color: '#cbd5e1', fontSize: '1.05rem', lineHeight: 1.7 }}
             >
               Zyphuel’s model is built for Lahore, Pakistan. For an international audience — students,
-              expatriates, travelling professionals, fleet buyers and partners — these guides explain how
-              each feature works and what is different in your market, without promising delivery where
-              we do not operate.
+              expatriates, travelling professionals, fleet buyers and partners — each country guide
+              explains how every feature works and what is different in that market, without promising
+              delivery where we do not operate.
             </p>
             <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '24px' }}>
               <Link to="/order/" className="btn btn-primary" style={{ minHeight: '48px' }}>
@@ -124,160 +130,109 @@ export default function GlobalGuidesPage() {
             }}
           >
             <strong>Please read:</strong> Zyphuel’s physical operations are in Lahore, Pakistan. These
-            pages are informational for an international audience. They are not a claim that Zyphuel
+            guides are informational for an international audience. They are not a claim that Zyphuel
             delivers in any other country, and they do not replace local advice on fuel, transport,
             insurance or tax.
           </div>
         </div>
       </section>
 
-      <div style={{ background: '#f8fafc' }}>
-        <div className="container" style={{ maxWidth: '1120px', padding: '28px 20px 0' }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-            {GLOBAL_COUNTRIES.map((country) => (
-              <a
-                key={country.slug}
-                href={`#${country.slug}`}
-                style={{
-                  padding: '8px 14px',
-                  borderRadius: '20px',
-                  background: '#ffffff',
-                  border: '1px solid #e2e8f0',
-                  color: '#0f172a',
-                  textDecoration: 'none',
-                  fontSize: '0.9rem',
-                  fontWeight: 600,
-                }}
-              >
-                {country.flag} {country.shortName}
-              </a>
-            ))}
+      <section className="section-padding" style={{ backgroundColor: '#f8fafc' }}>
+        <div className="container" style={{ maxWidth: '1120px' }}>
+          <div className="section-header fade-in-up" style={{ textAlign: 'center', marginBottom: '28px' }}>
+            <h2 className="section-title" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.1rem)', margin: '0 0 10px 0' }}>
+              Choose a country
+            </h2>
+            <p className="section-subtitle" style={{ maxWidth: '720px', margin: '0 auto' }}>
+              Each country has its own page with the full feature breakdown, checklist and scope note.
+            </p>
           </div>
-        </div>
 
-        {GLOBAL_COUNTRIES.map((country, index) => (
-          <section
-            key={country.slug}
-            id={country.slug}
-            className="section-padding"
+          <div
             style={{
-              backgroundColor: index % 2 === 0 ? '#ffffff' : '#f8fafc',
-              borderTop: '1px solid #e2e8f0',
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gap: '16px',
             }}
           >
-            <div className="container" style={{ maxWidth: '1120px' }}>
-              <div className="section-header fade-in-up" style={{ marginBottom: '28px' }}>
-                <div
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '8px',
-                    padding: '6px 14px',
-                    borderRadius: '20px',
-                    background: 'rgba(2, 132, 199, 0.1)',
-                    color: '#0369a1',
-                    fontSize: '0.8rem',
-                    fontWeight: 700,
-                    marginBottom: '12px',
-                  }}
-                >
-                  {country.flag} {country.region}
-                </div>
-                <h2 className="section-title" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.1rem)', margin: '0 0 10px 0' }}>
-                  {country.name}
-                </h2>
-                <p
-                  className="section-subtitle"
-                  style={{ maxWidth: '820px', margin: '0 auto', color: 'var(--text-secondary)' }}
-                >
-                  {country.intro}
-                </p>
-              </div>
-
-              <div
-                className="fade-in-up"
+            {GLOBAL_COUNTRIES.map((country) => (
+              <Link
+                key={country.slug}
+                to={`/global/${country.slug}/`}
                 style={{
-                  display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-                  gap: '14px',
-                  marginBottom: '22px',
-                }}
-              >
-                {[
-                  ['Language', country.language],
-                  ['Payments', country.payments],
-                  ['App', country.appNote],
-                ].map(([label, value]) => (
-                  <div
-                    key={label}
-                    style={{
-                      padding: '16px 18px',
-                      borderRadius: '12px',
-                      background: '#ffffff',
-                      border: '1px solid #e2e8f0',
-                    }}
-                  >
-                    <div style={{ fontSize: '0.78rem', fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase', color: '#0369a1', marginBottom: '6px' }}>
-                      {label}
-                    </div>
-                    <div style={{ fontSize: '0.94rem', color: '#334155', lineHeight: 1.6 }}>{value}</div>
-                  </div>
-                ))}
-              </div>
-
-              <div
-                className="fade-in-up"
-                style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '16px' }}
-              >
-                {country.features.map((feature) => (
-                  <div
-                    key={feature.title}
-                    style={{
-                      padding: '18px 20px',
-                      borderRadius: '14px',
-                      background: '#ffffff',
-                      border: '1px solid #e2e8f0',
-                    }}
-                  >
-                    <h3 style={{ fontSize: '1.05rem', margin: '0 0 8px 0', color: '#0f172a' }}>{feature.title}</h3>
-                    <p style={{ margin: 0, fontSize: '0.94rem', lineHeight: 1.7, color: '#475569' }}>{feature.text}</p>
-                  </div>
-                ))}
-              </div>
-
-              <div
-                className="fade-in-up"
-                style={{
-                  marginTop: '22px',
-                  padding: '18px 22px',
+                  padding: '20px',
                   borderRadius: '14px',
                   background: '#ffffff',
                   border: '1px solid #e2e8f0',
+                  textDecoration: 'none',
+                  color: 'inherit',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '10px',
                 }}
               >
-                <div style={{ fontWeight: 700, color: '#0f172a', marginBottom: '10px' }}>Before you rely on any fuel-delivery service</div>
-                <ul style={{ margin: 0, paddingLeft: '20px', color: '#475569', fontSize: '0.94rem', lineHeight: 1.75 }}>
-                  {country.checklist.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-                <p style={{ margin: '14px 0 0', fontSize: '0.9rem', color: '#64748b', lineHeight: 1.65 }}>
-                  {country.note ||
-                    'Zyphuel’s physical operations are in Lahore, Pakistan. This guide is informational and is not a promise of delivery in this country.'}
-                </p>
-              </div>
-            </div>
-          </section>
-        ))}
-      </div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                  <span style={{ fontSize: '1.6rem' }}>{country.flag}</span>
+                  <span>
+                    <span style={{ display: 'block', fontWeight: 700, color: '#0f172a', fontSize: '1.05rem' }}>
+                      {country.name}
+                    </span>
+                    <span style={{ fontSize: '0.8rem', color: '#0369a1', fontWeight: 600 }}>{country.region}</span>
+                  </span>
+                </div>
+                <p style={{ margin: 0, fontSize: '0.92rem', lineHeight: 1.65, color: '#475569' }}>{country.intro}</p>
+                <span style={{ marginTop: 'auto', fontSize: '0.9rem', fontWeight: 700, color: '#0369a1' }}>
+                  Read the guide →
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
-      <section className="section-padding" style={{ backgroundColor: '#0f172a', color: '#f8fafc' }}>
+      <section className="section-padding" style={{ backgroundColor: '#ffffff' }}>
+        <div className="container" style={{ maxWidth: '1120px' }}>
+          <div className="section-header fade-in-up" style={{ textAlign: 'center', marginBottom: '28px' }}>
+            <h2 className="section-title" style={{ fontSize: 'clamp(1.5rem, 3vw, 2rem)', margin: '0 0 10px 0' }}>
+              What every country guide covers
+            </h2>
+            <p className="section-subtitle" style={{ maxWidth: '720px', margin: '0 auto' }}>
+              Six feature areas, explained for each market — plus a practical checklist and a clear
+              scope note.
+            </p>
+          </div>
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
+              gap: '16px',
+            }}
+          >
+            {TOPIC_FEATURES.map((feature, index) => (
+              <div
+                key={feature}
+                style={{
+                  padding: '18px 20px',
+                  borderRadius: '14px',
+                  background: '#f8fafc',
+                  border: '1px solid #e2e8f0',
+                }}
+              >
+                <div style={{ fontWeight: 700, color: '#0f172a', marginBottom: '6px' }}>0{index + 1}</div>
+                <div style={{ fontSize: '0.95rem', color: '#475569', lineHeight: 1.6 }}>{feature}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-padding" style={{ backgroundColor: '#f8fafc' }}>
         <div className="container" style={{ maxWidth: '1120px' }}>
           <div className="section-header fade-in-up" style={{ textAlign: 'center', marginBottom: '24px' }}>
-            <h2 className="section-title" style={{ color: '#f8fafc', fontSize: 'clamp(1.5rem, 3vw, 2rem)', margin: '0 0 10px 0' }}>
+            <h2 className="section-title" style={{ fontSize: 'clamp(1.5rem, 3vw, 2rem)', margin: '0 0 10px 0' }}>
               Frequently asked questions
             </h2>
-            <p className="section-subtitle" style={{ color: '#cbd5e1', maxWidth: '760px', margin: '0 auto' }}>
+            <p className="section-subtitle" style={{ color: 'var(--text-secondary)', maxWidth: '760px', margin: '0 auto' }}>
               Straight answers about where we operate, how the app works, and what you can order.
             </p>
           </div>
@@ -301,13 +256,13 @@ export default function GlobalGuidesPage() {
         </div>
       </section>
 
-      <section className="section-padding" style={{ backgroundColor: '#f8fafc' }}>
+      <section className="section-padding" style={{ backgroundColor: '#0f172a', color: '#f8fafc' }}>
         <div className="container" style={{ maxWidth: '1120px', textAlign: 'center' }}>
           <div className="section-header fade-in-up" style={{ marginBottom: '20px' }}>
-            <h2 className="section-title" style={{ fontSize: 'clamp(1.4rem, 2.6vw, 1.9rem)', margin: '0 0 10px 0' }}>
+            <h2 className="section-title" style={{ color: '#f8fafc', fontSize: 'clamp(1.4rem, 2.6vw, 1.9rem)', margin: '0 0 10px 0' }}>
               Need the order flow or the app?
             </h2>
-            <p className="section-subtitle" style={{ maxWidth: '720px', margin: '0 auto' }}>
+            <p className="section-subtitle" style={{ color: '#cbd5e1', maxWidth: '720px', margin: '0 auto' }}>
               Orders, delivery windows and support run from Lahore. The Android app is currently v{APP_VERSION}.
             </p>
           </div>

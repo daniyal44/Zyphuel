@@ -1,6 +1,6 @@
 # Global Content Master Plan — Country Pages, Sub-Pages, Blogs, Articles
 
-Status: plan (not yet implemented)
+Status: Phase 1 implemented 2026-12-27 — `/global/` hub plus 14 separate `/global/{country}/` pages.
 Scope: every country, with separate pages, sub-pages, blogs, sub-blogs, articles and sub-articles
 Owner: Zyphuel (website + Android app)
 Last updated: 2026-12-27
@@ -207,8 +207,9 @@ Additional rules:
 
 - **Phase 0 — plan (this document).** Commit/push. Done on 2026-12-27.
 - **Phase 1 — split the 14 existing countries into separate pages** (`/global/{country}/`),
-  keep `/global/` as a hub, add sub-page routes as stubs only if content exists. Verify build,
-  sitemap, schema, internal links, version guard; push.
+  keep `/global/` as a hub, add sub-page routes as stubs only if content exists. VERIFIED 2026-12-27:
+  14 country pages build, sitemap has 15 `/global/` URLs, each page carries the current app version
+  and no stale version; version check passes.
 - **Phase 2 — T1 sub-pages:** start with 2 topics per T1 country (delivery + emergency), then
   generator/fleet/app/payments in batches. 14 countries × 2–6 pages = 28–84 URLs, built and
   linked in batches.
