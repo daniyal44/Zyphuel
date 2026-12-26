@@ -45,7 +45,7 @@ export const SUB_PAGE_TOPICS = [
     ],
     different: (country) =>
       `Doorstep fuel is a niche, often regulated activity in ${country.name}. Local suppliers, licensing, insurance and transport rules may differ from Pakistan. Use this page to understand the model, then confirm with a licensed local provider before relying on it.`,
-    faqs: [
+    faqs: (country) => [
       {
         q: `Can I order 5 litres in ${country.name}?`,
         a: 'The 5–15 L range and 1 L steps are part of Zyphuel’s Pakistan order model. Whether a local provider offers the same range is a local question — verify with them.',
@@ -91,7 +91,7 @@ export const SUB_PAGE_TOPICS = [
     ],
     different: (country) =>
       `Emergency fuel and roadside assistance are heavily regulated and insurer-dependent. In ${country.name}, local roadside providers, fuel-supplier rules and insurance terms may differ. Confirm cover and local law before an emergency.`,
-    faqs: [
+    faqs: (country) => [
       {
         q: `How fast is emergency delivery in ${country.name}?`,
         a: 'Zyphuel’s Pakistan commitment is dispatch within 45 minutes. That commitment applies to Pakistan operations; do not assume it in this country.',
