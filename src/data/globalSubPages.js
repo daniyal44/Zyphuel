@@ -69,7 +69,7 @@ export const SUB_PAGE_TOPICS = [
     intro: (country) =>
       `Emergency/roadside delivery is the same metered idea under time pressure: a certified unit dispatches to the location, pumps a measured amount (5–15 L) into the supported target, and issues a QR/barcode invoice. In Pakistan the target is dispatch within 45 minutes, with support via the helpdesk/WhatsApp. This page explains the model for ${country.name} and what to verify before an emergency.`,
     includes: [
-      'Metered dispensing and a recorded litre count / QR-baricode invoice.',
+      'Metered dispensing and a recorded litre count / QR/barcode invoice.',
       '5–15 L per order in 1 L steps, across the four supported targets only.',
       'Pakistan delivery window: within 45 minutes. No urgent/express tier.',
       'Pakistan support: Mon–Thu 10:00–20:00, Fri 10:00–13:00 & 14:00–16:00, Sat–Sun 10:00–14:00; WhatsApp helpline 24/7 (+92 3230-112464).',
