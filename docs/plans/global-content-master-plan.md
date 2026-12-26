@@ -211,8 +211,9 @@ Additional rules:
   14 country pages build, sitemap has 15 `/global/` URLs, each page carries the current app version
   and no stale version; version check passes.
 - **Phase 2 — T1 sub-pages:** start with 2 topics per T1 country (delivery + emergency), then
-  generator/fleet/app/payments in batches. 14 countries × 2–6 pages = 28–84 URLs, built and
-  linked in batches.
+   generator/fleet/app/payments in batches. 14 countries × 2–6 pages = 28–84 URLs, built and
+   linked in batches. VERIFIED 2026-12-27: 28 sub-pages (delivery + emergency for all 14),
+   each with meta/schema/FAQ and sitemap entries; 43 `/global/` URLs total; version check passes.
 - **Phase 3 — T1 country blog:** 3 articles + 2 sub-articles per T1 country, published in batches
   of 2–3 countries after editorial review. Sub-articles as anchors unless they earn standalone URLs.
 - **Phase 4 — T2 expansion:** only countries with demand evidence; country page + 2 sub-pages +

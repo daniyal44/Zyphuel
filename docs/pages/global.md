@@ -12,9 +12,11 @@ than Pakistan, and it does not replace local advice on fuel, transport, insuranc
 
 ## Routes and entry points
 
-- URL: `/global/` (hub with country cards) and `/global/{country}/` (one page per country)
-  for all 14 countries: uae, saudi-arabia, qatar, kuwait, oman, bahrain, united-kingdom,
-  ireland, netherlands, united-states, canada, australia, new-zealand, germany.
+- URL: `/global/` (hub with country cards), `/global/{country}/` (one page per country) for all 14
+  countries: uae, saudi-arabia, qatar, kuwait, oman, bahrain, united-kingdom, ireland,
+  netherlands, united-states, canada, australia, new-zealand, germany.
+- Sub-pages: `/global/{country}/delivery/` and `/global/{country}/emergency/` for all 14 countries
+  (28 pages total), each with its own meta, schema, FAQ and sitemap entry.
 - Hub page: `src/pages/GlobalGuidesPage.jsx`
 - Country page: `src/pages/CountryGuidePage.jsx` (reads `:slug`, renders one country)
 - Content source: `src/data/globalGuides.js`
@@ -30,7 +32,12 @@ Each country page (`/global/{country}/`): scope note near the top, quick facts (
 payments, app), six feature explanations (doorstep delivery, emergency/roadside,
 automated/telemetered fleet delivery, generator refueling, app/web ordering,
 payments/receipts/support), a "before you rely on any fuel-delivery service" checklist, the
-Lahore/Pakistan disclaimer, CTAs, and links to the other country guides.
+Lahore/Pakistan disclaimer, CTAs, links to the two deep-dive sub-pages and to other country guides.
+
+Each sub-page (`/global/{country}/delivery/` and `/emergency/`): scope note, "what the model
+includes" list, step-by-step order/emergency flow, "what to check locally" list, a
+"what differs in this country" note, visible FAQ (matched to FAQPage schema), CTAs, and links
+back to the country page and hub.
 
 Countries: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (Gulf), United Kingdom, Ireland,
 Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (Pacific), Germany.
