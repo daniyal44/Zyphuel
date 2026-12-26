@@ -7,6 +7,7 @@ import { APP_VERSION, APP_SIZE, RELEASE_DATE, MIN_ANDROID } from './src/data/app
 import { ALL_SERVICE_FAQS } from './src/data/servicesFaqs.js'
 import { SERVICES_DEEP_DIVE, DOWNLOAD_DEEP_DIVE, ORDER_DEEP_DIVE } from './src/data/pageDeepDives.js'
 import { FUEL_SERVICE_PAGES } from './src/data/seoServicePages.js'
+import { globalFaqSchema } from './src/data/globalGuides.js'
 import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA, POSTAL_ADDRESS } from './src/data/companyInfo.js'
 import { clipTitle, clipDescription } from './src/utils/seoText.js'
 
@@ -266,6 +267,7 @@ const ROUTE_SOURCE_FILES = {
     'src/components/ServicesScrollAnimationSection.jsx',
     'src/components/ServicesSection3ScrollAnimation.jsx',
   ],
+  '/global/': ['src/pages/GlobalGuidesPage.jsx', 'src/data/globalGuides.js'],
   '/order/': ['src/pages/OrderPage.jsx', 'src/data/pageDeepDives.js', 'src/components/PageDeepDive.jsx', 'src/utils/officeHours.js'],
   '/contact/': ['src/pages/ContactPage.jsx', 'src/data/companyInfo.js'],
   '/download/': [
@@ -738,8 +740,41 @@ const ROUTES = [
       ]
     }
   },
-  {
-    path: '/download/',
+    {
+      path: '/global/',
+      outFile: 'dist/global/index.html',
+      title: 'Global Fuel Delivery Guides | Zyphuel Country-by-Country',
+      description:
+        'How Zyphuel’s metered doorstep fuel delivery, emergency dispatch, generator refueling and app work, explained country by country for an international audience. Operations in Lahore, Pakistan.',
+      keywords:
+        'fuel delivery guide by country, on-demand fuel delivery international, generator diesel delivery abroad, fuel delivery app global, Zyphuel global guides, doorstep fuel delivery UAE, fuel delivery Saudi Arabia, fuel delivery UK, fuel delivery USA, fuel delivery Canada, fuel delivery Australia, fuel delivery Germany',
+      canonical: `${DOMAIN}/global/`,
+      ogImage: `${DOMAIN}/images/og-social-card.webp`,
+      ogType: 'website',
+      schema: {
+        '@graph': [
+          WEBSITE_SCHEMA,
+          ORGANIZATION_SCHEMA,
+          LOCAL_BUSINESS_SCHEMA,
+          {
+            '@type': 'BreadcrumbList',
+            '@id': `${DOMAIN}/global/#breadcrumb`,
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+              { '@type': 'ListItem', position: 2, name: 'Global Guides', item: `${DOMAIN}/global/` },
+            ],
+          },
+          deepDiveWebPage(
+            '/global/',
+            'Global fuel delivery guides: Zyphuel explained country by country',
+            'How Zyphuel’s metered doorstep delivery, emergency dispatch, generator refueling and app model works, explained for an international audience. Operations are in Lahore, Pakistan.'
+          ),
+          globalFaqSchema(),
+        ],
+      },
+    },
+    {
+      path: '/download/',
     outFile: 'dist/download/index.html',
     title: 'Download Zyphuel APK | Doorstep Fuel App for Android',
     description: `Official Zyphuel Android APK v${APP_VERSION} (${APP_SIZE}, Android ${MIN_ANDROID}): live tracking, 45-minute dispatch and fuel price alerts.`,

@@ -29,6 +29,7 @@ const BlogArticlePage = lazy(() => import('./pages/BlogArticlePage'))
 // Commercial service landing pages. Each one answers a single service intent that
 // used to land on the homepage or /services/ (see src/data/seoServicePages.js).
 const FuelServiceLandingPage = lazy(() => import('./pages/FuelServiceLandingPage'))
+const GlobalGuidesPage = lazy(() => import('./pages/GlobalGuidesPage'))
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 
 function ScrollToTop() {
@@ -64,6 +65,8 @@ function App() {
             <Route path="/about/" element={<AboutPage />} />
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/services/" element={<ServicesPage />} />
+            <Route path="/global" element={<GlobalGuidesPage />} />
+            <Route path="/global/" element={<GlobalGuidesPage />} />
             <Route path="/order" element={<OrderPage />} />
             <Route path="/order/" element={<OrderPage />} />
             <Route path="/contact" element={<ContactPage />} />

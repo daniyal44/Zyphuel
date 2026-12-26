@@ -655,13 +655,19 @@ export default function ServicesPage() {
             </div>
 
             <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', marginTop: '36px', flexWrap: 'wrap' }}>
-              <Link to="/order/" className="btn btn-primary btn-lg">
-                <i className="fa-solid fa-truck-droplet"></i> Place Your Fuel Order Now
-              </Link>
-              <Link to="/contact/" className="btn btn-secondary btn-lg">
-                <i className="fa-solid fa-headset"></i> Need Custom B2B Contract?
-              </Link>
-            </div>
+                          <Link to="/order/" className="btn btn-primary btn-lg">
+                            <i className="fa-solid fa-truck-droplet"></i> Place Your Fuel Order Now
+                          </Link>
+                          <Link to="/global/" className="btn btn-secondary btn-lg">
+                            <i className="fa-solid fa-globe"></i> Global Fuel Guides
+                          </Link>
+                          <Link to="/contact/" className="btn btn-secondary btn-lg">
+                            <i className="fa-solid fa-headset"></i> Need Custom B2B Contract?
+                          </Link>
+                        </div>
+                        <p style={{ textAlign: 'center', margin: '16px 0 0', fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+                          Comparing options for another country? See the country-by-country guides for an international audience.
+                        </p>
           </div>
         </section>
 
