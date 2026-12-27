@@ -10,6 +10,7 @@ import { FUEL_SERVICE_PAGES } from './src/data/seoServicePages.js'
 import { GLOBAL_COUNTRIES, globalFaqSchema } from './src/data/globalGuides.js'
 import { SUB_PAGE_TOPICS, subPageFaqSchema } from './src/data/globalSubPages.js'
 import { getCountryPosts } from './src/data/countryPosts.js'
+import { getArticleSubArticles } from './src/data/articleSubArticles.js'
 import { featureSlug } from './src/utils/featureSlug.js'
 import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA, POSTAL_ADDRESS } from './src/data/companyInfo.js'
 import { clipTitle, clipDescription } from './src/utils/seoText.js'
@@ -319,6 +320,14 @@ const ROUTE_SOURCE_FILES = {
     'src/components/AppHeroScrollAnimation.jsx',
     'src/components/AppSection3ScrollAnimation.jsx',
   ],
+  ...Object.fromEntries(
+    articles.flatMap((article) =>
+      getArticleSubArticles(article).map((sub) => [
+        `/blog/${article.slug}/sub/${sub.slug}/`,
+        ['src/pages/ArticleSubArticlePage.jsx', 'src/data/articleSubArticles.js', 'src/data/articles.js'],
+      ])
+    )
+  ),
   '/blog/': ['src/pages/BlogListPage.jsx', 'src/data/articles.js', 'src/data/articles-2026-10-30.js'],
   '/privacy/': ['src/pages/PrivacyPolicyPage.jsx'],
   '/terms/': ['src/pages/TermsOfUsePage.jsx'],
@@ -431,6 +440,48 @@ function buildCountryGuideRoute(country) {
           `${country.name} fuel delivery guide`,
           `How Zyphuel’s fuel delivery model works in ${country.name}, explained for an international audience. Operations are in Lahore, Pakistan.`
         ),
+      ],
+    },
+  }
+}
+
+function buildArticleSubArticleRoute(article, sub) {
+  const path = `/blog/${article.slug}/sub/${sub.slug}/`
+  return {
+    path,
+    outFile: `dist${path}index.html`,
+    title: `${sub.title} | Zyphuel`,
+    description: sub.excerpt,
+    keywords: `${sub.title}, ${article.title}, Zyphuel fuel delivery, Lahore`,
+    canonical: `${DOMAIN}${path}`,
+    ogImage: `${DOMAIN}/images/og-social-card.webp`,
+    ogType: 'article',
+    schema: {
+      '@graph': [
+        WEBSITE_SCHEMA,
+        ORGANIZATION_SCHEMA,
+        LOCAL_BUSINESS_SCHEMA,
+        {
+          '@type': 'Article',
+          '@id': `${DOMAIN}${path}#article`,
+          url: `${DOMAIN}${path}`,
+          headline: sub.title,
+          description: sub.excerpt,
+          dateModified: sub.dateModified,
+          inLanguage: 'en',
+          author: { '@type': 'Organization', name: 'Zyphuel' },
+          publisher: { '@id': `${DOMAIN}/#organization` },
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${DOMAIN}${path}#breadcrumb`,
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${DOMAIN}/blog/` },
+            { '@type': 'ListItem', position: 3, name: article.title, item: `${DOMAIN}/blog/${article.slug}/` },
+            { '@type': 'ListItem', position: 4, name: sub.title, item: `${DOMAIN}${path}` },
+          ],
+        },
       ],
     },
   }
@@ -1483,8 +1534,11 @@ const ROUTES = [
       "url": `${DOMAIN}/404.html`
     }
   },
-  ...articles.map(article => {
-    const toISO = (dateStr) => {
+  ...articles.flatMap((article) =>
+      getArticleSubArticles(article).map((sub) => buildArticleSubArticleRoute(article, sub))
+    ),
+    ...articles.map(article => {
+        const toISO = (dateStr) => {
       const d = new Date(dateStr)
       return isNaN(d.getTime()) ? dateStr : d.toISOString().split('T')[0]
     }

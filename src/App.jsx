@@ -26,6 +26,7 @@ const TermsOfUsePage = lazy(() => import('./pages/TermsOfUsePage'))
 const DownloadPage = lazy(() => import('./pages/DownloadPage'))
 const BlogListPage = lazy(() => import('./pages/BlogListPage'))
 const BlogArticlePage = lazy(() => import('./pages/BlogArticlePage'))
+const ArticleSubArticlePage = lazy(() => import('./pages/ArticleSubArticlePage'))
 // Commercial service landing pages. Each one answers a single service intent that
 // used to land on the homepage or /services/ (see src/data/seoServicePages.js).
 const FuelServiceLandingPage = lazy(() => import('./pages/FuelServiceLandingPage'))
@@ -97,6 +98,8 @@ function App() {
             <Route path="/download/" element={<DownloadPage />} />
             <Route path="/blog" element={<BlogListPage />} />
             <Route path="/blog/" element={<BlogListPage />} />
+            <Route path="/blog/:articleSlug/sub/:sub" element={<ArticleSubArticlePage />} />
+            <Route path="/blog/:articleSlug/sub/:sub/" element={<ArticleSubArticlePage />} />
             <Route path="/blog/:slug" element={<BlogArticlePage />} />
             <Route path="/blog/:slug/" element={<BlogArticlePage />} />
             <Route path="/petrol-delivery-lahore/" element={<FuelServiceLandingPage pagePath="/petrol-delivery-lahore/" />} />

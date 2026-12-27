@@ -111,3 +111,14 @@ graph TD
 - **Read Time**: 10 min read
 - **Target Keywords**: `petrol price today pakistan`, `petrol price today lahore`, `today diesel rate pakistan`, `fuel delivery charges calculator`, `how much does petrol delivery cost`
 - **Documentation**: [`docs/pages/subpages/petrol-price-today-pakistan-fuel-delivery-cost-calculator.md`](./pages/subpages/petrol-price-today-pakistan-fuel-delivery-cost-calculator.md)
+
+### Sub-articles (2 per article)
+
+Each of the 18 main articles has two separate sub-article pages, generated from the same article data
+in `src/data/articleSubArticles.js` so they cannot drift:
+
+- `/blog/{article-slug}/sub/{article-slug}-key-takeaways/` — key takeaways, why it matters, and a note to read the full article.
+- `/blog/{article-slug}/sub/{article-slug}-faq/` — the article's FAQs in a focused Q&A page.
+
+All 36 are prerendered, included in the sitemap, carry Article + Breadcrumb schema, and show
+v2.6.4.0.0.508 (build 260400508) plus operations/Lahore scope notes.

@@ -223,6 +223,8 @@ Additional rules:
       country post pages and 84/84 feature pages; the 28 country sub-pages carry the version too.
    - Feature layer: 14 countries × 6 features = 84 `/global/{country}/features/{feature}/` pages,
       linked from each guide, each with schema/sitemap and the current version/build.
+   - Article sub-articles: 18 articles × 2 = 36 `/blog/{article}/sub/{slug}/` pages (key takeaways,
+      FAQ), generated from the same article data, with schema/sitemap and the current version/build.
 - **Phase 4 — T2 expansion:** only countries with demand evidence; country page + 2 sub-pages +
   1 article each.
 - **Phase 5 — T3 / demand-gated:** publish a country guide only with evidence and substance;
