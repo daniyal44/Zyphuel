@@ -53,6 +53,15 @@ Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (
 - To add a country: append posts to `src/data/countryPosts.js`; the country page shows a
   "Country blog" card automatically when posts exist.
 
+### Content ladder and version on every page
+
+- Ladder: country guide (6 features) → 2 sub-pages (delivery, emergency) → country blog index →
+  5 posts (3 articles + 2 sub-articles) per country.
+- Every visitor-facing article, sub-article, blog and sub-blog renders the current app version
+  from `src/data/appVersion.js` (v2.6.4.0.0.508 / build 260400508) — never hardcoded.
+- Verified: 18/18 `/blog/` article pages, 70/70 country blog post pages, and the 28 country
+  sub-pages all contain the current version and build.
+
 - 5 L minimum / 15 L maximum, +1 L step, chips 5/7/10/12/15.
 - Rs. 300 delivery fee for 5–10 L; 11L=320, 12L=340, 13L=360, 14L=380, 15L=400.
 - Fuel billed at OGRA ex-depot rate + Rs. 5.00/L.

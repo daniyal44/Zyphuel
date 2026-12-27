@@ -3,7 +3,7 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 import { useSEO } from '../hooks/useSEO'
 import { GLOBAL_COUNTRIES } from '../data/globalGuides'
 import { getCountryPost, getCountryPosts } from '../data/countryPosts'
-import { APP_VERSION } from '../data/appVersion'
+import { APP_VERSION, BUILD_NUMBER } from '../data/appVersion'
 
 const BRAND = 'https://zyphuel.netlify.app'
 
@@ -268,7 +268,7 @@ export default function CountryBlogPage() {
                 Need the order flow or the app?
               </h2>
               <p className="section-subtitle" style={{ maxWidth: '700px', margin: '0 auto' }}>
-                Orders run from Lahore. The Android app is currently v{APP_VERSION}.
+                Orders run from Lahore. The Android app is currently v{APP_VERSION} (build {BUILD_NUMBER}).
               </p>
             </div>
             <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -318,7 +318,7 @@ export default function CountryBlogPage() {
               {post.excerpt}
             </p>
             <div style={{ marginTop: '16px', fontSize: '0.9rem', color: '#64748b' }}>
-              Updated {post.dateModified} · Operations in Lahore, Pakistan
+              Updated {post.dateModified} · App v{APP_VERSION} (build {BUILD_NUMBER}) · Operations in Lahore, Pakistan
             </div>
           </div>
 
