@@ -37,7 +37,7 @@
   "license": "Apache-2.0",
   "scripts": {
     "dev": "vite",
-        "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node prerender.js && node scripts/nap-check.mjs && node scripts/indexnow.js",
+        "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node prerender.js && node scripts/inline-critical-css.mjs && node scripts/nap-check.mjs && node scripts/indexnow.js",
         "build:check-nap": "node scripts/nap-check.mjs",
     "gsc:index": "node scripts/gsc_indexing.js",
         "check:version": "node scripts/check-app-version.mjs",

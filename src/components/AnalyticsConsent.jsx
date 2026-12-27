@@ -16,16 +16,26 @@ import {
  */
 export default function AnalyticsConsent() {
   const [decision, setDecision] = useState('unknown')
+  const [ready, setReady] = useState(false)
+
+  useEffect(() => {
+    // Render the bar late (or on interaction) so it can never be the LCP element.
+    const timer = setTimeout(() => setReady(true), 8000)
+    return () => clearTimeout(timer)
+  }, [])
 
   useEffect(() => {
     setDecision(analyticsConsentDecision() || 'none')
   }, [])
 
-  if (decision !== 'none') return null
+  if (!ready || decision !== 'none') return null
 
   const accept = () => {
     grantAnalyticsConsent()
     setDecision('granted')
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new Event('zyphuel:ads-consent'))
+    }
   }
 
   const decline = () => {
