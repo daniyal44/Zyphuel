@@ -216,9 +216,9 @@ Additional rules:
    each with meta/schema/FAQ and sitemap entries; 43 `/global/` URLs total; version check passes.
 - **Phase 3 — T1 country blog:** 3 articles + 2 sub-articles per T1 country, published in batches
    of 2–3 countries after editorial review. Sub-articles as anchors unless they earn standalone URLs.
-   PILOT 2026-12-27: UAE, Saudi Arabia and the UK are live with 3 articles + 2 sub-articles
-   each (plus indexes); sitemap has 61 `/global/` URLs; version check passes. Remaining countries
-   follow in data-only batches.
+   PILOT 2026-12-27: UAE, Saudi Arabia, UK, Qatar and Germany are live with 3 articles +
+      2 sub-articles each (plus indexes); sitemap has 73 `/global/` URLs; version check passes.
+      Remaining countries follow in data-only batches.
 - **Phase 4 — T2 expansion:** only countries with demand evidence; country page + 2 sub-pages +
   1 article each.
 - **Phase 5 — T3 / demand-gated:** publish a country guide only with evidence and substance;
