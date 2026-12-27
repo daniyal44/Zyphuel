@@ -204,4 +204,8 @@ const postsFor = (country) => {
   ]
 }
 
+export function makeCountryPosts(country) {
+  return postsFor(country)
+}
+
 export const EXTRA_COUNTRY_POSTS = EXTRA_COUNTRIES.flatMap(postsFor)

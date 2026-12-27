@@ -23,6 +23,7 @@
 
 import { APP_VERSION } from './appVersion.js'
 import { EXTRA_COUNTRIES } from './extraCountries.js'
+import { WORLD_COUNTRIES } from './worldCountries.js'
 
 export const GLOBAL_COUNTRIES = [
   {
@@ -628,6 +629,7 @@ export const GLOBAL_COUNTRIES = [
     ],
   },
 ...EXTRA_COUNTRIES,
+  ...WORLD_COUNTRIES,
 ]
 
 export const GLOBAL_FAQS = [

@@ -216,12 +216,12 @@ Additional rules:
    each with meta/schema/FAQ and sitemap entries; 43 `/global/` URLs total; version check passes.
 - **Phase 3 — T1 country blog:** 3 articles + 2 sub-articles per T1 country, published in batches
    of 2–3 countries after editorial review. Sub-articles as anchors unless they earn standalone URLs.
-   PILOT 2026-12-27: All 18 countries are live with 3 articles + 2 sub-articles each
-      (plus indexes); sitemap has 271 `/global/` URLs; version check passes. All 18 countries are complete; remaining work is Phase 4/5 expansion with demand evidence.
+   PILOT 2026-12-27: All 153 countries are live with 3 articles + 2 sub-articles each
+      (plus indexes); sitemap has 2296 `/global/` URLs; version check passes. All 153 countries are complete; remaining work is Phase 4/5 expansion with demand evidence.
    - Version policy: every article/sub-article/blog/sub-blog page shows v2.6.4.0.0.508 (build
-      260400508) from `src/data/appVersion.js`. Verified 18/18 `/blog/` article pages, 90/90
-             country post pages and 108/108 feature pages; the 36 country sub-pages carry the version too.
-         - Feature layer: 18 countries × 6 features = 108 `/global/{country}/features/{feature}/` pages,
+      260400508) from `src/data/appVersion.js`. Verified 18/18 `/blog/` article pages, 765/765
+             country post pages and 918/918 feature pages; the 306 country sub-pages carry the version too.
+               - Feature layer: 153 countries × 6 features = 918 `/global/{country}/features/{feature}/` pages,
       linked from each guide, each with schema/sitemap and the current version/build.
    - Article sub-articles: 18 articles × 2 = 36 `/blog/{article}/sub/{slug}/` pages (key takeaways,
       FAQ), generated from the same article data, with schema/sitemap and the current version/build.

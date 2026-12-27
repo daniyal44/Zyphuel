@@ -10,6 +10,7 @@
 
 import { APP_VERSION } from './appVersion.js'
 import { EXTRA_COUNTRY_POSTS } from './extraCountryPosts.js'
+import { WORLD_COUNTRY_POSTS } from './worldPosts.js'
 
 const MANUAL_COUNTRY_POSTS = [
   {
@@ -2659,7 +2660,7 @@ const MANUAL_COUNTRY_POSTS = [
                             ],
                           },
                         ]
-                        export const COUNTRY_POSTS = [...MANUAL_COUNTRY_POSTS, ...EXTRA_COUNTRY_POSTS]
+                        export const COUNTRY_POSTS = [...MANUAL_COUNTRY_POSTS, ...EXTRA_COUNTRY_POSTS, ...WORLD_COUNTRY_POSTS]
 
                         export function getCountryPosts(slug) {
   return COUNTRY_POSTS.filter((post) => post.country === slug)
