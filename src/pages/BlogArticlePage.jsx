@@ -8,6 +8,7 @@ import { clipTitle, clipDescription } from '../utils/seoText'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 import { useToast } from '../context/ToastContext'
 import ReadingProgressBar from '../components/ReadingProgressBar'
+import AppGuide from '../components/AppGuide'
 import { APP_VERSION } from '../data/appVersion'
 
 export default function BlogArticlePage() {
@@ -533,6 +534,8 @@ export default function BlogArticlePage() {
         </div>
 
 
+
+        <AppGuide />
 
         {/* Related Articles & Fuel Guides Internal Web */}
         <div className="fade-in-up" style={{ marginTop: '2.5rem', paddingTop: '2rem', borderTop: '1px solid var(--border-color, #e0e0e0)' }}>

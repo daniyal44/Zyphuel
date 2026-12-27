@@ -167,3 +167,17 @@
 - **Tags for /download/**: `image_src`, `og:image`, `og:image:url`, `og:image:secure_url`, `og:image:type` (`image/jpeg`), `og:image:width` (`1200`), `og:image:height` (`630`), `og:image:alt`, `twitter:image`, `twitter:image:src` and `twitter:image:alt` all resolve to the new card. Verified in the built `dist/download/index.html`.
 - **APK unchanged**: the card is preview art only. The direct APK button still points to `/APK/Zyphuel.apk`, and the disabled Play “Launch Soon” / App Store “Coming Soon” badges are untouched.
 - **Unchanged**: page copy, pricing (5–15 L, Rs. 300–400 ladder, +Rs. 5.00/L markup), the single 45-minute window, 10:00 PM order cutoff and the schema graph.
+
+## 2026-12-28 — App guide: how to install and use the app
+
+- **Problem**: `/download/` had a four-step installation timeline but no end-to-end guide to setting the address, choosing fuel/volume, pricing/payment, tracking and support. Articles/sub-articles/country blogs had no app guidance; `/blog/` only had a download CTA.
+- **New shared component**: `src/components/AppGuide.jsx` with 8 static steps — download APK, install/allow unknown sources, open app/set Lahore address, choose fuel/vehicle/5–15 L, check price + fee, confirm payment (COD 5–10 L / advance digital 11–15 L), track the bowser (45 minutes, no express tier), receive/verify + WhatsApp 24/7.
+- **Integration**:
+  - `/download/`: `<AppGuide installComplete />` renders 6 steps (steps 3–8); steps 1–2 remain in the install timeline.
+  - `BlogArticlePage.jsx`: full 8-step guide after the author bio.
+  - `ArticleSubArticlePage.jsx`: full 8-step guide after the FAQ.
+  - `CountryBlogPage.jsx`: full 8-step guide after the FAQ on all 765 country blog/sub-blog pages.
+  - `BlogListPage.jsx`: compact 4-step guide after the download banner.
+- **Verified copy**: 5–15 L; Rs. 300 for 5–10 L, Rs. 320–400 for 11–15 L; COD 5–10 L, advance digital 11–15 L; one 45-minute window, no express; WhatsApp 24/7 `+92 3230-112464`; iOS in development and not on the App Store; direct APK `/APK/Zyphuel.apk`. The guide does not advertise an 8 AM–10 PM intake window.
+- **Verification**: build exit 0; `/download/` 6 steps; 54/54 main blog pages 8 steps; `/blog/` 1 compact 4-step guide; 765/765 country blog pages 8 steps; no guide overflow at 1280/390.
+- **Files**: `src/components/AppGuide.jsx` (new), `src/index.css` (`.app-guide` styles), `src/pages/DownloadPage.jsx`, `BlogArticlePage.jsx`, `ArticleSubArticlePage.jsx`, `CountryBlogPage.jsx`, `BlogListPage.jsx`.

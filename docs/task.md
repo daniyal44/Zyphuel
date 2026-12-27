@@ -161,6 +161,13 @@ This document serves as the centralized master tracking ledger for all completed
 - [ ] Owner: confirm the published street address matches the Google Business Profile listing; if not, change `COMPANY_INFO.address.streetAddress` only.
 - [x] Added editorial internal links from all 18 blog posts into the three new service pages (`src/data/blogServiceLinks.js` + one contextual paragraph per article, mapped 11 petrol / 6 diesel / 1 emergency).
 
+### 1.11 App Step-by-Step Guide (2026-12-28)
+- [x] Created `src/components/AppGuide.jsx` with 8 static steps (APK download, install, address, fuel/vehicle/5–15 L, price/fee, payment, tracking, receive/support) and a compact 4-step variant.
+- [x] Integrated `AppGuide` on `/download/` (6 steps, install timeline covers 1–2), every main article, every sub-article, all 765 country blog/sub-blog pages, and the `/blog/` index (compact 4 steps).
+- [x] Verified build exit 0; 6/8/4 step counts; 54/54 main blog and 765/765 country blog pages contain the guide; no overflow at 1280/390.
+- [x] Updated `docs/pages/download.md`, `docs/pages/blog.md`, `docs/changes.md`, `docs/memory.md`, `docs/task.md`, `docs/README.md`, and added `docs/reports/2026-12-28-app-guide.md`.
+- [x] Removed the stale `8 AM–10 PM` ordering phrase from `docs/pages/blog.md`; the guide/docs now use the nightly cutoff language without advertising an intake window.
+
 ### 1.10 Global Working-Hours Footer (2026-12-28)
 - [x] Exported the canonical three-row `SCHEDULE` from `OperatingScheduleCard.jsx` (Monday–Thursday, Friday with break, Saturday–Sunday).
 - [x] Added `FooterSchedule.jsx` and rendered it in the global footer via `Footer.jsx`, so every prerendered page (articles, sub-articles, blogs, sub-blogs, order page, country pages) shows the same grouped schedule and 24/7 WhatsApp link.

@@ -4,6 +4,7 @@ import { useSEO } from '../hooks/useSEO'
 import { GLOBAL_COUNTRIES } from '../data/globalGuides'
 import { getCountryPost, getCountryPosts } from '../data/countryPosts'
 import { APP_VERSION, BUILD_NUMBER } from '../data/appVersion'
+import AppGuide from '../components/AppGuide'
 
 const BRAND = 'https://zyphuel.netlify.app'
 
@@ -362,6 +363,8 @@ export default function CountryBlogPage() {
               ))}
             </div>
           </div>
+
+          <AppGuide />
 
           <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '36px' }}>
             <Link to={`/global/${country.slug}/blog/`} className="btn btn-secondary" style={{ minHeight: '48px' }}>

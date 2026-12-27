@@ -4,6 +4,7 @@ import { articles } from '../data/articles'
 import { useSEO } from '../hooks/useSEO'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 import { APP_VERSION } from '../data/appVersion'
+import AppGuide from '../components/AppGuide'
 
 export default function BlogListPage() {
   const [activeFilter, setActiveFilter] = useState('All')
@@ -154,8 +155,10 @@ export default function BlogListPage() {
             </Link>
           </div>
 
-          {/* Filters */}
-          <div className="blog-filters" data-reveal="up" data-reveal-delay="0.12">
+                    <AppGuide compact />
+
+                    {/* Filters */}
+                    <div className="blog-filters" data-reveal="up" data-reveal-delay="0.12">
             {['All', 'Zyphuel Energy', 'Zyphuel App & Guides', 'Generator & Utilities'].map(filter => (
               <button
                 key={filter}

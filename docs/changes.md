@@ -1649,3 +1649,13 @@ Acted directly on the owner's two local Search Console exports (`Coverage-2026-1
 - **Verification**: `npm run build` exit 0; `2,363 / 2,363` prerendered pages contain `.footer-schedule`; order and article pages at 1280px/390px have 3 rows, the Friday break, 0 elements outside the strip, and no `6:00 PM`.
 - **Docs**: this report, `docs/changes.md`, `docs/memory.md`, `docs/pages/order.md`, `docs/pages/home.md`, and `docs/README.md`.
 - **Activity Graph**: refreshed via `node scripts/make-activity-graph.mjs`.
+
+## Phase 32 (2026-12-28): App Step-by-Step Guide Across Download, Articles and Blogs
+
+- **Problem**: `/download/` had a four-step install timeline but no end-to-end guide to setting the address, choosing fuel/volume, pricing/payment, tracking and support. Articles/sub-articles/country blogs had no app guidance; `/blog/` only had a download CTA.
+- **New component**: `src/components/AppGuide.jsx` with 8 static steps — download APK, install/allow unknown sources, open app/set Lahore address, choose fuel/vehicle/5–15 L, check price + fee, confirm payment (COD 5–10 L / advance digital 11–15 L), track the bowser (45 minutes, no express tier), receive/verify + WhatsApp 24/7.
+- **Integration**: `/download/` renders 6 steps (`installComplete`, steps 3–8; steps 1–2 remain in the install timeline); `BlogArticlePage` and `ArticleSubArticlePage` render the full 8-step guide; `CountryBlogPage` renders it on all 765 country blog/sub-blog pages; `BlogListPage` renders a compact 4-step guide after the download banner.
+- **Verified copy**: 5–15 L; Rs. 300 for 5–10 L, Rs. 320–400 for 11–15 L; COD 5–10 L, advance digital 11–15 L; one 45-minute window, no express; WhatsApp 24/7 `+92 3230-112464`; iOS in development, not on the App Store; direct APK `/APK/Zyphuel.apk`. No 8 AM–10 PM intake window is advertised.
+- **Verification**: build exit 0; `/download/` 6 steps; 54/54 main blog pages 8 steps; `/blog/` 1 compact 4-step guide; 765/765 country blog pages 8 steps; no guide overflow at 1280/390.
+- **Docs**: `docs/reports/2026-12-28-app-guide.md`, `docs/pages/download.md`, `docs/pages/blog.md`, `docs/changes.md`, `docs/memory.md`, `docs/task.md`, and `docs/README.md`.
+- **Activity Graph**: refreshed via `node scripts/make-activity-graph.mjs`.

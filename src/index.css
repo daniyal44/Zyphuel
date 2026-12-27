@@ -1937,6 +1937,162 @@ textarea.form-control {
     background: #1eb259;
 }
 
+/* App step-by-step guide (download page, articles, sub-articles, country blogs) */
+.app-guide {
+    margin-top: 2.5rem;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 18px 40px -30px rgba(2, 132, 199, 0.45);
+}
+
+.app-guide__head {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.app-guide__icon {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    background: rgba(2, 132, 199, 0.12);
+    color: #0369a1;
+    font-size: 1.4rem;
+}
+
+.app-guide__eyebrow {
+    margin: 0 0 4px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #0284c7;
+}
+
+.app-guide h2 {
+    margin: 0;
+    font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.app-guide__lead {
+    margin: 6px 0 0;
+    max-width: 780px;
+    color: #475569;
+    font-size: 0.98rem;
+    line-height: 1.65;
+}
+
+.app-guide__steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.app-guide__step {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.app-guide__num {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: rgba(2, 132, 199, 0.12);
+    color: #0369a1;
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.app-guide__step h3 {
+    margin: 0 0 4px;
+    font-size: 1rem;
+    color: #0f172a;
+}
+
+.app-guide__step p {
+    margin: 0;
+    color: #475569;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.app-guide__note {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 14px 16px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    color: #1e3a8a;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.app-guide__note i {
+    flex: 0 0 auto;
+    margin-top: 3px;
+    color: #0369a1;
+}
+
+.app-guide__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.app-guide--compact .app-guide__steps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.app-guide--compact .app-guide__lead {
+    display: none;
+}
+
+.app-guide--compact .app-guide__step {
+    padding: 14px;
+}
+
+@media (max-width: 900px) {
+    .app-guide__steps {
+        grid-template-columns: 1fr;
+    }
+
+    .app-guide--compact .app-guide__steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .app-guide {
+        padding: 20px;
+    }
+
+    .app-guide__head {
+        flex-direction: column;
+    }
+
+    .app-guide--compact .app-guide__steps {
+        grid-template-columns: 1fr;
+    }
+}
+
 .footer-schedule__grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));

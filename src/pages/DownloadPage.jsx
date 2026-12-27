@@ -6,6 +6,7 @@ import { APP_VERSION, BUILD_NUMBER, TARGET_SDK, RELEASE_DATE, APP_SIZE, MIN_ANDR
 import AppHeroScrollAnimation from '../components/AppHeroScrollAnimation'
 import AppSection3ScrollAnimation from '../components/AppSection3ScrollAnimation'
 import PageDeepDive from '../components/PageDeepDive'
+import AppGuide from '../components/AppGuide'
 import { DOWNLOAD_DEEP_DIVE } from '../data/pageDeepDives'
 import './styles.css'
 
@@ -806,11 +807,18 @@ export default function DownloadPage() {
                 </div>
               </div>
             </div>
-          </div>
-        </section>
+                      </div>
+                    </section>
 
-        {/* App Technical Specifications Section */}
-        <section id="tech-specs" className="app-specs-section section-padding">
+                    {/* How to Use the App — Step by Step */}
+                    <section className="section-padding" style={{ backgroundColor: '#f8fafc' }}>
+                      <div className="container">
+                        <AppGuide installComplete />
+                      </div>
+                    </section>
+
+                    {/* App Technical Specifications Section */}
+                    <section id="tech-specs" className="app-specs-section section-padding">
           <div className="container">
             <div className="section-header fade-in-up">
               <div className="version-header-badge" style={{ background: 'rgba(14, 165, 233, 0.2)', color: '#38bdf8' }}>

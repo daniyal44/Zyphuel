@@ -61,7 +61,8 @@ This document defines the immutable business rules, operational constants, and a
   - Friday: 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM)
   - Saturday – Sunday: 10:00 AM – 2:00 PM
   - **Single source of truth**: `SCHEDULE` in `src/components/OperatingScheduleCard.jsx` is shared by the homepage card and the global footer strip (`FooterSchedule.jsx`). It always has exactly three grouped rows; never add a fourth per-day row or reintroduce a `6:00 PM` weekend time. The footer strip must render on every route.
-  - **Automated Dispatch & Support**: Dedicated WhatsApp customer helpline available 24/7 at `+92 3230-112464`.
+- **AppGuide invariant**: `src/components/AppGuide.jsx` is the single step-by-step app guide. Keep 5–15 L, Rs. 300 on 5–10 L / Rs. 320–400 on 11–15 L, COD 5–10 L / advance digital 11–15 L, one 45-minute window, no express tier, and WhatsApp 24/7 `+92 3230-112464`. Do not advertise an 8 AM–10 PM online intake window; the iOS app is not on the App Store and iPhone users order via the website.
+- **Automated Dispatch & Support**: Dedicated WhatsApp customer helpline available 24/7 at `+92 3230-112464`.
 
 ### 2.2 Coverage Area (Lahore Metropolitan)
 - DHA Lahore (Phase 1 through Phase 9 Prism)

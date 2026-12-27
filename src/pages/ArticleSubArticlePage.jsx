@@ -4,6 +4,7 @@ import { useSEO } from '../hooks/useSEO'
 import { articles } from '../data/articles'
 import { getArticleSubArticle, getArticleSubArticles } from '../data/articleSubArticles'
 import { APP_VERSION, BUILD_NUMBER } from '../data/appVersion'
+import AppGuide from '../components/AppGuide'
 
 const BRAND = 'https://zyphuel.netlify.app'
 
@@ -161,6 +162,8 @@ export default function ArticleSubArticlePage() {
               </div>
             </div>
           )}
+
+          <AppGuide />
 
           <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '36px' }}>
             <Link to={`/blog/${article.slug}/`} className="btn btn-primary" style={{ minHeight: '48px' }}>

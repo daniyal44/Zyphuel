@@ -167,6 +167,14 @@
   | `/diesel-delivery-lahore/` | 6 | generator refueling, generator vs LPG, telemetry fleet, diesel price per litre, generator consumption, winter diesel |
   | `/emergency-fuel-delivery-lahore/` | 1 | roadside emergency guide |
 
-- **Copy rules**: anchors are natural phrases inside real sentences ("doorstep petrol delivery in Lahore", "diesel delivery in Lahore for standby generators"), and every factual claim in them matches the locked rules — 5–15 L, Rs. 300 on 5–10 L, Rs. 320–400 on 11–15 L, OGRA + Rs. 5.00/L, one 45-minute window, 8 AM–10 PM ordering. No urgent/express tier, no new prices, no new areas.
+- **Copy rules**: anchors are natural phrases inside real sentences ("doorstep petrol delivery in Lahore", "diesel delivery in Lahore for standby generators"), and every factual claim in them matches the locked rules — 5–15 L, Rs. 300 on 5–10 L, Rs. 320–400 on 11–15 L, OGRA + Rs. 5.00/L, one 45-minute window and a nightly order cutoff (no advertised 8 AM–10 PM intake window). No urgent/express tier, no new prices, no new areas.
 - **Files**: `src/data/blogServiceLinks.js` (new), `src/pages/BlogArticlePage.jsx`.
 - **Verification**: 18/18 articles mapped (0 orphan keys, 0 invalid paths), build + `node prerender.js` (31 routes), and all 18 prerendered article HTML files contain the anchor text and the service `href`.
+
+## 2026-12-28 — App guide on articles, sub-articles, blogs and sub-blogs
+
+- **What changed**: every main article, every sub-article, and all 765 country blog/sub-blog pages now render the shared `AppGuide` after the body/FAQ. The blog index (`/blog/`) gets a compact 4-step guide after the download banner.
+- **Shared component**: `src/components/AppGuide.jsx` — 8 steps: download APK, install/allow unknown sources, open app/set Lahore address, choose fuel/vehicle/5–15 L, check price + fee, confirm payment (COD 5–10 L / advance digital 11–15 L), track the bowser (45 minutes, no express), receive/verify + WhatsApp 24/7.
+- **Verified copy**: 5–15 L; Rs. 300 for 5–10 L, Rs. 320–400 for 11–15 L; COD 5–10 L, advance digital 11–15 L; one 45-minute window, no express; WhatsApp 24/7 `+92 3230-112464`; iOS in development, not on the App Store; direct APK `/APK/Zyphuel.apk`. No 8 AM–10 PM intake window is advertised.
+- **Verification**: build exit 0; 54/54 main blog pages 8 steps; `/blog/` 1 compact 4-step guide; 765/765 country blog pages 8 steps; no guide overflow at 1280/390. `/download/` uses the same component with 6 steps because its install timeline already covers steps 1–2.
+- **Files**: `src/components/AppGuide.jsx` (new), `src/index.css`, `src/pages/BlogArticlePage.jsx`, `ArticleSubArticlePage.jsx`, `CountryBlogPage.jsx`, `BlogListPage.jsx`.
