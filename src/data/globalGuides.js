@@ -22,6 +22,7 @@
  */
 
 import { APP_VERSION } from './appVersion.js'
+import { EXTRA_COUNTRIES } from './extraCountries.js'
 
 export const GLOBAL_COUNTRIES = [
   {
@@ -626,6 +627,7 @@ export const GLOBAL_COUNTRIES = [
       'Verify licensing, insurance and regional transport rules.',
     ],
   },
+...EXTRA_COUNTRIES,
 ]
 
 export const GLOBAL_FAQS = [

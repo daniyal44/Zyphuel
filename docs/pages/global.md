@@ -46,8 +46,8 @@ Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (
 
 - Index: `/global/{country}/blog/` — lists a country's posts (articles and sub-articles).
 - Post: `/global/{country}/blog/{post}/` — Article schema, breadcrumbs, related posts, CTAs.
-- Data source: `src/data/countryPosts.js` (currently 70 posts across all 14 countries:
-  3 articles + 2 sub-articles each, plus 14 indexes).
+- Data source: `src/data/countryPosts.js` (currently 90 posts across 18 countries:
+  3 articles + 2 sub-articles each, plus 18 indexes).
 - Prerender/sitemap: blog indexes and posts are generated only for countries that have posts,
   so empty indexes are not published or indexed.
 - To add a country: append posts to `src/data/countryPosts.js`; the country page shows a
@@ -55,7 +55,7 @@ Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (
 
 ### Content ladder and version on every page
 
-- Feature pages (84): each of the 6 features per country gets its own page at
+- Feature pages (108): each of the 6 features per country gets its own page at
   `/global/{country}/features/{feature-slug}/` — full text, scope note, version/build, links to
   the guide, the two sub-pages, the country blog and the other features. Generated from
   `src/data/globalGuides.js` by `prerender.js` and served by `src/pages/CountryFeaturePage.jsx`.
@@ -63,8 +63,8 @@ Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (
   5 posts (3 articles + 2 sub-articles) per country.
 - Every visitor-facing article, sub-article, blog and sub-blog renders the current app version
   from `src/data/appVersion.js` (v2.6.4.0.0.508 / build 260400508) — never hardcoded.
-- Verified: 18/18 `/blog/` article pages, 70/70 country blog post pages, 84/84 feature pages,
-  and the 28 country sub-pages all contain the current version and build.
+- Verified: 18/18 `/blog/` article pages, 90/90 country blog post pages, 108/108 feature pages,
+  and the 36 country sub-pages all contain the current version and build.
 
 - 5 L minimum / 15 L maximum, +1 L step, chips 5/7/10/12/15.
 - Rs. 300 delivery fee for 5–10 L; 11L=320, 12L=340, 13L=360, 14L=380, 15L=400.
