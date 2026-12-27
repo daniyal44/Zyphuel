@@ -7,6 +7,7 @@ import BlogModal from '../components/BlogModal'
 import Carousel3D from '../components/Carousel3D'
 import ScrollAnimationSection from '../components/ScrollAnimationSection'
 import HeroGraphic from '../components/HeroGraphic'
+import OperatingScheduleCard from '../components/OperatingScheduleCard'
 import { useSEO } from '../hooks/useSEO'
 import { APP_VERSION } from '../data/appVersion'
 import { POSTAL_ADDRESS } from '../data/companyInfo'
@@ -876,63 +877,7 @@ export default function HomePage() {
             </div>
 
             {/* Right: Working Hours Schedule Card */}
-            <div style={{
-              background: 'rgba(255, 255, 255, 0.04)',
-              border: '1px solid rgba(255, 255, 255, 0.08)',
-              borderRadius: '16px',
-              padding: '20px 24px',
-              backdropFilter: 'blur(8px)'
-            }}>
-              <div style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '10px',
-                fontSize: '0.95rem',
-                fontWeight: 800,
-                color: '#38bdf8',
-                marginBottom: '14px',
-                borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-                paddingBottom: '10px'
-              }}>
-                <i className="fa-solid fa-clock"></i> Working Hours &amp; Timings
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '0.88rem' }}>
-                <div style={{ color: '#cbd5e1', fontWeight: 800, fontSize: '0.82rem', textTransform: 'uppercase', letterSpacing: '0.04em', marginTop: '2px' }}>
-                  Customer Support Desk &amp; Office Verification
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Monday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Tuesday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Wednesday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Thursday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 8:00 PM</strong>
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Friday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 1:00 PM &middot; 2:00 PM – 4:00 PM</strong>
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255, 255, 255, 0.05)', paddingBottom: '8px', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Saturday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 2:00 PM</strong>
-                </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px' }}>
-                  <span style={{ color: '#cbd5e1' }}>Sunday</span>
-                  <strong style={{ color: '#ffffff', textAlign: 'right' }}>10:00 AM – 2:00 PM</strong>
-                </div>
-                <p style={{ color: '#94a3b8', fontSize: '0.78rem', lineHeight: '1.55', margin: '10px 0 0', borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '10px' }}>
-                  Support desk hours: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM.
-                </p>
-              </div>
-            </div>
+                        <OperatingScheduleCard />
           </div>
         </div>
       </section>
