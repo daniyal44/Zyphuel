@@ -16,3 +16,5 @@ yarn-error.log*
 .freebuff/
 .cloud-attachments/
 .tmpseo/
+
+scratch/lh-*.json
