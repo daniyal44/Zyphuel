@@ -1,15 +1,18 @@
-const DAYS = [
-  { day: 'Monday', hours: '10:00 AM – 8:00 PM' },
-  { day: 'Tuesday', hours: '10:00 AM – 8:00 PM' },
-  { day: 'Wednesday', hours: '10:00 AM – 8:00 PM' },
-  { day: 'Thursday', hours: '10:00 AM – 8:00 PM' },
+const SCHEDULE = [
+  { id: 'mon-thu', days: 'Monday – Thursday', hours: '10:00 AM – 8:00 PM' },
   {
-    day: 'Friday',
+    id: 'friday',
+    days: 'Friday',
     slots: ['10:00 AM – 1:00 PM', '2:00 PM – 4:00 PM'],
-    break: '1:00 PM – 2:00 PM'
+    break: '1:00 PM – 2:00 PM',
+    tag: 'Half day'
   },
-  { day: 'Saturday', hours: '10:00 AM – 2:00 PM', short: true },
-  { day: 'Sunday', hours: '10:00 AM – 2:00 PM', short: true }
+  {
+    id: 'sat-sun',
+    days: 'Saturday – Sunday',
+    hours: '10:00 AM – 2:00 PM',
+    tag: 'Short days'
+  }
 ]
 
 /**
@@ -37,16 +40,14 @@ export default function OperatingScheduleCard() {
       </div>
 
       <dl className="schedule-list">
-        {DAYS.map((item) => (
+        {SCHEDULE.map((item) => (
           <div
-            key={item.day}
-            className={`schedule-row${item.break ? ' schedule-row--friday' : ''}${
-              item.short ? ' schedule-row--short' : ''
-            }`}
+            key={item.id}
+            className={`schedule-row${item.id === 'friday' ? ' schedule-row--friday' : ''}`}
           >
             <dt>
-              {item.day}
-              {item.short && <span className="schedule-tag">Short day</span>}
+              {item.days}
+              {item.tag && <span className="schedule-tag">{item.tag}</span>}
             </dt>
             <dd>
               {item.slots ? (
