@@ -46,8 +46,8 @@ Netherlands (Europe), United States, Canada (Americas), Australia, New Zealand (
 
 - Index: `/global/{country}/blog/` — lists a country's posts (articles and sub-articles).
 - Post: `/global/{country}/blog/{post}/` — Article schema, breadcrumbs, related posts, CTAs.
-- Data source: `src/data/countryPosts.js` (currently 10 posts across UAE and Saudi Arabia:
-  3 articles + 2 sub-articles each, plus 2 indexes).
+- Data source: `src/data/countryPosts.js` (currently 15 posts across UAE, Saudi Arabia and UK:
+  3 articles + 2 sub-articles each, plus 3 indexes).
 - Prerender/sitemap: blog indexes and posts are generated only for countries that have posts,
   so empty indexes are not published or indexed.
 - To add a country: append posts to `src/data/countryPosts.js`; the country page shows a
