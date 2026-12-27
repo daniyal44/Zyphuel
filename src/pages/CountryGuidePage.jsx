@@ -3,6 +3,7 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 import { useSEO } from '../hooks/useSEO'
 import { GLOBAL_COUNTRIES } from '../data/globalGuides'
 import { getCountryPosts } from '../data/countryPosts'
+import { featureSlug } from '../utils/featureSlug'
 import { APP_VERSION } from '../data/appVersion'
 
 const BRAND = 'https://zyphuel.netlify.app'
@@ -195,7 +196,15 @@ export default function CountryGuidePage() {
                 }}
               >
                 <h2 style={{ fontSize: '1.05rem', margin: '0 0 8px 0', color: '#0f172a' }}>{feature.title}</h2>
-                <p style={{ margin: 0, fontSize: '0.94rem', lineHeight: 1.7, color: '#475569' }}>{feature.text}</p>
+                <p style={{ margin: '0 0 10px 0', fontSize: '0.94rem', lineHeight: 1.7, color: '#475569' }}>
+                  {feature.text}
+                </p>
+                <Link
+                  to={`/global/${country.slug}/features/${featureSlug(feature.title)}/`}
+                  style={{ fontSize: '0.9rem', fontWeight: 700, color: '#0369a1', textDecoration: 'none' }}
+                >
+                  Read the full guide →
+                </Link>
               </div>
             ))}
           </div>

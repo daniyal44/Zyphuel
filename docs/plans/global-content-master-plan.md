@@ -219,8 +219,10 @@ Additional rules:
    PILOT 2026-12-27: All 14 countries are live with 3 articles + 2 sub-articles each
       (plus indexes); sitemap has 127 `/global/` URLs; version check passes. All 14 countries are complete; remaining work is Phase 4/5 expansion with demand evidence.
    - Version policy: every article/sub-article/blog/sub-blog page shows v2.6.4.0.0.508 (build
-      260400508) from `src/data/appVersion.js`. Verified 18/18 `/blog/` article pages and 70/70
-      country post pages; the 28 country sub-pages carry the version too.
+      260400508) from `src/data/appVersion.js`. Verified 18/18 `/blog/` article pages, 70/70
+      country post pages and 84/84 feature pages; the 28 country sub-pages carry the version too.
+   - Feature layer: 14 countries × 6 features = 84 `/global/{country}/features/{feature}/` pages,
+      linked from each guide, each with schema/sitemap and the current version/build.
 - **Phase 4 — T2 expansion:** only countries with demand evidence; country page + 2 sub-pages +
   1 article each.
 - **Phase 5 — T3 / demand-gated:** publish a country guide only with evidence and substance;
