@@ -19,9 +19,21 @@ export default function AnalyticsConsent() {
   const [ready, setReady] = useState(false)
 
   useEffect(() => {
-    // Render the bar late (or on interaction) so it can never be the LCP element.
-    const timer = setTimeout(() => setReady(true), 8000)
-    return () => clearTimeout(timer)
+    // Keep the bar out of the LCP path: it appears only after the first
+    // interaction or at most 15 s later, never as an automatic first paint.
+    let done = false
+    const show = () => {
+      if (done) return
+      done = true
+      setReady(true)
+    }
+    const timer = setTimeout(show, 15000)
+    const events = ['pointerdown', 'keydown', 'scroll', 'touchstart']
+    events.forEach((evt) => window.addEventListener(evt, show, { once: true, passive: true }))
+    return () => {
+      clearTimeout(timer)
+      events.forEach((evt) => window.removeEventListener(evt, show))
+    }
   }, [])
 
   useEffect(() => {

@@ -59,6 +59,27 @@ So the scores above are for the currently deployed build, not the latest 153-cou
 7. Reduce DOM size and unused JS/CSS (Font Awesome, AdSense).
 8. Re-run Lighthouse and target Performance 60+; CLS under 0.1 on article pages.
 
+## Later update (same day, after consent/CSS/reveal fixes)
+
+Local build, compressed static server, 2 runs per URL:
+
+| URL | Performance | LCP | FCP | TBT | CLS |
+| --- | --- | --- | --- | --- | --- |
+| Home | 50-55 | 3.1-3.4 s | 2.5-2.7 s | 2,100-2,240 ms | 0 |
+| Article | 62-70 | 2.3-2.5 s | 2.3-2.5 s | 98-411 ms | 1.00 (compressed run) |
+
+- Home LCP improved from 9-11 s to 3.1-3.4 s after removing the consent banner from
+  the LCP path (it now appears only on interaction or after 15 s).
+- Article LCP improved from 4.2 s to 2.3-2.5 s; uncompressed runs still show CLS 0.002.
+- The compressed-run CLS 1.00 is a footer shift; the same build uncompressed is 0.002.
+  It needs a dedicated CLS pass (footer/late asset), not a score guess.
+- Home TBT/SI remain high (2.1-2.2 s / 7.7-9.6 s) from the home scroll/canvas
+  animations and heavy shared data. Removing the reveal hook alone did not help
+  (TBT stayed ~2.1 s and accessibility dropped to 96), so the cost is in the hero/
+  scroll animation components, not the reveal hook.
+- 95 in every category is NOT reached. SEO/Accessibility/Best Practices are 100;
+  Performance is 50-70.
+
 ## Caveats
 
 Single lab run each; mobile emulation; network/ads vary. Scores are a snapshot, not a
