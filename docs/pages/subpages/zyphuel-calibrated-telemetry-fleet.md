@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Founder Muhammad Daniyal's agile micro-refueler fleet operates across DHA, Gulberg, Johar Town, Bahria Town, and Model Town. Delivered within within 45 minutes (single delivery window) with instant Raast, JazzCash, Easypaisa QR payments.
 >
-- **Market Intelligence**: New Petrol and Diesel Prices to remain effective Until December 28 - Daily Ausaf (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price rises by Rs2 per litre; diesel rate unchanged - samaa tv (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Weekly Fuel Price Trend: Petrol Rises Rs 4, Diesel Holds Steady - Pakwheels (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: LPG Prices in Pakistan: Latest Per-Kilogram and Cylinder Rates - Daily Ausaf (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol Price in Pakistan on December 25, 2026: Petrol Rises to Rs. 305 - Auto Power (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure

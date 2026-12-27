@@ -22,9 +22,9 @@
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Zyphuel Android APK (v2.6.4.0.0.508) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.
 >
-- **Market Intelligence**: New Petrol and Diesel Prices to remain effective Until December 28 - Daily Ausaf (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol price rises by Rs2 per litre; diesel rate unchanged - samaa tv (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Weekly Fuel Price Trend: Petrol Rises Rs 4, Diesel Holds Steady - Pakwheels (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: LPG Prices in Pakistan: Latest Per-Kilogram and Cylinder Rates - Daily Ausaf (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petrol Price in Pakistan on December 25, 2026: Petrol Rises to Rs. 305 - Auto Power (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
