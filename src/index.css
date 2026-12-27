@@ -2089,9 +2089,61 @@ textarea.form-control {
     }
 
     .app-guide--compact .app-guide__steps {
-        grid-template-columns: 1fr;
+            grid-template-columns: 1fr;
+        }
     }
-}
+
+    /* Global app guide (every page without an inline guide) */
+    .global-app-guide {
+        max-width: 1200px;
+        margin: 24px auto 0;
+        padding: 0 24px;
+    }
+
+    .global-app-guide summary {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 18px;
+        background: #ffffff;
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: 14px;
+        color: #0f172a;
+        font-weight: 800;
+        cursor: pointer;
+        list-style: none;
+        box-shadow: 0 12px 30px -24px rgba(2, 132, 199, 0.5);
+    }
+
+    .global-app-guide summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .global-app-guide summary i {
+        flex: 0 0 auto;
+        color: #0369a1;
+    }
+
+    .global-app-guide__hint {
+        margin-left: auto;
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: #64748b;
+    }
+
+    .global-app-guide__body {
+        margin-top: 14px;
+    }
+
+    @media (max-width: 640px) {
+        .global-app-guide {
+            padding: 0 16px;
+        }
+
+        .global-app-guide__hint {
+            display: none;
+        }
+    }
 
 .footer-schedule__grid {
     display: grid;

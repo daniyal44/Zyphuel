@@ -178,6 +178,7 @@
   - `ArticleSubArticlePage.jsx`: full 8-step guide after the FAQ.
   - `CountryBlogPage.jsx`: full 8-step guide after the FAQ on all 765 country blog/sub-blog pages.
   - `BlogListPage.jsx`: compact 4-step guide after the download banner.
+- **Global fallback**: every page without an inline guide (home, about, order, contact, services, country guides, country sub-pages/features, etc.) renders the full 8-step guide in a collapsed `<details>` above the footer via `GlobalAppGuide` in `App.jsx`; pages with an inline guide are skipped so it never duplicates.
 - **Verified copy**: 5–15 L; Rs. 300 for 5–10 L, Rs. 320–400 for 11–15 L; COD 5–10 L, advance digital 11–15 L; one 45-minute window, no express; WhatsApp 24/7 `+92 3230-112464`; iOS in development and not on the App Store; direct APK `/APK/Zyphuel.apk`. The guide does not advertise an 8 AM–10 PM intake window.
-- **Verification**: build exit 0; `/download/` 6 steps; 54/54 main blog pages 8 steps; `/blog/` 1 compact 4-step guide; 765/765 country blog pages 8 steps; no guide overflow at 1280/390.
-- **Files**: `src/components/AppGuide.jsx` (new), `src/index.css` (`.app-guide` styles), `src/pages/DownloadPage.jsx`, `BlogArticlePage.jsx`, `ArticleSubArticlePage.jsx`, `CountryBlogPage.jsx`, `BlogListPage.jsx`.
+- **Verification**: build exit 0; `/download/` 6 steps; 54/54 main blog pages 8 steps; `/blog/` 1 compact 4-step guide; 765/765 country blog pages 8 steps; 2,363/2,363 pages contain exactly one guide (1,542 global + 819 inline + 1 compact + 1 download); no guide overflow at 1280/390.
+- **Files**: `src/components/AppGuide.jsx` (new), `src/App.jsx` (`GlobalAppGuide`), `src/index.css` (`.app-guide`/`.global-app-guide` styles), `src/pages/DownloadPage.jsx`, `BlogArticlePage.jsx`, `ArticleSubArticlePage.jsx`, `CountryBlogPage.jsx`, `BlogListPage.jsx`.

@@ -163,8 +163,8 @@ This document serves as the centralized master tracking ledger for all completed
 
 ### 1.11 App Step-by-Step Guide (2026-12-28)
 - [x] Created `src/components/AppGuide.jsx` with 8 static steps (APK download, install, address, fuel/vehicle/5–15 L, price/fee, payment, tracking, receive/support) and a compact 4-step variant.
-- [x] Integrated `AppGuide` on `/download/` (6 steps, install timeline covers 1–2), every main article, every sub-article, all 765 country blog/sub-blog pages, and the `/blog/` index (compact 4 steps).
-- [x] Verified build exit 0; 6/8/4 step counts; 54/54 main blog and 765/765 country blog pages contain the guide; no overflow at 1280/390.
+- [x] Integrated `AppGuide` on `/download/` (6 steps, install timeline covers 1–2), every main article, every sub-article, all 765 country blog/sub-blog pages, and the `/blog/` index (compact 4 steps). `GlobalAppGuide` in `App.jsx` adds the full 8-step collapsed guide to every other page, skipping routes that already have an inline guide.
+- [x] Verified build exit 0; 6/8/4 step counts; 54/54 main blog and 765/765 country blog pages contain the guide; 2,363/2,363 pages contain exactly one guide (1,542 global + 819 inline + 1 compact + 1 download); no overflow at 1280/390.
 - [x] Updated `docs/pages/download.md`, `docs/pages/blog.md`, `docs/changes.md`, `docs/memory.md`, `docs/task.md`, `docs/README.md`, and added `docs/reports/2026-12-28-app-guide.md`.
 - [x] Removed the stale `8 AM–10 PM` ordering phrase from `docs/pages/blog.md`; the guide/docs now use the nightly cutoff language without advertising an intake window.
 

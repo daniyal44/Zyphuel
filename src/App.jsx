@@ -2,6 +2,7 @@ import { Routes, Route, useLocation } from 'react-router-dom'
 import { useEffect, lazy, Suspense } from 'react'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import AppGuide from './components/AppGuide'
 import InterestModal from './components/InterestModal'
 import AnalyticsConsent from './components/AnalyticsConsent'
 import ToastContainer from './components/Toast'
@@ -57,6 +58,39 @@ const RouteFallback = (
   </div>
 )
 
+const hasOwnAppGuide = (pathname) =>
+  /^\/download\/?$/.test(pathname) ||
+  /^\/blog\/?$/.test(pathname) ||
+  /^\/blog\/[^/]+\/?$/.test(pathname) ||
+  /^\/blog\/[^/]+\/sub\/[^/]+\/?$/.test(pathname) ||
+  /^\/global\/[^/]+\/blog\/[^/]+\/?$/.test(pathname)
+
+/**
+ * GlobalAppGuide
+ * --------------
+ * Every page gets the app guide. Pages that already render the inline guide
+ * (/download/, /blog/ and article/sub-article/country-post routes) are skipped
+ * so the guide never appears twice. Generic pages get a collapsed full guide
+ * above the footer: all 8 steps are in the HTML, one click away.
+ */
+function GlobalAppGuide() {
+  const { pathname } = useLocation()
+  if (hasOwnAppGuide(pathname)) return null
+
+  return (
+    <details className="global-app-guide">
+      <summary>
+        <i className="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+        <span>App Guide — Step by Step</span>
+        <span className="global-app-guide__hint">8 steps · install, order &amp; track</span>
+      </summary>
+      <div className="global-app-guide__body">
+        <AppGuide />
+      </div>
+    </details>
+  )
+}
+
 function App() {
   return (
     <ToastProvider>
@@ -109,7 +143,8 @@ function App() {
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Suspense>
-        <Footer />
+        <GlobalAppGuide />
+                <Footer />
         <InterestModal />
         <AnalyticsConsent />
         <ToastContainer />

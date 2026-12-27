@@ -173,8 +173,8 @@
 
 ## 2026-12-28 — App guide on articles, sub-articles, blogs and sub-blogs
 
-- **What changed**: every main article, every sub-article, and all 765 country blog/sub-blog pages now render the shared `AppGuide` after the body/FAQ. The blog index (`/blog/`) gets a compact 4-step guide after the download banner.
+- **What changed**: every main article, every sub-article, and all 765 country blog/sub-blog pages now render the shared `AppGuide` after the body/FAQ. The blog index (`/blog/`) gets a compact 4-step guide after the download banner. Every other page gets the full 8-step guide in a collapsed `<details>` above the footer via `GlobalAppGuide` in `App.jsx`, skipping pages that already have an inline guide.
 - **Shared component**: `src/components/AppGuide.jsx` — 8 steps: download APK, install/allow unknown sources, open app/set Lahore address, choose fuel/vehicle/5–15 L, check price + fee, confirm payment (COD 5–10 L / advance digital 11–15 L), track the bowser (45 minutes, no express), receive/verify + WhatsApp 24/7.
 - **Verified copy**: 5–15 L; Rs. 300 for 5–10 L, Rs. 320–400 for 11–15 L; COD 5–10 L, advance digital 11–15 L; one 45-minute window, no express; WhatsApp 24/7 `+92 3230-112464`; iOS in development, not on the App Store; direct APK `/APK/Zyphuel.apk`. No 8 AM–10 PM intake window is advertised.
-- **Verification**: build exit 0; 54/54 main blog pages 8 steps; `/blog/` 1 compact 4-step guide; 765/765 country blog pages 8 steps; no guide overflow at 1280/390. `/download/` uses the same component with 6 steps because its install timeline already covers steps 1–2.
-- **Files**: `src/components/AppGuide.jsx` (new), `src/index.css`, `src/pages/BlogArticlePage.jsx`, `ArticleSubArticlePage.jsx`, `CountryBlogPage.jsx`, `BlogListPage.jsx`.
+- **Verification**: build exit 0; 54/54 main blog pages 8 steps; `/blog/` 1 compact 4-step guide; 765/765 country blog pages 8 steps; 2,363/2,363 pages contain exactly one guide (1,542 global + 819 inline + 1 compact + 1 download); no guide overflow at 1280/390. `/download/` uses the same component with 6 steps because its install timeline already covers steps 1–2.
+- **Files**: `src/components/AppGuide.jsx` (new), `src/App.jsx` (`GlobalAppGuide`), `src/index.css`, `src/pages/BlogArticlePage.jsx`, `ArticleSubArticlePage.jsx`, `CountryBlogPage.jsx`, `BlogListPage.jsx`.
