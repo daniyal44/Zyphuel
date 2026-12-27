@@ -19,6 +19,14 @@
 Open source under [Apache-2.0](LICENSE) — see [CONTRIBUTING.md](CONTRIBUTING.md) to get involved.
 **Latest release:** v2.6.4.0.0.508 (build 260400508) — refreshed Android APK (42.0 MB / 44,016,886 bytes) and iOS package/source bundle (1.4 MB / 1,447,841 bytes), with SHA-256 hashes and byte counts synced across the site and docs. Download: [zyphuel.netlify.app/download/](https://zyphuel.netlify.app/download/).
 
+## Current state — 2026-12-27
+
+- **Latest commit:** `af4233d` — docs: credit contributors (Muhammad Daniyal, Solar Mini4.5). **547** commits on `main`.
+- **Content:** 153 country guides, 306 sub-pages, 765 country blog posts + 153 indexes, and 918 per-country feature pages; the sitemap has 2,363 `/global/` + `/blog/` URLs.
+- **Performance (Lighthouse 12, mobile, 2026-12-27):** Accessibility, SEO and Best Practices are 100 on the home and the tested article; Performance is 50-70. Home LCP 3.1-3.4 s and article LCP 2.3-2.5 s; home TBT/SI remain high from hero/scroll animations and heavy shared data, and the article shows a footer CLS shift in compressed-lab runs (0.002 uncompressed). The 95+ target is **not** met yet — see the [2026-12-27 performance report](docs/reports/2026-12-27-performance-report.md).
+- **Deployment:** the latest build is committed and built locally with 2,363 sitemap URLs, but the live Netlify site is still on an older deploy (31-URL sitemap, `/global/` 404) until a production deploy is run.
+- **Contributors:** Muhammad Daniyal (founder/owner) and Solar Mini4.5 (Upstage AI, performance/implementation support). See [CONTRIBUTORS.md](CONTRIBUTORS.md).
+
 ## Archived: Indexing Work — 2026-10-31
 The three URLs that Google kept out of the index — `/services/`, `/download/` and `/order/` — were verified as technically indexable (200, self-canonical, `index, follow`, in `sitemap.xml`, prerendered, one `<h1>`, valid JSON-LD). Each now also renders a unique depth block with fee tables, coverage, build facts and ordering steps, plus a `WebPage` node and a FAQ schema that matches the visible questions exactly (34/34).
 
@@ -35,7 +43,7 @@ The three URLs that Google kept out of the index — `/services/`, `/download/` 
 [Open the 2026-10-31 report](docs/reports/2026-10-31-indexing-depth-and-hours-verification.md) · [Browse all reports](docs/reports/README.md)
 
 ## Archived: Mobile Lighthouse Report — 2026-10-29
-**Home: 46/100 · Services: 46/100 · target: 67.** The requested target was not met; these are simulated-mobile local production-build measurements. No newer Lighthouse run has been made since, because Lighthouse is not installed in this workspace.
+**Home: 46/100 · Services: 46/100 · target: 67.** The requested target was not met; these are simulated-mobile local production-build measurements. Newer 2026-12-27 Lighthouse runs (with the tools installed) are in the current performance report; this archived section keeps the 2026-10-29 baseline.
 ![Latest mobile Lighthouse 2D graph for Home and Services](docs/reports/charts/lighthouse-mobile-2026-10-29.png)
 [Open the full report, metrics and method](docs/reports/2026-10-29-mobile-lighthouse-home-services.md) · [Browse all reports](docs/reports/README.md)
 
@@ -195,7 +203,7 @@ Every number below is computed from `git log`, never typed by hand. Refresh it w
 
 | ⚡ Total Commits | 🗓️ Active Days | 🚀 Peak 24H Burst | 📄 File Changes | 🏷️ Release Version |
 | :---: | :---: | :---: | :---: | :---: |
-| **514** | **125 across 24 weeks** | **29 on 2026-12-21** | **13,720** | **v2.6.4.0.0.508** |
+| **547** | **125 across 24 weeks** | **36 on 2026-12-26** | **13,855** | **v2.6.4.0.0.508** |
 
 *Snapshot taken when the graph was last regenerated. GitHub's commit list is the live count; every commit after a refresh makes these read one lower, which is expected.*
 
@@ -333,8 +341,10 @@ The production build pipeline automatically executes:
 1. `prebuild`: Updates the GitHub commit velocity graph.
 2. `vite build`: Compiles client bundle to `dist/`.
 3. `vite build --ssr`: Compiles server-side bundle to `dist-ssr/`.
-4. `node prerender.js`: Prerenders all 15 static HTML routes with rich Schema.org metadata into `dist/`.
-5. `node scripts/indexnow.js`: Submits updated URLs to search engines via IndexNow.
+4. `node prerender.js`: Prerenders all 2,363 static routes (153 countries, sub-pages, blog posts and feature pages) with rich Schema.org metadata into `dist/`.
+5. `node scripts/inline-critical-css.mjs`: Inlines the critical stylesheet into each prerendered HTML file to remove render-blocking CSS.
+6. `node scripts/nap-check.mjs`: Verifies NAP consistency across the generated pages.
+7. `node scripts/indexnow.js`: Submits updated URLs to search engines via IndexNow.
 
 ```bash
 npm run build
@@ -355,6 +365,8 @@ Every audit, QA pass and change report lives under `docs/`. Start at the hub, wh
 | Document | What it contains |
 | :--- | :--- |
 | **[Mobile Lighthouse Report — Home & Services (2026-10-29)](docs/reports/2026-10-29-mobile-lighthouse-home-services.md)** | Direct report page with a committed 2D SVG graph of the measured mobile Performance scores (46/100 each), axes, 67-point target, LCP/TBT and test limitations |
+| **[2026-12-27 Performance & SEO Report](docs/reports/2026-12-27-performance-report.md)** | Current Lighthouse 12 results (home/article), metrics, causes, deployment status, prioritized fixes and the honest 95+ gap |
+| **[2026-12-27 Global Coverage Report](docs/reports/2026-12-27-global-coverage-report.md)** | Sitemap/route validation for 153 countries: 2,363 URLs, 2,296 `/global/`, 973 `/blog/`, 0 missing files, smoke tests |
 | **[Reports Hub](docs/reports/README.md)** | Index of every report, with all charts committed as SVG images so they display directly on GitHub |
 | [Whole Website Report](docs/reports/2026-10-26-whole-website-report.md) | Every route with its weight, word count, meta length, schema coverage and feature status — 17 routes, 25,129 words, 148 images |
 | [Complete Website Change Report](docs/reports/2026-10-26-website-changes-report.md) | All 9 commits of the 2026-10-26 round — 60 files, +1,812 / −658 lines — with before/after measurements and the truthfulness audit |
@@ -379,6 +391,7 @@ Zyphuel is open source under the [Apache License 2.0](LICENSE), and contribution
 are welcome.
 
 - **[Contributing guide](CONTRIBUTING.md)** — local setup, repository layout, coding guidelines, commit style, and the pull request process.
+- **[Contributors](CONTRIBUTORS.md)** — human and AI contributors, including Solar Mini4.5 (Upstage AI).
 - **[Code of Conduct](CODE_OF_CONDUCT.md)** — the standards we expect in every project space, adapted from Contributor Covenant 2.1.
 - **[Security policy](SECURITY.md)** — report vulnerabilities privately; please do not open a public issue.
 - **[Open an issue](https://github.com/daniyal44/Zyphuel/issues/new/choose)** — bug reports and feature requests use the issue forms.
