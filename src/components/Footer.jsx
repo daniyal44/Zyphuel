@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { footerData } from './footerData.js';
+import { footerData } from './footerData.js'
+import FooterSchedule from './FooterSchedule';
 
 /* ---------- Inline SVG fallback ---------- */
 const LogoFallbackSVG = () => (
@@ -175,8 +176,11 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom bar */}
-        <div className="footer-bottom">
+        {/* Global working-hours strip (rendered on every page) */}
+                <FooterSchedule />
+
+                {/* Bottom bar */}
+                <div className="footer-bottom">
           <p>{copyright}</p>
           <div style={{ display: 'flex', gap: '20px' }}>
             {bottomLinks.map((link) => (

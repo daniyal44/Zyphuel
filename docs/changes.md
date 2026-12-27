@@ -1638,3 +1638,14 @@ Acted directly on the owner's two local Search Console exports (`Coverage-2026-1
 - **Result**: NAP consistency guard (`scripts/nap-check.mjs`) now validates 42 PostalAddress nodes across 33 HTML files with 0 mismatches. Build passes `npm run build` including Vite build, SSR build, prerender, and NAP guard.
 - **Verification**: Full `npm run build` run: Vite build ✓, SSR build ✓, prerender.js ✓ (32 routes), NAP guard ✓ (0 field mismatches, 42 nodes match), IndexNow dispatched. All 32 routes prerendered with consistent schema.
 - **Docs updated**: `docs/changes.md` Phase 30 entry added documenting the consolidation.
+
+## Phase 31 (2026-12-28): Global Working-Hours Footer — One Schedule, Every Page
+
+- **Problem**: the homepage had a separate Operating Schedule card, but articles, sub-articles, blogs, sub-blogs and the order page did not show a consistent grouped schedule. Some copies still carried the old seven-row list, and the homepage left-hand copy incorrectly showed Saturday–Sunday as `10:00 AM – 6:00 PM` instead of `10:00 AM – 2:00 PM`.
+- **Shared data**: `src/components/OperatingScheduleCard.jsx` now exports `SCHEDULE` with exactly three rows: Monday–Thursday 10:00 AM – 8:00 PM; Friday 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM with a 1:00 PM – 2:00 PM break and `Half day` tag; Saturday–Sunday 10:00 AM – 2:00 PM with a `Short days` tag.
+- **Global rendering**: new `src/components/FooterSchedule.jsx` consumes the same `SCHEDULE` array and is rendered by `src/components/Footer.jsx` after the footer grid. The footer is light-themed, so the strip uses a white card and dark typography. It appears on every prerendered page, including articles, sub-articles, blogs, sub-blogs and `/order/`.
+- **Copy correction**: the homepage left-hand paragraph now says `Saturday–Sunday 10:00 AM – 2:00 PM`; the old `6:00 PM` value was removed. No `6:00 PM` remains in `src` or `dist`.
+- **No online-intake advertising**: the strip advertises only the customer support desk schedule and the 24/7 WhatsApp emergency line. It does not reintroduce an `8:00 AM – 10:00 PM` online order-intake window.
+- **Verification**: `npm run build` exit 0; `2,363 / 2,363` prerendered pages contain `.footer-schedule`; order and article pages at 1280px/390px have 3 rows, the Friday break, 0 elements outside the strip, and no `6:00 PM`.
+- **Docs**: this report, `docs/changes.md`, `docs/memory.md`, `docs/pages/order.md`, `docs/pages/home.md`, and `docs/README.md`.
+- **Activity Graph**: refreshed via `node scripts/make-activity-graph.mjs`.

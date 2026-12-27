@@ -56,6 +56,11 @@ All 13 core documentation files are consolidated directly in this directory (`do
 | **Terms of Use** | `/terms/` | `src/pages/TermsOfUsePage.jsx` | [`docs/pages/terms-of-use.md`](./pages/terms-of-use.md) |
 | **HTML Sitemap (Retired)** | `/sitemap/` (Decommissioned) | Archived / Removed | [`docs/pages/sitemap.md`](./pages/sitemap.md) |
 | **404 Not Found** | `/404.html` | `src/pages/NotFoundPage.jsx` | [`docs/pages/not-found.md`](./pages/not-found.md) |
+| **Global Footer / Working Hours** | every page | `src/components/FooterSchedule.jsx` (data: `OperatingScheduleCard.jsx`) | [`docs/reports/2026-12-28-global-schedule-footer.md`](./reports/2026-12-28-global-schedule-footer.md) |
+
+> **Global footer strip**: every prerendered page includes the same three grouped support-desk rows
+> (Monday–Thursday, Friday with break, Saturday–Sunday) and the 24/7 WhatsApp link. The data is shared
+> with the homepage card via `SCHEDULE`, so the two cannot drift.
 
 ---
 

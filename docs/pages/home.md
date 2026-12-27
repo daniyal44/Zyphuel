@@ -92,7 +92,8 @@
 - Mobile 390px: outer card 362px, single 320px column, schedule card 320×683, no element outside the card.
 - Build exit 0; exactly 3 schedule rows (Monday–Thursday, Friday, Saturday–Sunday), Friday contains both shifts and the break chip, and the left copy no longer contains the wrong `6:00 PM` value.
 
-**Note:** the live Netlify deployment was still serving the older build (`2.6.4.0.0.421`) at the time of writing; this markup is in the current build and appears after the next production deploy.
+- **Note:** the live Netlify deployment was still serving the older build (`2.6.4.0.0.421`) at the time of writing; this markup is in the current build and appears after the next production deploy.
+- **Global footer**: the same grouped schedule is also rendered sitewide by `src/components/FooterSchedule.jsx` in the global footer, so articles, sub-articles, blogs, sub-blogs and the order page show the identical three rows. See `docs/reports/2026-12-28-global-schedule-footer.md`.
 
 ---
 

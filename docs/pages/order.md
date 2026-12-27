@@ -287,6 +287,12 @@ The ask is neutral and identical for every customer — no incentive, no discoun
 `OrderPage`'s fallback `todaySchedule` now reads `8:00 AM – 10:00 PM`, matching `checkOfficeHours()`
 after the schedule change (Mon–Thu desk/order to 10 PM, Fri–Sun desk 10 AM–6 PM, order intake daily 8 AM–10 PM).
 
+> **Superseded 2026-12-28**: that note is outdated. The online order intake window is not advertised
+> (the 10:00 PM – 8:00 AM cutoff is a functional gate, not a schedule). The only advertised hours are
+> the customer support desk: Monday–Thursday 10:00 AM – 8:00 PM, Friday 10:00 AM – 1:00 PM &
+> 2:00 PM – 4:00 PM (break 1:00 PM – 2:00 PM), Saturday–Sunday 10:00 AM – 2:00 PM. The global footer
+> renders exactly these three grouped rows on every page.
+
 ## 2026-10-31 — Ordering guide block, HowTo cleanup and FAQ alignment
 
 - **New content**: `<PageDeepDive {...ORDER_DEEP_DIVE} />` renders the six-step order flow, the volume-by-volume delivery fee table, payment options by volume (COD 5–10 L, advance digital 11–15 L, corporate invoicing), the 10:00 PM cut-off explanation and what the QR/barcoded invoice contains.

@@ -1,4 +1,4 @@
-const SCHEDULE = [
+export const SCHEDULE = [
   { id: 'mon-thu', days: 'Monday – Thursday', hours: '10:00 AM – 8:00 PM' },
   {
     id: 'friday',

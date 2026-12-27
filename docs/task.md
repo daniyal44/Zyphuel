@@ -160,3 +160,10 @@ This document serves as the centralized master tracking ledger for all completed
 - [ ] Consolidate the rest of the duplicated Organization/LocalBusiness graph (`prerender.js` vs `useSEO.js`) into one shared module — the address no longer drifts, the other fields still can.
 - [ ] Owner: confirm the published street address matches the Google Business Profile listing; if not, change `COMPANY_INFO.address.streetAddress` only.
 - [x] Added editorial internal links from all 18 blog posts into the three new service pages (`src/data/blogServiceLinks.js` + one contextual paragraph per article, mapped 11 petrol / 6 diesel / 1 emergency).
+
+### 1.10 Global Working-Hours Footer (2026-12-28)
+- [x] Exported the canonical three-row `SCHEDULE` from `OperatingScheduleCard.jsx` (Monday–Thursday, Friday with break, Saturday–Sunday).
+- [x] Added `FooterSchedule.jsx` and rendered it in the global footer via `Footer.jsx`, so every prerendered page (articles, sub-articles, blogs, sub-blogs, order page, country pages) shows the same grouped schedule and 24/7 WhatsApp link.
+- [x] Corrected the homepage copy: Saturday–Sunday is `10:00 AM – 2:00 PM`, not `6:00 PM`.
+- [x] Verified `2,363 / 2,363` prerendered pages contain `.footer-schedule`; order/article pages at 1280px/390px have 3 rows, the Friday break, 0 overflow, and no `6:00 PM`.
+- [x] Updated `docs/changes.md`, `docs/memory.md`, `docs/pages/order.md`, `docs/pages/home.md`, `docs/README.md`, and added `docs/reports/2026-12-28-global-schedule-footer.md`.
