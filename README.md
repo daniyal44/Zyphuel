@@ -21,7 +21,7 @@ Open source under [Apache-2.0](LICENSE) — see [CONTRIBUTING.md](CONTRIBUTING.m
 
 ## Current state — 2026-12-27
 
-- **Latest commit:** `af4233d` — docs: credit contributors (Muhammad Daniyal, Solar Mini4.5). **547** commits on `main`.
+- **Latest commit:** `2d3e6af` — docs(readme): sync current commits, coverage, performance and contributors. **549** commits on `main`.
 - **Content:** 153 country guides, 306 sub-pages, 765 country blog posts + 153 indexes, and 918 per-country feature pages; the sitemap has 2,363 `/global/` + `/blog/` URLs.
 - **Performance (Lighthouse 12, mobile, 2026-12-27):** Accessibility, SEO and Best Practices are 100 on the home and the tested article; Performance is 50-70. Home LCP 3.1-3.4 s and article LCP 2.3-2.5 s; home TBT/SI remain high from hero/scroll animations and heavy shared data, and the article shows a footer CLS shift in compressed-lab runs (0.002 uncompressed). The 95+ target is **not** met yet — see the [2026-12-27 performance report](docs/reports/2026-12-27-performance-report.md).
 - **Deployment:** the latest build is committed and built locally with 2,363 sitemap URLs, but the live Netlify site is still on an older deploy (31-URL sitemap, `/global/` 404) until a production deploy is run.
@@ -203,7 +203,7 @@ Every number below is computed from `git log`, never typed by hand. Refresh it w
 
 | ⚡ Total Commits | 🗓️ Active Days | 🚀 Peak 24H Burst | 📄 File Changes | 🏷️ Release Version |
 | :---: | :---: | :---: | :---: | :---: |
-| **547** | **125 across 24 weeks** | **36 on 2026-12-26** | **13,855** | **v2.6.4.0.0.508** |
+| **549** | **125 across 24 weeks** | **38 on 2026-12-26** | **13,868** | **v2.6.4.0.0.508** |
 
 *Snapshot taken when the graph was last regenerated. GitHub's commit list is the live count; every commit after a refresh makes these read one lower, which is expected.*
 
