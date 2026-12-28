@@ -17,14 +17,14 @@
 
 <!-- ZYPHUEL_FUEL_UPDATE_START -->
 > [!NOTE]
-> **⚡ Live Daily Fuel Intelligence & Market Monitor (December 27, 2026)**
+> **⚡ Live Daily Fuel Intelligence & Market Monitor (December 28, 2026)**
 > - **Operational SLA**: Within 45 Mins (single delivery window) across Lahore.
 > - **Verified Parameters**: Strictly 5L min to 15L max per order. Delivery charges: fixed Rs. 300.00 up to 10L, strictly scaled Rs. 320.00–Rs. 400.00 (+Rs. 20/L) for 11L–15L Max.
 > - **Summary**: Certified hazardous materials handling: Positive-displacement calibrated dispensing and sealed utilities. Strict 5L min to 15L max per dispatch with fixed Rs. 300 fee up to 10L, avoiding hazardous loose decanting.
 >
+- **Market Intelligence**: Cement, Fertilizer, Oil and Gas: Understanding PSX's Biggest Sectors - Investify (Google News (Petrol Price Pakistan))
+- **Market Intelligence**: Petroleum division orders third-party forensic audit of Sui gas companies' revenue requirements - Bol News (Google News (Petrol Price Pakistan))
 - **Market Intelligence**: Weekly Fuel Price Trend: Petrol Rises Rs 4, Diesel Holds Steady - Pakwheels (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: LPG Prices in Pakistan: Latest Per-Kilogram and Cylinder Rates - Daily Ausaf (Google News (Petrol Price Pakistan))
-- **Market Intelligence**: Petrol Price in Pakistan on December 25, 2026: Petrol Rises to Rs. 305 - Auto Power (Google News (Petrol Price Pakistan))
 <!-- ZYPHUEL_FUEL_UPDATE_END -->
 
 ## Pillar Guide Architecture & Content Structure
