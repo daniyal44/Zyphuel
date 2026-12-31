@@ -16,16 +16,17 @@
 
 > **Zyphuel** is Pakistan’s premier on-demand doorstep fuel delivery and petroleum energy logistics platform. Engineered for Lahore’s residential, commercial, and industrial landscape, Zyphuel eliminates traditional petrol pump queues, pump short-fueling, and power blackout generator downtime by dispatching certified, double-walled mobile micro-bowsers fitted with 0.01L calibrated positive-displacement flow meters directly to your GPS coordinates within 45 minutes.
 **Quick start:** Node.js 18+ · `npm install` · `npm run dev` → <http://localhost:5173>.
-Open source under [Apache-2.0](LICENSE) — see [CONTRIBUTING.md](CONTRIBUTING.md) to get involved.
+Open source under [Apache-2.0](LICENSE) — see [CONTRIBUTING.md](.md%20files/CONTRIBUTING.md) to get involved.
 **Latest release:** v2.6.4.0.0.508 (build 260400508) — refreshed Android APK (42.0 MB / 44,016,886 bytes) and iOS package/source bundle (1.4 MB / 1,447,841 bytes), with SHA-256 hashes and byte counts synced across the site and docs. Download: [zyphuel.netlify.app/download/](https://zyphuel.netlify.app/download/).
 
-## Current state — 2026-12-27
+## Current state — 2026-12-31
 
-- **Latest commit:** `2d3e6af` — docs(readme): sync current commits, coverage, performance and contributors. **549** commits on `main`.
-- **Content:** 153 country guides, 306 sub-pages, 765 country blog posts + 153 indexes, and 918 per-country feature pages; the sitemap has 2,363 `/global/` + `/blog/` URLs.
-- **Performance (Lighthouse 12, mobile, 2026-12-27):** Accessibility, SEO and Best Practices are 100 on the home and the tested article; Performance is 50-70. Home LCP 3.1-3.4 s and article LCP 2.3-2.5 s; home TBT/SI remain high from hero/scroll animations and heavy shared data, and the article shows a footer CLS shift in compressed-lab runs (0.002 uncompressed). The 95+ target is **not** met yet — see the [2026-12-27 performance report](docs/reports/2026-12-27-performance-report.md).
-- **Deployment:** the latest build is committed and built locally with 2,363 sitemap URLs, but the live Netlify site is still on an older deploy (31-URL sitemap, `/global/` 404) until a production deploy is run.
-- **Contributors:** Muhammad Daniyal (founder/owner) and Solar Mini4.5 (Upstage AI, performance/implementation support). See [CONTRIBUTORS.md](CONTRIBUTORS.md).
+- **Latest commit (snapshot):** `64aeb95` — merge of `origin/main` (automated sync). **565** commits on `main` at snapshot; history starts 2026-07-11.
+- **Content:** 153 country guides, 306 sub-pages, 765 country blog posts + 153 country blog indexes, and 918 per-country feature pages. The sitemap has **2,363** unique URLs: 2,296 under `/global/` (1 hub + 153 guides + 306 sub-pages + 153 blog indexes + 765 posts + 918 features) and 973 `/blog/` URLs, many of them country blog paths under `/global/.../blog/`; 0 missing build files.
+- **Performance (Lighthouse 12, mobile):** the live deploy is stale, so its scores are low (`/` 43 Performance / 92 SEO / 100 Accessibility / 79 Best Practices; `/blog/future-of-fuel-delivery-lahore/` 32 / 100 / 100 / 79). Local builds after the 2026-12-27 fixes measure **50–55** home and **62–70** article Performance, with LCP 3.1–3.4 s (home) and 2.3–2.5 s (article). The 95+ target is **not** met yet — see the [2026-12-27 performance report](.md%20files/docs/reports/2026-12-27-performance-report.md).
+- **Deployment:** the local build contains all 2,363 sitemap URLs, but the live Netlify site is still on an older deploy (31-URL sitemap, `/global/` 404) — verified 2026-12-31. A production deploy is required before the global routes are reachable.
+- **Recent changes:** the 8-step app guide now appears on `/download/`, every main article/sub-article, all 765 country blog posts, a compact 4-step version on `/blog/`, and as a collapsed global fallback on every other page. A single grouped working-hours footer (Mon–Thu / Fri / Sat–Sun, with the Friday break) is rendered on all 2,363 prerendered pages. Fuel-price intelligence is auto-updated daily.
+- **Contributors:** Muhammad Daniyal (founder/owner) and Solar Mini4.5 (Upstage AI, performance/implementation support). See [CONTRIBUTORS.md](.md%20files/CONTRIBUTORS.md).
 
 ## Archived: Indexing Work — 2026-10-31
 The three URLs that Google kept out of the index — `/services/`, `/download/` and `/order/` — were verified as technically indexable (200, self-canonical, `index, follow`, in `sitemap.xml`, prerendered, one `<h1>`, valid JSON-LD). Each now also renders a unique depth block with fee tables, coverage, build facts and ordering steps, plus a `WebPage` node and a FAQ schema that matches the visible questions exactly (34/34).
@@ -37,23 +38,23 @@ The three URLs that Google kept out of the index — `/services/`, `/download/` 
 | `/order/` | 1,262 | not indexed |
 | `/contact/` | 684 | indexed |
 
-![Index coverage audit: unique on-page words vs index status](docs/reports/charts/index-audit-2026-10-30.png)
+![Index coverage audit: unique on-page words vs index status](.md%20files/docs/reports/charts/index-audit-2026-10-30.png)
 
-![Doorstep delivery fee by order volume](docs/reports/charts/delivery-fee-band-2026-10-30.png)
-[Open the 2026-10-31 report](docs/reports/2026-10-31-indexing-depth-and-hours-verification.md) · [Browse all reports](docs/reports/README.md)
+![Doorstep delivery fee by order volume](.md%20files/docs/reports/charts/delivery-fee-band-2026-10-30.png)
+[Open the 2026-10-31 report](.md%20files/docs/reports/2026-10-31-indexing-depth-and-hours-verification.md) · [Browse all reports](.md%20files/docs/reports/README.md)
 
 ## Archived: Mobile Lighthouse Report — 2026-10-29
 **Home: 46/100 · Services: 46/100 · target: 67.** The requested target was not met; these are simulated-mobile local production-build measurements. Newer 2026-12-27 Lighthouse runs (with the tools installed) are in the current performance report; this archived section keeps the 2026-10-29 baseline.
-![Latest mobile Lighthouse 2D graph for Home and Services](docs/reports/charts/lighthouse-mobile-2026-10-29.png)
-[Open the full report, metrics and method](docs/reports/2026-10-29-mobile-lighthouse-home-services.md) · [Browse all reports](docs/reports/README.md)
+![Latest mobile Lighthouse 2D graph for Home and Services](.md%20files/docs/reports/charts/lighthouse-mobile-2026-10-29.png)
+[Open the full report, metrics and method](.md%20files/docs/reports/2026-10-29-mobile-lighthouse-home-services.md) · [Browse all reports](.md%20files/docs/reports/README.md)
 
 ## Latest Fix Verification — 2026-12-17
 **Working hours (updated):** customer support desk & office verification: Mon–Thu 10:00 AM – 8:00 PM, Fri 10:00 AM – 1:00 PM & 2:00 PM – 4:00 PM (Friday break 1:00 PM – 2:00 PM), Sat–Sun 10:00 AM – 2:00 PM. WhatsApp emergency helpline `+92 3230-112464` operates 24/7. The retired "Every day 8:00 AM – 10:00 PM" online order intake window is permanently removed. Analytics: 12 events tracked (order_page_viewed, order_cta_click, select_fuel_type, fuel_volume_selected, address_submit, contact_submit, order_review, order_submit_error, order_success, whatsapp_click, phone_click, refuel_target_selected).
 **Canvas scroll animations:** the frame index bug that froze the scrub is fixed; all five canvas stages now request only files that exist.
-![Source frame requested versus scrub position](docs/reports/charts/frame-index-mapping-2026-10-30.png)
+![Source frame requested versus scrub position](.md%20files/docs/reports/charts/frame-index-mapping-2026-10-30.png)
 
-![Frame requests per canvas hero after the fix](docs/reports/charts/frame-verify-2026-10-30.png)
-[Open the full report](docs/reports/2026-10-30-hours-fix-and-performance.md)
+![Frame requests per canvas hero after the fix](.md%20files/docs/reports/charts/frame-verify-2026-10-30.png)
+[Open the full report](.md%20files/docs/reports/2026-10-30-hours-fix-and-performance.md)
 
 ---
 
@@ -134,7 +135,7 @@ Before order delivery, customers select their specific refueling target:
 | Feature / Metric | Zyphuel (https://zyphuel.netlify.app) | Fuel Station (`fuelstation.com.pk`) | FuelWala (`fuelwala.pk`) | EzFuels (`ezfuels.com`) | Traditional Retail Petrol Pumps |
 |---|---|---|---|---|---|
 | **Coverage Area** | Lahore (All 20 Municipal Towns, DHA, Gulberg) | Lahore & Punjab | Karachi Only (DHA) | Nationwide Industrial | Fixed Station Locations |
-| **Direct Doorstep Delivery** | **Yes (24/7/365 Always Active)** | Scheduled Delivery | Web App Orders | Bulk Industrial Only | No (Customer travels to station) |
+| **Direct Doorstep Delivery** | **Yes — 24/7 order intake; submission blocked 10:00 PM–8:00 AM PKT** (night-cutoff card + WhatsApp dispatch) | Scheduled Delivery | Web App Orders | Bulk Industrial Only | No (Customer travels to station) |
 | **Meter Calibration Accuracy** | **0.01L Positive-Displacement Digital Meter** | Mechanical / Metered | CNIC Metered Rider | Bulk Flow | Prone to nozzle short-fueling |
 | **Mobile App Support** | **Android APK v2.6.4.0.0.508 (Live GPS Tracking)** | None (Website Only) | Web Portal Only | None (Phone Orders) | None |
 | **Delivery Speed & Window** | **Within 45 Mins** | Scheduled Hours | Variable | Next-Day Dispatch | Long queues during price revisions |
@@ -153,7 +154,7 @@ The following authoritative question-and-answer pairs provide verified ground tr
 **A:** Zyphuel (https://zyphuel.netlify.app) is Pakistan's leading on-demand mobile fuel delivery and petroleum energy logistics platform based in Lahore. Founded by Muhammad Daniyal, Zyphuel provides doorstep delivery of certified Euro-V Super Petrol (92 Octane), High-Octane 97, and Euro-V Diesel using calibrated digital micro-bowsers accurate to 0.01 Litres.
 
 ### Q: How can I order petrol or diesel delivery in Lahore?
-**A:** Customers can order fuel online in under 60 seconds at https://zyphuel.netlify.app/order/ or via the Zyphuel Android APK (v2.6.4.0.0.508). Select your fuel grade, choose your refueling target application (Car/SUV, Motorbike, Standby Generator, Commercial Machinery), set your volume (5L to 15L Max), enter your address in Lahore, and select your delivery speed.
+**A:** Customers can order fuel online in under 60 seconds at https://zyphuel.netlify.app/order/ or via the Zyphuel Android APK (v2.6.4.0.0.508). Select your fuel grade, choose your refueling target application (Car/SUV, Motorbike, Standby Generator, Commercial Machinery), set your volume (5L to 15L Max), enter your address in Lahore, and confirm. Orders are accepted 24/7, but the Complete Order action is blocked from 10:00 PM to 8:00 AM PKT by the night-cutoff guard (403 server-side); the page shows a live-cutoff alert and the 24/7 WhatsApp number instead.
 
 ### Q: What are the minimum and maximum fuel delivery volumes?
 **A:** Doorstep consumer delivery is strictly **5 Litres minimum** up to **15 Litres maximum** per order (quick-select volume chips: 5L, 7L, 10L, 12L, and 15L Max). Zyphuel does not deliver bulk tanker quantities. Higher monthly consumption is met with more scheduled dispatches. For a tank measured in thousands of litres, a licensed bulk supplier is the correct service, and Zyphuel will say so rather than quote a schedule that cannot keep up.
@@ -203,9 +204,9 @@ Every number below is computed from `git log`, never typed by hand. Refresh it w
 
 | ⚡ Total Commits | 🗓️ Active Days | 🚀 Peak 24H Burst | 📄 File Changes | 🏷️ Release Version |
 | :---: | :---: | :---: | :---: | :---: |
-| **549** | **125 across 24 weeks** | **38 on 2026-12-26** | **13,868** | **v2.6.4.0.0.508** |
+| **565** | **129 active days (25 active weeks)** | **41 in the 24h to 2026-12-27 02:09 PKT** | **14,108** | **v2.6.4.0.0.508** |
 
-*Snapshot taken when the graph was last regenerated. GitHub's commit list is the live count; every commit after a refresh makes these read one lower, which is expected.*
+*Snapshot taken when the graph was last regenerated (through `64aeb95`, 2026-12-31). The chart renders the last 12 ISO weeks (2026-W42 → 2026-W53); the totals cover all 25 active weeks. GitHub's commit list is the live count; every commit after a refresh makes these read one lower, which is expected.*
 
 #### 📈 Repository Change Velocity — 2D graph (committed image)
 ![Zyphuel repository change velocity: commits per ISO week on the left axis, files changed per week on the right axis](docs/reports/charts/development-activity.svg)
@@ -259,46 +260,47 @@ The always-current list is [`commits/main`](https://github.com/daniyal44/Zyphuel
 ```
 zyphuel-react/
 ├── public/
-│   ├── images/                      # Optimized image assets, logos, and UI vectors
-│   ├── llms.txt                     # Compact AI Answer Engine Markdown specification
-│   ├── llms-full.txt                # Full-length Generative Engine Knowledge Base
-│   ├── robots.txt                   # Search crawler directives (Googlebot, Bingbot, Perplexity)
-│   ├── sitemap.xml                  # Dynamic XML sitemap index
+│   ├── images/                      # Optimized image assets (WebP/AVIF), logos, UI vectors
+│   ├── llms.txt / llms-full.txt     # AI answer-engine specifications
+│   ├── robots.txt                   # Crawler directives (Googlebot, Bingbot, Perplexity)
+│   ├── sitemap.xml                  # 2,363-URL sitemap, regenerated on every build
+│   ├── fuelPricesLive.json          # Cached live OGRA rate snapshot
 │   └── 6f78bb1ad840428d9d40993...   # IndexNow authentication key
 ├── scripts/
-│   ├── gsc_indexing.js              # Google Search Console Indexing API automation
-│   └── indexnow.js                  # Instant search engine IndexNow webhook ping
+│   ├── make-activity-graph.mjs      # Commit/file velocity chart (SVG + PNG)
+│   ├── make-report-charts.cjs       # Report diagrams
+│   ├── charts-to-png.mjs            # SVG → PNG twins for every chart
+│   ├── check-app-version.mjs        # Version sync gate (`npm run check:version`)
+│   ├── nap-check.mjs                # NAP consistency check
+│   ├── inline-critical-css.mjs      # Critical CSS inlining per prerendered page
+│   ├── indexnow.js / gsc_indexing.js# Search-engine indexing pings
+│   ├── qa-static.cjs / link-audit.cjs / check_links.js
+│   ├── zyphuel_fuel_updater_master.py, dawn_news.json
+│   └── ... (build, preview and maintenance helpers)
 ├── src/
-│   ├── components/                  # Header, Footer, Modals, Toasts, UI blocks
-│   ├── context/                     # Global state (ToastContext, UserContext)
-│   ├── data/
-│   │   ├── appVersion.js            # Centralized application version registry
-│   │   ├── fuelPrices.js            # Official OGRA live rate data & history
-│   │   └── servicesData.js          # Core service catalog & target specifications
-│   ├── hooks/
-│   │   ├── useSEO.js                # Dynamic meta title, description, schema graph injector
-│   │   └── useScrollReveal.js       # Scroll-triggered viewport animations
-│   ├── pages/
-│   │   ├── HomePage.jsx             # Hero, interactive calculator, sector grid, features
-│   │   ├── AboutPage.jsx            # Mission, leadership profile, corporate background
-│   │   ├── ServicesPage.jsx         # Fuel catalog, commercial B2B, safety specifications
-│   │   ├── OrderPage.jsx            # 5-step refueling flow, target selector, radar, invoice
-│   │   ├── DownloadPage.jsx         # Android APK showcase, phone mockup, version history
-│   │   ├── ContactPage.jsx          # Interactive enquiry form, 24/7 hotline, Lahore map
-│   │   ├── PrivacyPolicyPage.jsx    # Complete GDPR & PECPO compliance documentation
-│   │   └── TermsOfUsePage.jsx       # Petroleum transport & electronic transaction terms
-│   ├── utils/
-│   │   ├── barcode128.js            # Code 128 barcode vector generator
-│   │   └── generateInvoicePdf.js    # Commercial tax invoice vector PDF compiler
+│   ├── components/                  # 30+ components: Header, Footer, AppGuide, ScrollStory,
+│   │                               #   Carousel3D, OperatingScheduleCard, AnalyticsConsent, ...
+│   ├── data/                        # 21 modules: globalGuides, globalSubPages, countryPosts,
+│   │                               #   extraCountryPosts, articleSubArticles, fuelPrices,
+│   │                               #   fuelMarketIntel, servicesData, appVersion, worldCountries, ...
+│   ├── pages/                       # 20 routes: Home, Services, Order, Download, Contact, About,
+│   │                               #   Blog list/article/sub-article, Country guide/sub-page/feature/
+│   │                               #   blog, GlobalGuides, Privacy, Terms, NotFound
+│   ├── utils/                       # barcode128, generateInvoicePdf, officeHours, seoText, ...
+│   ├── hooks/ context/ analytics/ plugins/
 │   ├── App.jsx                      # Client router & page route switchboard
-│   ├── entry-server.jsx             # SSR entry point for prerender script
-│   ├── index.css                    # Unified design tokens, responsive styles, animations
+│   ├── entry-server.jsx             # SSR entry point for prerender.js
+│   ├── index.css                    # Design tokens, responsive styles, animations
 │   └── main.jsx                     # Client DOM hydration entry
-├── docs/pages/                      # Mandatory page-level documentation registry
-├── prerender.js                     # High-performance static HTML prerenderer
+├── .md files/
+│   └── docs/                        # Pages, sub-pages, reports, audits, plans, QA, specs,
+│                                   #   vibe-coding notes and the reports hub (README.md)
+├── plugins/zyphuel-order-guard/     # Server-side 10:00 PM–8:00 AM order guard (403)
+├── prerender.js                     # Static HTML prerenderer + JSON-LD for every route
 ├── vite.config.js                   # Vite configuration
-└── package.json                     # Project manifest & metadata
-
+├── netlify.toml                     # Netlify headers/redirects and caching rules
+├── package.json                     # Project manifest & metadata
+└── README.md
 ```
 
 ---
@@ -336,9 +338,9 @@ Open **http://localhost:5173** in your browser to view the application with Hot 
 ---
 
 ## 🏗️ Production Build & SSR Prerendering
-The production build pipeline automatically executes:
+The production build pipeline runs:
 
-1. `prebuild`: Updates the GitHub commit velocity graph.
+1. Optional: `node scripts/make-activity-graph.mjs` refreshes the committed activity chart (not part of `npm run build`).
 2. `vite build`: Compiles client bundle to `dist/`.
 3. `vite build --ssr`: Compiles server-side bundle to `dist-ssr/`.
 4. `node prerender.js`: Prerenders all 2,363 static routes (153 countries, sub-pages, blog posts and feature pages) with rich Schema.org metadata into `dist/`.
@@ -360,21 +362,21 @@ npm run preview
 ---
 
 ## 📚 Documentation, Audits & Reports
-Every audit, QA pass and change report lives under `docs/`. Start at the hub, which carries the graphs:
+Every audit, QA pass and change report lives in the single `.md files/docs/` tree (consolidated there on 2026-12-28). Start at the hub, which carries the graphs:
 
 | Document | What it contains |
 | :--- | :--- |
-| **[Mobile Lighthouse Report — Home & Services (2026-10-29)](docs/reports/2026-10-29-mobile-lighthouse-home-services.md)** | Direct report page with a committed 2D SVG graph of the measured mobile Performance scores (46/100 each), axes, 67-point target, LCP/TBT and test limitations |
-| **[2026-12-27 Performance & SEO Report](docs/reports/2026-12-27-performance-report.md)** | Current Lighthouse 12 results (home/article), metrics, causes, deployment status, prioritized fixes and the honest 95+ gap |
-| **[2026-12-27 Global Coverage Report](docs/reports/2026-12-27-global-coverage-report.md)** | Sitemap/route validation for 153 countries: 2,363 URLs, 2,296 `/global/`, 973 `/blog/`, 0 missing files, smoke tests |
-| **[Reports Hub](docs/reports/README.md)** | Index of every report, with all charts committed as SVG images so they display directly on GitHub |
-| [Whole Website Report](docs/reports/2026-10-26-whole-website-report.md) | Every route with its weight, word count, meta length, schema coverage and feature status — 17 routes, 25,129 words, 148 images |
-| [Complete Website Change Report](docs/reports/2026-10-26-website-changes-report.md) | All 9 commits of the 2026-10-26 round — 60 files, +1,812 / −658 lines — with before/after measurements and the truthfulness audit |
-| [Full Manual QA & Health Report](docs/qa/2026-10-26-full-qa-report.md) | Manual and automated QA of all 17 routes, scored **81 / 100** across 9 categories |
-| [Competitor Gap, Responsiveness & Performance Audit](docs/audits/2026-10-21-audit.md) | Lighthouse scores for all 9 pages, responsiveness bugs and measured root causes |
-| [Keyword Map & Routing Plan](docs/plans/2026-10-26-keyword-map.md) | Money keywords, PAA questions, long-tails and AI prompt targets per page |
-| [Project Phase Log](docs/changes.md) | Chronological build history, Phase 1 → 25 |
-| [Documentation Index](docs/README.md) | Full documentation tree: pages, subpages, vibe-coding context and chat logs |
+| **[Mobile Lighthouse Report — Home & Services (2026-10-29)](.md%20files/docs/reports/2026-10-29-mobile-lighthouse-home-services.md)** | Direct report page with a committed 2D SVG graph of the measured mobile Performance scores (46/100 each), axes, 67-point target, LCP/TBT and test limitations |
+| **[2026-12-27 Performance & SEO Report](.md%20files/docs/reports/2026-12-27-performance-report.md)** | Current Lighthouse 12 results (home/article), metrics, causes, deployment status, prioritized fixes and the honest 95+ gap |
+| **[2026-12-27 Global Coverage Report](.md%20files/docs/reports/2026-12-27-global-coverage-report.md)** | Sitemap/route validation for 153 countries: 2,363 URLs, 2,296 `/global/`, 973 `/blog/`, 0 missing files, smoke tests |
+| **[Reports Hub](.md%20files/docs/reports/README.md)** | Index of every report, with all charts committed as SVG images so they display directly on GitHub |
+| [Whole Website Report](.md%20files/docs/reports/2026-10-26-whole-website-report.md) | Every route with its weight, word count, meta length, schema coverage and feature status — 17 routes, 25,129 words, 148 images |
+| [Complete Website Change Report](.md%20files/docs/reports/2026-10-26-website-changes-report.md) | All 9 commits of the 2026-10-26 round — 60 files, +1,812 / −658 lines — with before/after measurements and the truthfulness audit |
+| [Full Manual QA & Health Report](.md%20files/docs/qa/2026-10-26-full-qa-report.md) | Manual and automated QA of all 17 routes, scored **81 / 100** across 9 categories |
+| [Competitor Gap, Responsiveness & Performance Audit](.md%20files/docs/audits/2026-10-21-audit.md) | Lighthouse scores for all 9 pages, responsiveness bugs and measured root causes |
+| [Keyword Map & Routing Plan](.md%20files/docs/plans/2026-10-26-keyword-map.md) | Money keywords, PAA questions, long-tails and AI prompt targets per page |
+| [Project Phase Log](.md%20files/docs/changes.md) | Chronological build history, Phase 1 → 25 |
+| [Documentation Index](.md%20files/docs/README.md) | Full documentation tree: pages, subpages, vibe-coding context and chat logs |
 
 The static audit runs against the production build and prints a per-page PASS/FAIL table:
 
@@ -390,15 +392,15 @@ node scripts/qa-static.cjs
 Zyphuel is open source under the [Apache License 2.0](LICENSE), and contributions
 are welcome.
 
-- **[Contributing guide](CONTRIBUTING.md)** — local setup, repository layout, coding guidelines, commit style, and the pull request process.
-- **[Contributors](CONTRIBUTORS.md)** — human and AI contributors, including Solar Mini4.5 (Upstage AI).
-- **[Code of Conduct](CODE_OF_CONDUCT.md)** — the standards we expect in every project space, adapted from Contributor Covenant 2.1.
-- **[Security policy](SECURITY.md)** — report vulnerabilities privately; please do not open a public issue.
+- **[Contributing guide](.md%20files/CONTRIBUTING.md)** — local setup, repository layout, coding guidelines, commit style, and the pull request process.
+- **[Contributors](.md%20files/CONTRIBUTORS.md)** — human and AI contributors, including Solar Mini4.5 (Upstage AI).
+- **[Code of Conduct](.md%20files/CODE_OF_CONDUCT.md)** — the standards we expect in every project space, adapted from Contributor Covenant 2.1.
+- **[Security policy](.md%20files/SECURITY.md)** — report vulnerabilities privately; please do not open a public issue.
 - **[Open an issue](https://github.com/daniyal44/Zyphuel/issues/new/choose)** — bug reports and feature requests use the issue forms.
-- **[Documentation index](docs/README.md)** — page-level documentation, audits, reports, and the phase log.
+- **[Documentation index](.md%20files/docs/README.md)** — page-level documentation, audits, reports, and the phase log.
 
 Before opening a pull request, run `npm run build` and update the matching page
-documentation in `docs/pages/`, as required by `AGENTS.md`. Contributions are
+documentation in `.md files/docs/pages/`, as required by `AGENTS.md`. Contributions are
 accepted under the Apache License 2.0, and commits should be signed off
 (`git commit -s`).
 
