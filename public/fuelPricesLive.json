@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T09:28:18+05:00",
+  "lastUpdated": "2027-01-01T21:06:04+05:00",
   "source": "OGRA Pakistan — auto-scraped",
   "currency": "PKR",
   "unit": "per litre",
@@ -10,7 +10,7 @@
     "lpg": 450.0
   },
   "meta": {
-    "scrapedAt": "2027-01-01T09:28:18.061643+00:00",
+    "scrapedAt": "2027-01-01T21:06:04.581144+00:00",
     "nextReviewDate": "",
     "notes": "Auto-updated by GitHub Actions daily workflow."
   }
