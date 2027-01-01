@@ -1,26 +1,35 @@
 {
-  "lastUpdated": "2026-12-31T20:45:11.360396",
-  "dateFormatted": "December 31, 2026",
-  "dateISO": "2026-12-31",
+  "lastUpdated": "2027-01-01T09:28:18.062471",
+  "dateFormatted": "January 01, 2027",
+  "dateISO": "2027-01-01",
   "headlinesCount": 10,
   "headlines": [
     {
-      "title": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News",
-      "summary": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged &nbsp;&nbsp; Geo News",
+      "title": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News",
+      "summary": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre &nbsp;&nbsp; Geo News",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pbXZtZUpsa1JoNmUyZ012SmFiTWdfOFY0Tm56QzE3dzVza1N0SUItZEtwODl0Sm8yU1ZRcDd0YUZMWnRpcWhzWUdhSlNtNkc4eE5TOGJMdFV0ZUpja1RGVjhycU45SzM1TEVnUk5uUmMwZDdt?oc=5",
-      "published": "Thu, 31 Dec 2026 05:20:59 GMT",
+      "published": "Fri, 01 Jan 2027 04:47:59 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "d4887fd69d84ee397b86e1a59da789a08408499b72b0baff9332803c1f518fe3"
+      "hash": "689407628cd5aa4be1ce6d89c0d3837fddd15f91299aaa7c31beeef9242dba27"
     },
     {
-      "title": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn",
-      "summary": "Diesel rate reduced by Rs2 per litre; petrol price unchanged &nbsp;&nbsp; Dawn",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WaWxfbzgwSThkRk1faVlkSzFzNVE5SEd0MEczWXVBNmd2MmNyTVhKVjlyZGFFMG9ERzROYzBHVjlrUEhLZV9kNg?oc=5",
-      "published": "Wed, 30 Dec 2026 16:30:16 GMT",
+      "title": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn",
+      "summary": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 &nbsp;&nbsp; Dawn",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MMC1nRDk1bUhqb2Q2bHM3Rm1IVS1PTDNfVkNDS0lTQWU4WVUtQy1DZ1RQMjUxZ1FmWVFsYmt0cUpWSFlvQkFnVQ?oc=5",
+      "published": "Thu, 31 Dec 2026 21:26:48 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "73ccac71fc261b277e70de4c87b5bbe6fc6210d8e18a8c3fd7e3d632e11f50e9"
+      "hash": "90279146325afd8ac911fc237e3c4191694602d2fc8aeabc1344163bea159538"
+    },
+    {
+      "title": "Petrol price up Rs2, diesel down Rs2 per litre - Investify",
+      "summary": "Petrol price up Rs2, diesel down Rs2 per litre &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkk3anNvazdwM2dreUhCNmtyekFrV3dnaTRwajBkOUU1YUdqczkxUGNieDlMdWY4Z0JueFhvTHp6QkRYdDlCVW5Gb0YwOW5seDZzVHh0Z0wzOVJOMGtHNXNxMTVLWTNWU1JfUjlnakd6MElHbzJVdUpIZEp6Nzk5NnV5N1pRS3JEVTFkX29hcVNOUQ?oc=5",
+      "published": "Fri, 01 Jan 2027 02:54:04 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "3ddbbeb10b1c8b0fdb329cca434079a416153f44abaa255e46e0d5b251a5090d"
     },
     {
       "title": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan",
@@ -30,15 +39,6 @@
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
       "hash": "5f7f1b335a574708791e35ab432cef765868435c216ffc24d00548fa40e84c38"
-    },
-    {
-      "title": "Diesel price cut by Rs2 per litre, petrol unchanged - Investify",
-      "summary": "Diesel price cut by Rs2 per litre, petrol unchanged &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGlTc1FUdDZsTldoSnMzNnhyWXdaVVFGTm5Qb1I2VEx5c3VPSDdSdzkteHR0R0VnMnhkZE5Ja08wRHNtdzhxZUJOSXpuekhOaTRzanFhVnRlUzl2NDB6RkRlTERocTVGMFN2Zy1WUnN4VWdlRHR2dE5jR0czMHFjNjJYc2RaQ0NSYTVNUUJyd29WN09rRHhWeA?oc=5",
-      "published": "Thu, 31 Dec 2026 02:24:04 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "aa7a49ace600e6c06e53f23d2ab82d415c2af604c3f58f499413acd9479c0f90"
     },
     {
       "title": "Petrol unchanged as high-speed diesel reduced by Rs2 for Dec 31 - The Express Tribune",
@@ -59,6 +59,15 @@
       "hash": "0216100028f18db09fccdda3033b9837632b017292bed43a9e0a8621d8c3ca51"
     },
     {
+      "title": "Petrol price up by Rs2, HSD’s down by Rs2 - Investify",
+      "summary": "Petrol price up by Rs2, HSD’s down by Rs2 &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1g1NzQ5aEc4ZkY3Q2Ryd0c5RGRhWDNybDdBM0NLaFA4WVRfd1diS0FKQVBRZEpmVEd2ZVh2ZkpDa0g2WFMxTTN1aHBRWkI4b1Fncm5GR0p5ZV90TEZEZl9tU3FvaTN3ZlhTcnNudjFyUmZsLTQ2b2JtOWdRekcxTF9FSmIxS3JoYXpN?oc=5",
+      "published": "Fri, 01 Jan 2027 02:27:48 GMT",
+      "source": "Google News (Petrol Price Pakistan)",
+      "category": "pricing",
+      "hash": "708a18b5890a19f86741e65635ba5e4fc39b8eabb7148fc6166e1dab7592154e"
+    },
+    {
       "title": "Petrol price in Pakistan from 1 January: Rs306 per litre - Investify",
       "summary": "Petrol price in Pakistan from 1 January: Rs306 per litre &nbsp;&nbsp; Investify",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVU15TGhmT2hEOGFkcU5yRUN2YlpxN0ZtRXpYZzNYVXZPWHRzQmx5U3B2ZHljTFpkeHNVOXFjb1NtcEhUcnBScDF1ZExTTEZSMkUwMHFsSlVaWjNWMWV3U1hLWXM0d1NoZWhFQ2ZORmlXaW05NGpZbkU5aHRkaTBQdjdRaGcxa3FBRFl0bUEyTkZCNGlCcWVxMGhjRmhHMnM?oc=5",
@@ -68,31 +77,22 @@
       "hash": "adb05de66afff80618da3cbd8a5aab16ad574a21cef32d9e3712f2b621df4f8a"
     },
     {
-      "title": "Petrol price in Pakistan from 31 December: Rs306 per litre - Investify",
-      "summary": "Petrol price in Pakistan from 31 December: Rs306 per litre &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVZfX3pxcl9yWHJjTDBaSGhtMThzRWNUMkFTY3Z1ZzAtUmwyeDlfXy1ycEU1X2M5LVpyVFZhUUZZdzRfTUV5VFN5ZU1tQmtUbWhWZWU2d0k2LWZGYjJqUE52eVhiS05SZFhRd29UQnBDLTR1Sm5Ic3ZCWnlqb3ZxaDgyamQ3QVkzSGI5T01ycWRPV1BuV2dlMU1IdDQ0aDF6Z0E?oc=5",
-      "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+      "title": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Investify",
+      "summary": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNamtDNnQ1UDBQWU5XMUU3WGUwOHd2WldDWXFYaDRKQWNQX1FFeVpaT0daOHB2N0JrT2xmd3REZGxwY3ZwRVVNcUpjcVZPUEIxMWVJNkFUOVlSQ2hlRUNMdWVzSkNDZGtRUDhRTV8yM3ZHTU9fYUp4NTNMRWJsM19BUUFOY1E1XzkzeUNyTzNOU1NtcEkzWTRhUC16ZjY1UkZkOUtBWg?oc=5",
+      "published": "Fri, 01 Jan 2027 02:27:56 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "5bf3930ef8600f5e49ce085b6cd990ea3ad1b3a1554ef061a061377a77015daa"
+      "hash": "18e569a061d9a2731f11ea4ddc9c3aabc67c0046a40bc9fa95c25c67a7c68b2e"
     },
     {
-      "title": "Petrol price up by Rs1, diesel down by Rs1 per litre for December 30 - Investify",
-      "summary": "Petrol price up by Rs1, diesel down by Rs1 per litre for December 30 &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzJHZko2SGlrX1IxMFV2a3lPNUNITUVhZmhzY3ZOMldsc09seWJwLVpWY01Gd3R6Smx2NzJ0cE1fdUJPMU1naWZFTnZDQVJ5akNHZk5PZUhHVVpHdDM1UGtaWVQ1UVpUU3VqSUJHb2s4NV83WVFweEU0Ulo2TkV0QmJmN25iOFRmX1Z1TmJKcXBpZFIxSjlvcERIZmhicWdnVW5aTjFNeklITHRsZTdn?oc=5",
-      "published": "Wed, 30 Dec 2026 02:26:47 GMT",
+      "title": "Diesel price cut by Rs2 per litre, petrol unchanged - Investify",
+      "summary": "Diesel price cut by Rs2 per litre, petrol unchanged &nbsp;&nbsp; Investify",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGlTc1FUdDZsTldoSnMzNnhyWXdaVVFGTm5Qb1I2VEx5c3VPSDdSdzkteHR0R0VnMnhkZE5Ja08wRHNtdzhxZUJOSXpuekhOaTRzanFhVnRlUzl2NDB6RkRlTERocTVGMFN2Zy1WUnN4VWdlRHR2dE5jR0czMHFjNjJYc2RaQ0NSYTVNUUJyd29WN09rRHhWeA?oc=5",
+      "published": "Thu, 31 Dec 2026 02:24:04 GMT",
       "source": "Google News (Petrol Price Pakistan)",
       "category": "pricing",
-      "hash": "57ff3db25f50e9256397f0cdc7c7c559f2fe66a1bdd5401b6c3e4635da17ef8b"
-    },
-    {
-      "title": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Investify",
-      "summary": "Diesel rate reduced by Rs2 per litre; petrol price unchanged &nbsp;&nbsp; Investify",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGVhbGl1WTY5M3o5WDRLMDU2aDU0NXBQai1vU19TaUlmSEZoTGxjblEtYURNUTdhTmRhSVJkbnlWel90LTJFTDdLN2RhQWtsY3pYUUt3RDFfVUMxUkVWN0Vjd3VBRWNmQmNoNXBDb3h3elZfOTlaRWZNOEVTZjRwQ2tSd3dWUzQzZTY4clJmMWFDeWhhY2JaM1g0UlFZYVJFZ1lhdA?oc=5",
-      "published": "Wed, 30 Dec 2026 16:34:49 GMT",
-      "source": "Google News (Petrol Price Pakistan)",
-      "category": "pricing",
-      "hash": "4b33c81d02fa5ffb882258594db1911fc46e8bc8d2a0b0bdb6096c9af37ed330"
+      "hash": "aa7a49ace600e6c06e53f23d2ab82d415c2af604c3f58f499413acd9479c0f90"
     }
   ],
   "businessRules": {
@@ -106,154 +106,154 @@
   },
   "articles": {
     "future-of-fuel-delivery-lahore": {
-      "date": "December 31, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 31, 2026)",
+      "date": "January 01, 2027",
+      "headline": "Daily Petroleum Market Intelligence (January 01, 2027)",
       "summary": "OGRA daily rolling Platts benchmark monitor active. Rates adjust daily Monday through Friday, with weekend rates locked. Lock in your doorstep refuel at current rates before depot changes. Fixed Rs. 300.00 delivery fee for 5L–10L; Rs. 320–Rs. 400 for 11L–15L Max.",
       "topic": "daily_pricing_ogra",
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price up Rs2, diesel down Rs2 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "download-zyphuel-apk-guide": {
-      "date": "December 31, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 31, 2026)",
+      "date": "January 01, 2027",
+      "headline": "Daily Petroleum Market Intelligence (January 01, 2027)",
       "summary": "Zyphuel Android APK (v2.6.4.0.0.508) delivers live lock-screen OGRA rate alerts, GPS sector auto-pinning, and Bluetooth bowser telemetry across Lahore. Orders strictly 5L to 15L Max delivered within 20–45 mins.",
       "topic": "apk_mobile_telemetry",
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price up Rs2, diesel down Rs2 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "generator-refueling-services-lahore": {
-      "date": "December 31, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 31, 2026)",
+      "date": "January 01, 2027",
+      "headline": "Daily Petroleum Market Intelligence (January 01, 2027)",
       "summary": "Emergency load-shedding generator backup: 100% Euro-V Hi-Cetane Diesel delivered directly to your rooftop or basement generator with 50-meter anti-static reels. Zero manual jerrycan risks in residential or commercial plazas.",
       "topic": "generator_diesel_backup",
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price up Rs2, diesel down Rs2 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "generator-diesel-lpg-delivery-lahore": {
-      "date": "December 31, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 31, 2026)",
+      "date": "January 01, 2027",
+      "headline": "Daily Petroleum Market Intelligence (January 01, 2027)",
       "summary": "Certified hazardous materials handling: Positive-displacement calibrated dispensing and sealed utilities. Strict 5L min to 15L max per dispatch with fixed Rs. 300 fee up to 10L, avoiding hazardous loose decanting.",
       "topic": "safe_fuel_handling",
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price up Rs2, diesel down Rs2 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "iot-telemetry-fuel-delivery": {
-      "date": "December 31, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 31, 2026)",
+      "date": "January 01, 2027",
+      "headline": "Daily Petroleum Market Intelligence (January 01, 2027)",
       "summary": "Weights & Measures certified positive-displacement flow meters with 1,000 pulses/litre optical encoders. 15°C Automatic Temperature Compensation (ATC) counteracts Lahore summer heat expansion with 0.01L verified precision.",
       "topic": "metering_telemetry",
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price up Rs2, diesel down Rs2 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "zyphuel-calibrated-telemetry-fleet": {
-      "date": "December 31, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 31, 2026)",
+      "date": "January 01, 2027",
+      "headline": "Daily Petroleum Market Intelligence (January 01, 2027)",
       "summary": "Founder Muhammad Daniyal's agile micro-refueler fleet operates across DHA, Gulberg, Johar Town, Bahria Town, and Model Town. Delivered within within 45 minutes (single delivery window) with instant Raast, JazzCash, Easypaisa QR payments.",
       "topic": "founder_fleet_network",
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price up Rs2, diesel down Rs2 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
       "verifiedStatus": "Active Verified"
     },
     "global-vs-pakistan-on-demand-fuel-delivery-benchmarks": {
-      "date": "December 31, 2026",
-      "headline": "Daily Petroleum Market Intelligence (December 31, 2026)",
+      "date": "January 01, 2027",
+      "headline": "Daily Petroleum Market Intelligence (January 01, 2027)",
       "summary": "Comparing global leaders (CAFU, Booster, FuelBuddy) with Zyphuel in Lahore. Calibrated 0.01L flow meters, 50m long-reach hoses, dual optical verification (QR + Code 128), and strictly 5L–15L order limits tailored for Pakistan.",
       "topic": "global_benchmarks",
       "points": [
         {
           "label": "Market Intelligence",
-          "text": "Govt cuts diesel price by Rs2 per litre, keeps petrol unchanged - Geo News (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2, diesel rate cut by Rs2 per litre - Geo News (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "Diesel rate reduced by Rs2 per litre; petrol price unchanged - Dawn (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2 - Dawn (Google News (Petrol Price Pakistan))"
         },
         {
           "label": "Market Intelligence",
-          "text": "OGRA cuts petrol price by Rs5, diesel by Re1 per litre - | Associated Press Of Pakistan (Google News (Petrol Price Pakistan))"
+          "text": "Petrol price up Rs2, diesel down Rs2 per litre - Investify (Google News (Petrol Price Pakistan))"
         }
       ],
       "operationalZone": "Lahore, Pakistan (20–45 Min SLA)",
